@@ -490,10 +490,14 @@
  "disclaimer.body.p011": "## 第三方网站",
  "disclaimer.body.p012": "本网站链接至我们并不拥有的平台和网站。对于其内容、条款或隐私政策，我们不承担责任。",
  "disclaimer.body.p013": "本页面最后更新于2026年12月1日。",
+ "guides.buy-usdt-egp.body.p001": "> **重要法律提示：** 埃及法律（2020年第194号《中央银行法》）限制在未事先获得许可的情况下交易或推广加密货币，埃及金融监管局于2025年5月正式发出警告，称违规行为可被处以监禁以及100万至1000万埃镑的罚款（[官方来源](https://fra.gov.eg/en/fra_news/)）。本页面仅为对一个客观存在的市场的信息介绍，并非鼓励违法。在采取任何步骤之前，请先核实当前的法律规定。",
+ "prices.usdt-egp.body.p001": "> **法律提示：** 埃及法律（2020年第194号《中央银行法》）限制在未获许可的情况下交易加密货币，埃及金融监管局于2025年5月正式警告，交易或推广加密货币可被处以监禁以及最高1000万埃镑的罚款（[官方来源](https://fra.gov.eg/en/fra_news/)）。本页面仅供信息参考，不构成交易鼓励。",
+ "prices.usdt-sar.body.p001": "> **法律提示：** 沙特监管机构不对虚拟货币交易进行许可或监管。未经授权证券活动交易认知常设委员会于2018年8月表示，虚拟货币在王国境内不受监管（官方声明：[https://cma.gov.sa/en/MediaCenter/PR/Pages/Virtual_Currencies.aspx](https://cma.gov.sa/en/MediaCenter/PR/Pages/Virtual_Currencies.aspx)），财政部于2019年8月警告不得交易或投资虚拟货币（官方声明：[https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news21082019.aspx](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news21082019.aspx)）。截至2026年底，王国境内仍未建立加密货币平台的许可制度。本页面仅供信息参考，不构成交易鼓励。",
+ "prices.usdt-brl.body.p001": "> **法律提示：** 加密货币在巴西属于合法并受监管的资产。第14.478/2022号法律（官方文本：[https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14478.htm](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14478.htm)）确立了虚拟资产服务的法律框架，巴西中央银行依据2025年11月的第BCB 520号决议对平台进行许可和监管（央行公告：[https://www.bcb.gov.br/en/pressdetail/2639/nota](https://www.bcb.gov.br/en/pressdetail/2639/nota)），该决议于2026年作过修订。交易所得利润可能需要纳税。本页面仅供信息参考，不构成交易建议。",
  "_meta": {
   "lang": "zh",
   "model": "anthropic/claude-haiku-5.5",
-  "generated_at": "2026-12-02T17:12:47Z",
+  "generated_at": "2026-12-02T17:16:00Z",
   "hashes": {
    "common.nav.prices": "3f6ef31cfaf2",
    "common.nav.ads": "5ee530880dab",
@@ -991,11 +995,6 @@
    "disclaimer.body.p012": "627140b00f42",
    "disclaimer.body.p013": "bea718131ab3"
   },
-  "failed": [
-   "guides.buy-usdt-egp.body.p001",
-   "prices.usdt-egp.body.p001",
-   "prices.usdt-sar.body.p001",
-   "prices.usdt-brl.body.p001"
-  ]
+  "failed": []
  }
 }

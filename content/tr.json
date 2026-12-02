@@ -492,10 +492,12 @@
  "disclaimer.body.p011": "## Üçüncü taraf siteler",
  "disclaimer.body.p012": "Site, sahibi olmadığımız platform ve web sitelerine bağlantılar içerir. Bu sitelerin içeriklerinden, kullanım koşullarından veya gizlilik politikalarından sorumlu değiliz.",
  "disclaimer.body.p013": "Bu sayfa en son 1 Aralık 2026 tarihinde güncellenmiştir.",
+ "prices.usdt-sar.body.p001": "> **Yasal not:** Suudi Arabistan düzenleyicileri sanal para ticaretini lisanslamaz ve düzenlemez. Yetkisiz Menkul Kıymet Faaliyetlerine Karşı Farkındalık Daimi Komitesi, Ağustos 2018'de sanal para birimlerinin Krallık içinde düzenlenmediğini belirtti (resmi açıklama: [https://cma.gov.sa/en/MediaCenter/PR/Pages/Virtual_Currencies.aspx](https://cma.gov.sa/en/MediaCenter/PR/Pages/Virtual_Currencies.aspx)). Maliye Bakanlığı ise Ağustos 2019'da bunlarla işlem yapmaya veya bunlara yatırım yapmaya karşı uyarıda bulundu (resmi açıklama: [https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news21082019.aspx](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news21082019.aspx)). 2026 yılı sonu itibarıyla Krallık'ta kripto platformlar için hâlâ bir lisanslama rejimi bulunmamaktadır. Bu sayfa yalnızca bilgilendirme amaçlıdır ve işlem yapma teşviki değildir.",
+ "prices.usdt-brl.body.p001": "> **Yasal not:** Brezilya'da kripto para yasaldır ve düzenlenmektedir. 14.478/2022 sayılı Kanun (resmi metin: [https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14478.htm](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14478.htm)), sanal varlık hizmetleri için çerçeveyi belirlemiştir. Brezilya Merkez Bankası ise Kasım 2025 tarihli BCB 520 sayılı Karar uyarınca platformları lisanslamakta ve denetlemektedir (BCB notu: [https://www.bcb.gov.br/en/pressdetail/2639/nota](https://www.bcb.gov.br/en/pressdetail/2639/nota)); bu karar 2026'da değiştirilmiştir. İşlemlerden elde edilen kârlar vergiye tabi olabilir. Bu sayfa yalnızca bilgilendirme amaçlıdır ve işlem yapma önerisi değildir.",
  "_meta": {
   "lang": "tr",
   "model": "anthropic/claude-haiku-5.5",
-  "generated_at": "2026-12-02T17:13:04Z",
+  "generated_at": "2026-12-02T17:16:07Z",
   "hashes": {
    "common.nav.prices": "3f6ef31cfaf2",
    "common.nav.ads": "5ee530880dab",
@@ -993,9 +995,6 @@
    "disclaimer.body.p012": "627140b00f42",
    "disclaimer.body.p013": "bea718131ab3"
   },
-  "failed": [
-   "prices.usdt-sar.body.p001",
-   "prices.usdt-brl.body.p001"
-  ]
+  "failed": []
  }
 }
