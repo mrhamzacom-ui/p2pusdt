@@ -113,7 +113,7 @@ def translate_batch(items, lang_name):
 
 def placeholders_ok(src, dst):
     import re
-    p = lambda s: sorted(re.findall(r"\{[^{}]+\}|https?://\S+", s))
+    p = lambda s: sorted(re.findall(r"\{[^{}]+\}|https?://[^\s)\]]+", s))
     return p(src) == p(dst)
 
 
