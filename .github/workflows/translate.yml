@@ -1,6 +1,10 @@
 name: Translate site content
 on:
   workflow_dispatch:
+    inputs:
+      langs:
+        description: 'Comma-separated locale codes (e.g. es) - empty means all'
+        default: ''
 permissions:
   contents: write
 jobs:
@@ -15,6 +19,7 @@ jobs:
       - run: python scripts/translate_content.py
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_LANGS: ${{ github.event.inputs.langs }}
       - name: Commit locale files if changed
         run: |
           git config user.name "github-actions[bot]"
