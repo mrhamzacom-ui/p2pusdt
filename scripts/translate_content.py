@@ -14,7 +14,12 @@ import hashlib, json, os, sys, time, urllib.request
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(BASE, "content")
 API_URL = "https://openrouter.ai/api/v1/chat/completions"
-MODEL = os.environ.get("OPENROUTER_MODEL", "anthropic/claude-haiku-4.5")
+MODELS = ([os.environ["OPENROUTER_MODEL"]] if os.environ.get("OPENROUTER_MODEL") else []) + [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-4o-mini",
+    "anthropic/claude-haiku-4.5",
+]
+MODEL = MODELS[0]  # active model, switched on 404
 KEY = os.environ.get("OPENROUTER_API_KEY", "")
 LANGS = {
     "es": "Spanish", "fr": "French", "de": "German", "zh": "Simplified Chinese",
@@ -38,23 +43,38 @@ def h(text):
     return hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
 
 
-def call_api(messages, tries=3):
-    body = json.dumps({
-        "model": MODEL,
-        "messages": messages,
-        "temperature": 0.2,
-        "response_format": {"type": "json_object"},
-    }).encode("utf-8")
-    for attempt in range(tries):
-        try:
-            req = urllib.request.Request(API_URL, data=body, headers={
-                **HDRS, "Authorization": "Bearer " + KEY})
-            with urllib.request.urlopen(req, timeout=120) as r:
-                data = json.loads(r.read().decode("utf-8"))
-            return data["choices"][0]["message"]["content"]
-        except Exception as e:
-            log("api error (attempt %d): %s" % (attempt + 1, e))
-            time.sleep(4 * (attempt + 1))
+def call_api(messages, tries=2):
+    global MODEL
+    start = MODELS.index(MODEL) if MODEL in MODELS else 0
+    for mi in range(start, len(MODELS)):
+        model = MODELS[mi]
+        body = json.dumps({
+            "model": model,
+            "messages": messages,
+            "temperature": 0.2,
+            "response_format": {"type": "json_object"},
+        }).encode("utf-8")
+        for attempt in range(tries):
+            try:
+                req = urllib.request.Request(API_URL, data=body, headers={
+                    **HDRS, "Authorization": "Bearer " + KEY})
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    data = json.loads(r.read().decode("utf-8"))
+                if model != MODEL:
+                    log("switched model: %s -> %s" % (MODEL, model))
+                    MODEL = model
+                return data["choices"][0]["message"]["content"]
+            except urllib.error.HTTPError as e:
+                log("api error %s (model %s, attempt %d)" % (e.code, model, attempt + 1))
+                if e.code in (401, 402, 403):
+                    log("fatal auth/billing error, aborting")
+                    sys.exit(1)
+                if e.code == 404:
+                    break  # next model
+                time.sleep(4 * (attempt + 1))
+            except Exception as e:
+                log("api error (model %s, attempt %d): %s" % (model, attempt + 1, e))
+                time.sleep(4 * (attempt + 1))
     return None
 
 
