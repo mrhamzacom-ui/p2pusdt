@@ -130,7 +130,10 @@ def main():
         if os.path.exists(path):
             existing = json.load(open(path, encoding="utf-8"))
         old_hashes = (existing.get("_meta") or {}).get("hashes") or {}
-        todo = [(k, v) for k, v in src.items() if old_hashes.get(k) != h(v)]
+        prev = {k: v for k, v in existing.items() if k != "_meta"}
+        todo = [(k, v) for k, v in src.items()
+                if old_hashes.get(k) != h(v)
+                or not str(prev.get(k) or "").strip()]
         log("%s: %d keys to translate (%d kept)" % (lang, len(todo), len(src) - len(todo)))
         out = dict(existing)
         out.pop("_meta", None)
