@@ -65,7 +65,11 @@ def call_api(messages, tries=2):
                     MODEL = model
                 return data["choices"][0]["message"]["content"]
             except urllib.error.HTTPError as e:
-                log("api error %s (model %s, attempt %d)" % (e.code, model, attempt + 1))
+                try:
+                    ebody = e.read().decode("utf-8", "replace")[:300]
+                except Exception:
+                    ebody = ""
+                log("api error %s (model %s, attempt %d): %s" % (e.code, model, attempt + 1, ebody))
                 if e.code in (401, 402, 403):
                     log("fatal auth/billing error, aborting")
                     sys.exit(1)
