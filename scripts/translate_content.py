@@ -22,6 +22,10 @@ LANGS = {
 }
 KEEP = ("USDT", "P2P", "P2PUSDT", "Binance", "OKX", "Bybit",
         "EGP", "SAR", "BRL", "AED", "TRY", "NGN", "INR", "PKR", "CNY", "IDR")
+ONLY = os.environ.get("OPENROUTER_LANGS", "")
+if ONLY:
+    _keep = {x.strip() for x in ONLY.split(",") if x.strip()}
+    LANGS = {k: v for k, v in LANGS.items() if k in _keep}
 BATCH = 40
 HDRS = {"Content-Type": "application/json", "User-Agent": "p2pusdt-translate/1.0"}
 
