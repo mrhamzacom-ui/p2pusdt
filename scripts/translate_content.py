@@ -155,6 +155,10 @@ def main():
             if isinstance(t, str) and t.strip() and placeholders_ok(src[k], t):
                 out[k] = t
                 failed.remove(k)
+        # point internal locale links at this locale instead of /en/
+        for k, v in list(out.items()):
+            if isinstance(v, str) and "/en/" in v:
+                out[k] = v.replace("](/en/", "](/%s/" % lang).replace('"/en/', '"/%s/' % lang)
         out["_meta"] = {"lang": lang, "model": MODEL,
                         "generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
                         "hashes": {k: h(v) for k, v in src.items()},
