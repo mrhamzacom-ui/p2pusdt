@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:31:00Z",
+  "generated_at": "2026-12-03T17:11:40Z",
   "note": "Top P2P USDT ads after filtering advertisers below 95% completion or 50 monthly orders. side 'buy' = price a user pays to buy USDT.",
   "pairs": {
     "USDT_EGP": {
@@ -7,15 +7,43 @@
         "buy": [
           {
             "side": "buy",
-            "price": 55.45,
-            "available": 664.85,
-            "min": 36500.0,
-            "max": 36501.0,
+            "price": 55.38,
+            "available": 680.93,
+            "min": 37650.0,
+            "max": 50000.0,
+            "payments": [
+              "Instapay",
+              "CIB | Commercial International Bank Egypt"
+            ],
+            "merchant": "M_UAE18",
+            "orders": 96,
+            "completion": 1.0
+          },
+          {
+            "side": "buy",
+            "price": 55.4,
+            "available": 422.99,
+            "min": 23350.0,
+            "max": 500000.0,
+            "payments": [
+              "Instapay",
+              "Banque Misr"
+            ],
+            "merchant": "Mohamedelsodany",
+            "orders": 72,
+            "completion": 1.0
+          },
+          {
+            "side": "buy",
+            "price": 55.44,
+            "available": 288.0,
+            "min": 15799.0,
+            "max": 15800.0,
             "payments": [
               "Instapay"
             ],
-            "merchant": "Horus-X",
-            "orders": 525,
+            "merchant": "Elmasry-om",
+            "orders": 100,
             "completion": 1.0
           },
           {
@@ -28,27 +56,12 @@
               "Instapay"
             ],
             "merchant": "omeralim",
-            "orders": 176,
+            "orders": 177,
             "completion": 1.0
           },
           {
             "side": "buy",
-            "price": 55.48,
-            "available": 15.25,
-            "min": 100.0,
-            "max": 500000.0,
-            "payments": [
-              "Instapay",
-              "Bank Transfer",
-              "Banque Misr"
-            ],
-            "merchant": "AbdoMo11",
-            "orders": 291,
-            "completion": 0.987
-          },
-          {
-            "side": "buy",
-            "price": 55.51,
+            "price": 55.49,
             "available": 4000.0,
             "min": 50000.0,
             "max": 54000.0,
@@ -61,6 +74,37 @@
             "merchant": "cryptobooss",
             "orders": 668,
             "completion": 0.98
+          },
+          {
+            "side": "buy",
+            "price": 55.49,
+            "available": 556.83,
+            "min": 10000.0,
+            "max": 930000.0,
+            "payments": [
+              "Instapay",
+              "Bank Transfer",
+              "Alex Bank",
+              "Banque Misr"
+            ],
+            "merchant": "RAXR",
+            "orders": 108,
+            "completion": 0.965
+          },
+          {
+            "side": "buy",
+            "price": 55.5,
+            "available": 474.14,
+            "min": 500.0,
+            "max": 90000.0,
+            "payments": [
+              "Instapay",
+              "Bank Transfer",
+              "Alex Bank"
+            ],
+            "merchant": "MR-So1o",
+            "orders": 618,
+            "completion": 1.0
           },
           {
             "side": "buy",
@@ -81,16 +125,19 @@
           },
           {
             "side": "buy",
-            "price": 55.53,
-            "available": 39.8,
-            "min": 2000.0,
-            "max": 500000.0,
+            "price": 55.52,
+            "available": 12321.42,
+            "min": 20000.0,
+            "max": 930000.0,
             "payments": [
+              "Bank Transfer",
+              "Alex Bank",
+              "Banque Misr",
               "Instapay"
             ],
-            "merchant": "pirate2",
-            "orders": 309,
-            "completion": 1.0
+            "merchant": "BlackMarketPro",
+            "orders": 906,
+            "completion": 0.994
           },
           {
             "side": "buy",
@@ -108,191 +155,143 @@
             "merchant": "HOOTINTRNATIONAL",
             "orders": 362,
             "completion": 1.0
-          },
-          {
-            "side": "buy",
-            "price": 55.53,
-            "available": 1137.71,
-            "min": 10000.0,
-            "max": 90000.0,
-            "payments": [
-              "Instapay",
-              "Bank Transfer",
-              "Ahlibank",
-              "National Bank of Egypt (NBE)",
-              "Banque Misr"
-            ],
-            "merchant": "MyDay_IsToday",
-            "orders": 584,
-            "completion": 0.997
-          },
-          {
-            "side": "buy",
-            "price": 55.53,
-            "available": 8392.98,
-            "min": 20000.0,
-            "max": 930000.0,
-            "payments": [
-              "Bank Transfer",
-              "Alex Bank",
-              "Banque Misr",
-              "Instapay"
-            ],
-            "merchant": "BlackMarketPro",
-            "orders": 901,
-            "completion": 0.994
-          },
-          {
-            "side": "buy",
-            "price": 55.54,
-            "available": 54.94,
-            "min": 2000.0,
-            "max": 5000.0,
-            "payments": [
-              "Instapay"
-            ],
-            "merchant": "Dokan_Elcrypto",
-            "orders": 167,
-            "completion": 0.989
           }
         ],
         "sell": [
           {
             "side": "sell",
-            "price": 55.62,
-            "available": 850.0,
-            "min": 46600.0,
-            "max": 46601.0,
+            "price": 55.65,
+            "available": 880.0,
+            "min": 48000.0,
+            "max": 49000.0,
             "payments": [
-              "VodafoneCash"
+              "VodafoneCash",
+              "OrangeCash",
+              "we Pay"
             ],
-            "merchant": "alpha200",
-            "orders": 590,
-            "completion": 0.982
+            "merchant": "AbooYasser",
+            "orders": 696,
+            "completion": 0.971
+          },
+          {
+            "side": "sell",
+            "price": 55.56,
+            "available": 200.0,
+            "min": 10000.0,
+            "max": 10001.0,
+            "payments": [
+              "VodafoneCash",
+              "OrangeCash",
+              "Axis"
+            ],
+            "merchant": "bebo 20",
+            "orders": 90,
+            "completion": 1.0
           },
           {
             "side": "sell",
             "price": 55.53,
-            "available": 657.85,
-            "min": 5000.0,
-            "max": 500000.0,
+            "available": 1005.0,
+            "min": 30000.0,
+            "max": 53900.0,
             "payments": [
               "VodafoneCash"
             ],
-            "merchant": "US_YOUSSEF",
-            "orders": 523,
+            "merchant": "Al_Mo_Salah",
+            "orders": 612,
+            "completion": 0.984
+          },
+          {
+            "side": "sell",
+            "price": 55.51,
+            "available": 1292.6,
+            "min": 10000.0,
+            "max": 930000.0,
+            "payments": [
+              "VodafoneCash"
+            ],
+            "merchant": "Trustpay-Egypt",
+            "orders": 618,
+            "completion": 0.986
+          },
+          {
+            "side": "sell",
+            "price": 55.51,
+            "available": 170.07,
+            "min": 5000.0,
+            "max": 930000.0,
+            "payments": [
+              "VodafoneCash"
+            ],
+            "merchant": "_Magdoline_",
+            "orders": 371,
             "completion": 0.987
           },
           {
             "side": "sell",
-            "price": 55.52,
-            "available": 190.0,
-            "min": 10000.0,
-            "max": 10001.0,
-            "payments": [
-              "VodafoneCash"
-            ],
-            "merchant": "Olamma9",
-            "orders": 132,
-            "completion": 0.964
-          },
-          {
-            "side": "sell",
-            "price": 55.51,
-            "available": 731.69,
-            "min": 15000.0,
-            "max": 930000.0,
-            "payments": [
-              "VodafoneCash"
-            ],
-            "merchant": "EL_SAIAD",
-            "orders": 897,
-            "completion": 0.999
-          },
-          {
-            "side": "sell",
-            "price": 55.51,
-            "available": 2108.32,
-            "min": 9000.0,
-            "max": 930000.0,
-            "payments": [
-              "VodafoneCash"
-            ],
-            "merchant": "Digital_Force",
-            "orders": 903,
-            "completion": 0.994
-          },
-          {
-            "side": "sell",
             "price": 55.5,
-            "available": 365.0,
-            "min": 19999.0,
-            "max": 20000.0,
-            "payments": [
-              "VodafoneCash",
-              "EtisalatCash",
-              "Axis",
-              "OrangeCash"
-            ],
-            "merchant": "MARYAM_P2P",
-            "orders": 696,
-            "completion": 0.998
-          },
-          {
-            "side": "sell",
-            "price": 55.5,
-            "available": 3555.35,
+            "available": 3073.98,
             "min": 8000.0,
             "max": 920000.0,
             "payments": [
               "VodafoneCash"
             ],
             "merchant": "__G__A__N__A__A__T__",
-            "orders": 2138,
+            "orders": 2150,
             "completion": 1.0
           },
           {
             "side": "sell",
             "price": 55.5,
-            "available": 2565.19,
-            "min": 25000.0,
-            "max": 930000.0,
+            "available": 200.07,
+            "min": 10000.0,
+            "max": 21600.0,
+            "payments": [
+              "VodafoneCash",
+              "EtisalatCash"
+            ],
+            "merchant": "A_F_A_R ",
+            "orders": 131,
+            "completion": 1.0
+          },
+          {
+            "side": "sell",
+            "price": 55.48,
+            "available": 39386.82,
+            "min": 5000.0,
+            "max": 500000.0,
             "payments": [
               "VodafoneCash"
             ],
-            "merchant": "Mr_Men3m",
-            "orders": 529,
-            "completion": 0.978
+            "merchant": "TheKnight99-__-",
+            "orders": 685,
+            "completion": 0.992
+          },
+          {
+            "side": "sell",
+            "price": 55.47,
+            "available": 2000.0,
+            "min": 20000.0,
+            "max": 100000.0,
+            "payments": [
+              "VodafoneCash"
+            ],
+            "merchant": "D_7bdo",
+            "orders": 384,
+            "completion": 0.96
           },
           {
             "side": "sell",
             "price": 55.45,
-            "available": 1040.23,
+            "available": 1122.0,
             "min": 7000.0,
             "max": 60000.0,
             "payments": [
               "VodafoneCash"
             ],
             "merchant": "ALAWxUsed",
-            "orders": 369,
+            "orders": 372,
             "completion": 0.977
-          },
-          {
-            "side": "sell",
-            "price": 55.44,
-            "available": 621.25,
-            "min": 11000.0,
-            "max": 500000.0,
-            "payments": [
-              "Axis",
-              "we Pay",
-              "OrangeCash",
-              "EtisalatCash",
-              "VodafoneCash"
-            ],
-            "merchant": "AL_FAHD_USDT",
-            "orders": 745,
-            "completion": 0.979
           }
         ]
       },
@@ -300,56 +299,10 @@
         "buy": [
           {
             "side": "buy",
-            "price": 55.44,
-            "available": 672.81,
-            "min": 20000.0,
-            "max": 37300.58,
-            "payments": [
-              "bank",
-              "InstaPay",
-              "Banque Misr",
-              "Mashreq Bank",
-              "CIB Bank",
-              "Emirates NBD",
-              "First Abu Dhabi Bank",
-              "National Bank of Egypt"
-            ],
-            "merchant": "__{:NEXT:}__",
-            "orders": 10358,
-            "completion": 0.9633
-          },
-          {
-            "side": "buy",
-            "price": 55.5,
-            "available": 78.5,
-            "min": 2000.0,
-            "max": 4356.75,
-            "payments": [
-              "InstaPay"
-            ],
-            "merchant": "MASTER-CRYPTO",
-            "orders": 5020,
-            "completion": 0.9666
-          },
-          {
-            "side": "buy",
-            "price": 55.54,
-            "available": 170.24,
-            "min": 4000.0,
-            "max": 9455.12,
-            "payments": [
-              "InstaPay"
-            ],
-            "merchant": "YOUSSEFGA.",
-            "orders": 9921,
-            "completion": 0.9928
-          },
-          {
-            "side": "buy",
-            "price": 55.54,
+            "price": 55.43,
             "available": 512.46,
             "min": 20000.0,
-            "max": 28462.02,
+            "max": 28405.65,
             "payments": [
               "bank",
               "InstaPay",
@@ -358,6 +311,45 @@
             "merchant": "GhosterX",
             "orders": 1651,
             "completion": 0.9927
+          },
+          {
+            "side": "buy",
+            "price": 55.43,
+            "available": 204.25,
+            "min": 1000.0,
+            "max": 11321.57,
+            "payments": [
+              "InstaPay"
+            ],
+            "merchant": "MOMENMOSTAFA",
+            "orders": 5971,
+            "completion": 0.9514
+          },
+          {
+            "side": "buy",
+            "price": 55.48,
+            "available": 389.28,
+            "min": 5000.0,
+            "max": 21597.25,
+            "payments": [
+              "InstaPay"
+            ],
+            "merchant": "Dr.Ryze",
+            "orders": 347,
+            "completion": 0.9506
+          },
+          {
+            "side": "buy",
+            "price": 55.5,
+            "available": 259.72,
+            "min": 2000.0,
+            "max": 14414.46,
+            "payments": [
+              "InstaPay"
+            ],
+            "merchant": "AR13",
+            "orders": 499,
+            "completion": 0.9784
           },
           {
             "side": "buy",
@@ -374,49 +366,55 @@
           },
           {
             "side": "buy",
+            "price": 55.57,
+            "available": 1021.65,
+            "min": 15000.0,
+            "max": 56773.09,
+            "payments": [
+              "bank"
+            ],
+            "merchant": "pro-merchant",
+            "orders": 601,
+            "completion": 0.974
+          },
+          {
+            "side": "buy",
             "price": 55.58,
-            "available": 461.62,
+            "available": 6098.93,
+            "min": 50000.0,
+            "max": 338978.52,
+            "payments": [
+              "InstaPay"
+            ],
+            "merchant": "NAFE3",
+            "orders": 4303,
+            "completion": 0.9853
+          },
+          {
+            "side": "buy",
+            "price": 55.58,
+            "available": 425.82,
             "min": 1000.0,
-            "max": 25656.83,
+            "max": 23667.07,
             "payments": [
               "InstaPay"
             ],
             "merchant": "mtx10",
-            "orders": 97,
-            "completion": 0.9509
+            "orders": 98,
+            "completion": 0.9514
           },
           {
             "side": "buy",
-            "price": 55.59,
-            "available": 1536.16,
-            "min": 30000.0,
-            "max": 85395.13,
-            "payments": [
-              "bank",
-              "Bank of Alexandria",
-              "InstaPay",
-              "Banque Misr",
-              "NBK",
-              "CIB Bank",
-              "Emirates NBD",
-              "First Abu Dhabi Bank"
-            ],
-            "merchant": "Hondaa",
-            "orders": 9843,
-            "completion": 0.9829
-          },
-          {
-            "side": "buy",
-            "price": 55.59,
-            "available": 83.48,
+            "price": 55.58,
+            "available": 481.15,
             "min": 1000.0,
-            "max": 4640.65,
+            "max": 26742.31,
             "payments": [
               "InstaPay"
             ],
-            "merchant": "Y0U5EF",
-            "orders": 688,
-            "completion": 0.969
+            "merchant": "Mazen2",
+            "orders": 218,
+            "completion": 0.9688
           },
           {
             "side": "buy",
@@ -434,75 +432,60 @@
             "merchant": "Jookerr",
             "orders": 2217,
             "completion": 0.9779
-          },
-          {
-            "side": "buy",
-            "price": 55.62,
-            "available": 291.74,
-            "min": 1000.0,
-            "max": 16226.57,
-            "payments": [
-              "InstaPay"
-            ],
-            "merchant": "Jesem",
-            "orders": 1464,
-            "completion": 0.9753
           }
         ],
         "sell": [
           {
             "side": "sell",
-            "price": 55.71,
-            "available": 454.84,
-            "min": 5000.0,
-            "max": 25339.13,
-            "payments": [
-              "Orange Egypt",
-              "Qahera Cash",
-              "Vodafone cash"
-            ],
-            "merchant": "₮_ELPROFSOOR_U_S_D",
-            "orders": 229,
-            "completion": 0.9581
-          },
-          {
-            "side": "sell",
             "price": 55.7,
-            "available": 114.53,
+            "available": 22.53,
             "min": 1000.0,
-            "max": 6379.32,
+            "max": 1254.92,
             "payments": [
               "Vodafone cash"
             ],
             "merchant": "MAFIADOLLAR",
-            "orders": 2403,
-            "completion": 0.9509
+            "orders": 2408,
+            "completion": 0.951
           },
           {
             "side": "sell",
-            "price": 55.63,
-            "available": 8742.21,
+            "price": 55.59,
+            "available": 7149.28,
+            "min": 10000.0,
+            "max": 60000.0,
+            "payments": [
+              "Vodafone cash"
+            ],
+            "merchant": "O_W_E_N",
+            "orders": 5854,
+            "completion": 0.9994
+          },
+          {
+            "side": "sell",
+            "price": 55.58,
+            "available": 647.0,
+            "min": 3000.0,
+            "max": 35960.26,
+            "payments": [
+              "Vodafone cash"
+            ],
+            "merchant": "Raynoxx$$$$",
+            "orders": 1136,
+            "completion": 0.9562
+          },
+          {
+            "side": "sell",
+            "price": 55.57,
+            "available": 15042.37,
             "min": 10000.0,
             "max": 120000.0,
             "payments": [
               "Vodafone cash"
             ],
-            "merchant": "O_W_E_N",
-            "orders": 5847,
-            "completion": 0.9994
-          },
-          {
-            "side": "sell",
-            "price": 55.62,
-            "available": 2978.75,
-            "min": 10000.0,
-            "max": 165678.07,
-            "payments": [
-              "Vodafone cash"
-            ],
-            "merchant": "ABoALi1232",
-            "orders": 4128,
-            "completion": 0.9868
+            "merchant": "T-h-eRiddler",
+            "orders": 6779,
+            "completion": 0.9991
           },
           {
             "side": "sell",
@@ -528,65 +511,62 @@
               "Vodafone cash"
             ],
             "merchant": "cheva",
-            "orders": 6342,
+            "orders": 6346,
             "completion": 0.9985
           },
           {
             "side": "sell",
             "price": 55.52,
-            "available": 144.02,
+            "available": 10000.0,
+            "min": 10000.0,
+            "max": 555200.0,
+            "payments": [
+              "Vodafone cash"
+            ],
+            "merchant": "ABoALi1232",
+            "orders": 4130,
+            "completion": 0.9868
+          },
+          {
+            "side": "sell",
+            "price": 55.52,
+            "available": 133.18,
             "min": 500.0,
-            "max": 7995.99,
+            "max": 7394.15,
             "payments": [
               "Vodafone cash"
             ],
             "merchant": "E.A.M.A",
-            "orders": 792,
-            "completion": 0.9565
+            "orders": 793,
+            "completion": 0.9554
           },
           {
             "side": "sell",
             "price": 55.51,
-            "available": 142.7,
+            "available": 116.68,
             "min": 200.0,
-            "max": 7921.27,
+            "max": 6476.9,
             "payments": [
               "Orange Egypt",
               "Vodafone cash"
             ],
             "merchant": "shadad20",
-            "orders": 4426,
+            "orders": 4431,
             "completion": 0.959
           },
           {
             "side": "sell",
             "price": 55.5,
-            "available": 216.71,
+            "available": 1399.47,
             "min": 100.0,
-            "max": 12027.4,
+            "max": 77670.58,
             "payments": [
               "Orange Egypt",
               "Vodafone cash"
             ],
             "merchant": "Khafaga_X7",
-            "orders": 9532,
+            "orders": 9539,
             "completion": 0.9658
-          },
-          {
-            "side": "sell",
-            "price": 55.4,
-            "available": 3000.0,
-            "min": 2000.0,
-            "max": 166200.0,
-            "payments": [
-              "Banki Wallet",
-              "Orange Egypt",
-              "Fawry",
-              "Vodafone cash"
-            ],
-            "merchant": "Mohamed-fa",
-            "orders": 3243,
-            "completion": 0.9637
           }
         ]
       },
@@ -594,43 +574,43 @@
         "buy": [
           {
             "side": "buy",
-            "price": 55.5,
-            "available": 1479.342,
-            "min": 10000.0,
-            "max": 82103.48,
+            "price": 55.47,
+            "available": 927.7433,
+            "min": 20000.0,
+            "max": 51461.92,
             "payments": [],
-            "merchant": "_AHMED_",
-            "orders": 1101,
+            "merchant": "elpop",
+            "orders": 73,
+            "completion": 0.97
+          },
+          {
+            "side": "buy",
+            "price": 55.48,
+            "available": 257.8358,
+            "min": 7000.0,
+            "max": 14304.73,
+            "payments": [],
+            "merchant": "mariooo2",
+            "orders": 341,
             "completion": 1.0
           },
           {
             "side": "buy",
-            "price": 55.5,
-            "available": 271.2442,
-            "min": 10000.0,
-            "max": 15054.05,
-            "payments": [],
-            "merchant": "Flashcrypto1",
-            "orders": 99,
-            "completion": 1.0
-          },
-          {
-            "side": "buy",
-            "price": 55.5,
-            "available": 160.8877,
+            "price": 55.48,
+            "available": 93.2958,
             "min": 3000.0,
-            "max": 8929.26,
+            "max": 5176.05,
             "payments": [],
             "merchant": "Respect3",
-            "orders": 400,
+            "orders": 401,
             "completion": 0.99
           },
           {
             "side": "buy",
-            "price": 55.52,
+            "price": 55.49,
             "available": 556.9041,
             "min": 10000.0,
-            "max": 30919.31,
+            "max": 30902.6,
             "payments": [],
             "merchant": "APÉX",
             "orders": 472,
@@ -638,25 +618,58 @@
           },
           {
             "side": "buy",
-            "price": 55.54,
-            "available": 93.6751,
-            "min": 5000.0,
-            "max": 5202.71,
+            "price": 55.49,
+            "available": 345.0174,
+            "min": 1000.0,
+            "max": 19145.01,
             "payments": [],
-            "merchant": "QUEENZ",
-            "orders": 396,
+            "merchant": "EGMSG",
+            "orders": 1768,
+            "completion": 0.98
+          },
+          {
+            "side": "buy",
+            "price": 55.5,
+            "available": 847.2837,
+            "min": 1150.0,
+            "max": 47024.24,
+            "payments": [],
+            "merchant": "mooteust",
+            "orders": 1553,
             "completion": 0.99
           },
           {
             "side": "buy",
-            "price": 55.55,
-            "available": 361.3569,
-            "min": 1000.0,
-            "max": 20073.37,
+            "price": 55.5,
+            "available": 97.7898,
+            "min": 3000.0,
+            "max": 5427.33,
             "payments": [],
-            "merchant": "EGMSG",
-            "orders": 1755,
+            "merchant": "ahmedkhalil",
+            "orders": 471,
             "completion": 0.98
+          },
+          {
+            "side": "buy",
+            "price": 55.51,
+            "available": 1162.1607,
+            "min": 3000.0,
+            "max": 64511.54,
+            "payments": [],
+            "merchant": ".~.FastStorm.~.",
+            "orders": 613,
+            "completion": 0.96
+          },
+          {
+            "side": "buy",
+            "price": 55.51,
+            "available": 708.0001,
+            "min": 10000.0,
+            "max": 39301.08,
+            "payments": [],
+            "merchant": "Ezz.Elcomanda",
+            "orders": 169,
+            "completion": 0.96
           },
           {
             "side": "buy",
@@ -668,102 +681,80 @@
             "merchant": "Mohamed_Zed",
             "orders": 536,
             "completion": 0.95
-          },
-          {
-            "side": "buy",
-            "price": 55.56,
-            "available": 580.1178,
-            "min": 160.0,
-            "max": 32231.34,
-            "payments": [],
-            "merchant": "3ZAB",
-            "orders": 721,
-            "completion": 0.99
-          },
-          {
-            "side": "buy",
-            "price": 55.61,
-            "available": 522.3463,
-            "min": 500.0,
-            "max": 29047.67,
-            "payments": [],
-            "merchant": "Rain_Breeze",
-            "orders": 1176,
-            "completion": 0.99
-          },
-          {
-            "side": "buy",
-            "price": 55.64,
-            "available": 2366.2502,
-            "min": 4000.0,
-            "max": 131658.16,
-            "payments": [],
-            "merchant": "Abdoabaas",
-            "orders": 568,
-            "completion": 1.0
           }
         ],
         "sell": [
           {
             "side": "sell",
-            "price": 55.61,
-            "available": 688.6968,
-            "min": 3000.0,
-            "max": 38298.42,
+            "price": 55.62,
+            "available": 92.9786,
+            "min": 5000.0,
+            "max": 5171.46,
             "payments": [],
-            "merchant": "Gunner14",
-            "orders": 676,
-            "completion": 0.97
+            "merchant": "Nour1997",
+            "orders": 267,
+            "completion": 0.99
+          },
+          {
+            "side": "sell",
+            "price": 55.62,
+            "available": 328.3317,
+            "min": 5000.0,
+            "max": 18261.8,
+            "payments": [],
+            "merchant": "ALEX8251",
+            "orders": 111,
+            "completion": 0.98
           },
           {
             "side": "sell",
             "price": 55.61,
-            "available": 93.8998,
-            "min": 1000.0,
-            "max": 5221.76,
-            "payments": [],
-            "merchant": "Great_Dealer",
-            "orders": 779,
-            "completion": 0.95
-          },
-          {
-            "side": "sell",
-            "price": 55.56,
-            "available": 88734.2682,
+            "available": 832.2908,
             "min": 10000.0,
-            "max": 240000.0,
+            "max": 46283.69,
             "payments": [],
-            "merchant": "Random.",
-            "orders": 4211,
+            "merchant": "abomakha",
+            "orders": 105,
             "completion": 0.99
           },
           {
             "side": "sell",
-            "price": 55.55,
-            "available": 53012.0089,
+            "price": 55.61,
+            "available": 468.9984,
             "min": 5000.0,
-            "max": 1500000.0,
+            "max": 26081.0,
             "payments": [],
-            "merchant": "BOoODa",
-            "orders": 559,
+            "merchant": "gaafer",
+            "orders": 197,
+            "completion": 0.98
+          },
+          {
+            "side": "sell",
+            "price": 55.6,
+            "available": 2746.7514,
+            "min": 15000.0,
+            "max": 152719.37,
+            "payments": [],
+            "merchant": "EXODIA-",
+            "orders": 1042,
+            "completion": 1.0
+          },
+          {
+            "side": "sell",
+            "price": 55.6,
+            "available": 422.0509,
+            "min": 2000.0,
+            "max": 23466.03,
+            "payments": [],
+            "merchant": "Coinzy",
+            "orders": 3285,
             "completion": 0.99
           },
           {
             "side": "sell",
-            "price": 55.55,
-            "available": 137.3719,
-            "min": 500.0,
-            "max": 7631.0,
-            "payments": [],
-            "merchant": "AhmedShika",
-            "orders": 727,
-            "completion": 0.96
-          },
-          {
-            "side": "sell",
-            "price": 55.51,
+            "price": 55.6,
             "available": 150.0,
-            "min": 5000.0,
+            "min": 7000.0,
             "max": 8000.0,
             "payments": [],
             "merchant": "Xpr55",
@@ -772,47 +763,36 @@
           },
           {
             "side": "sell",
-            "price": 55.5,
-            "available": 200.0,
-            "min": 800.0,
-            "max": 11100.0,
+            "price": 55.56,
+            "available": 50.8078,
+            "min": 2001.0,
+            "max": 2822.88,
             "payments": [],
-            "merchant": "Eldrwy",
-            "orders": 957,
-            "completion": 0.99
+            "merchant": "hassn",
+            "orders": 929,
+            "completion": 1.0
           },
           {
             "side": "sell",
-            "price": 55.5,
-            "available": 12.0,
+            "price": 55.55,
+            "available": 188.299,
             "min": 100.0,
-            "max": 666.0,
+            "max": 1000.0,
             "payments": [],
-            "merchant": "AHMED__HESHAM",
-            "orders": 324,
+            "merchant": "hema_2822",
+            "orders": 431,
             "completion": 0.98
           },
           {
             "side": "sell",
-            "price": 55.45,
-            "available": 921.6922,
-            "min": 5000.0,
-            "max": 51107.83,
+            "price": 55.55,
+            "available": 68.5576,
+            "min": 500.0,
+            "max": 3808.37,
             "payments": [],
-            "merchant": "Khaled-JP",
-            "orders": 876,
-            "completion": 0.98
-          },
-          {
-            "side": "sell",
-            "price": 55.45,
-            "available": 100.0,
-            "min": 300.0,
-            "max": 1500.0,
-            "payments": [],
-            "merchant": "EsraaAdel",
-            "orders": 1051,
-            "completion": 0.99
+            "merchant": "AhmedShika",
+            "orders": 735,
+            "completion": 0.96
           }
         ]
       }
@@ -823,20 +803,20 @@
           {
             "side": "buy",
             "price": 3.82,
-            "available": 26701.56,
+            "available": 4640.23,
             "min": 5000.0,
             "max": 1000000.0,
             "payments": [
               "Al Rajhi Bank"
             ],
             "merchant": "⭐ ⭐ Fast ⭐  ⭐",
-            "orders": 81,
+            "orders": 83,
             "completion": 1.0
           },
           {
             "side": "buy",
             "price": 3.82,
-            "available": 85776.48,
+            "available": 76010.01,
             "min": 15000.0,
             "max": 700000.0,
             "payments": [
@@ -869,7 +849,7 @@
           {
             "side": "buy",
             "price": 3.82,
-            "available": 118055.01,
+            "available": 120674.77,
             "min": 10000.0,
             "max": 1000000.0,
             "payments": [
@@ -881,39 +861,6 @@
             ],
             "merchant": "RayanUSDT",
             "orders": 454,
-            "completion": 1.0
-          },
-          {
-            "side": "buy",
-            "price": 3.83,
-            "available": 30376.19,
-            "min": 10000.0,
-            "max": 10000000.0,
-            "payments": [
-              "Saudi National Bank (AlAhli Bank)",
-              "Alinma Bank",
-              "Bank Transfer",
-              "Al Rajhi Bank"
-            ],
-            "merchant": "ARROGATE-GCC",
-            "orders": 83,
-            "completion": 1.0
-          },
-          {
-            "side": "buy",
-            "price": 3.83,
-            "available": 12280.08,
-            "min": 10000.0,
-            "max": 1000000.0,
-            "payments": [
-              "Al Rajhi Bank",
-              "Bank Transfer",
-              "Saudi National Bank (AlAhli Bank)",
-              "Alinma Bank",
-              "Transfers with specific bank"
-            ],
-            "merchant": "BaderUSD",
-            "orders": 142,
             "completion": 1.0
           },
           {
@@ -969,7 +916,20 @@
           {
             "side": "buy",
             "price": 3.83,
-            "available": 10383.24,
+            "available": 10000.0,
+            "min": 6000.0,
+            "max": 100000.0,
+            "payments": [
+              "Bank Transfer"
+            ],
+            "merchant": "MOUSA-ALRAMYAN",
+            "orders": 165,
+            "completion": 0.994
+          },
+          {
+            "side": "buy",
+            "price": 3.83,
+            "available": 14078.61,
             "min": 4000.0,
             "max": 100000.0,
             "payments": [
@@ -1011,14 +971,15 @@
           {
             "side": "sell",
             "price": 3.86,
-            "available": 63.29,
+            "available": 62.95,
             "min": 100.0,
-            "max": 630.0,
+            "max": 243.0,
             "payments": [
-              "stc pay"
+              "stc pay",
+              "barq"
             ],
             "merchant": "MrBoss70",
-            "orders": 178,
+            "orders": 179,
             "completion": 0.995
           },
           {
@@ -1091,35 +1052,35 @@
               "Al Rajhi Bank"
             ],
             "merchant": "Only_saudi77",
-            "orders": 519,
+            "orders": 524,
             "completion": 0.967
           },
           {
             "side": "sell",
             "price": 3.85,
-            "available": 168.07,
-            "min": 10.0,
-            "max": 898.0,
+            "available": 84.42,
+            "min": 100.0,
+            "max": 325.0,
             "payments": [
               "barq"
             ],
-            "merchant": "Mumtaz_Fastpay",
-            "orders": 395,
-            "completion": 0.962
+            "merchant": "mrbeast05",
+            "orders": 99,
+            "completion": 0.99
           },
           {
             "side": "sell",
-            "price": 3.84,
-            "available": 297.7,
-            "min": 50.0,
-            "max": 1500.0,
+            "price": 3.85,
+            "available": 54.93,
+            "min": 100.0,
+            "max": 300.0,
             "payments": [
               "barq",
-              "urpay"
+              "stc pay"
             ],
-            "merchant": "-Khulod",
-            "orders": 520,
-            "completion": 0.967
+            "merchant": "PUKHTOON_EXCHANGER",
+            "orders": 722,
+            "completion": 0.996
           }
         ]
       },
@@ -1220,19 +1181,6 @@
           },
           {
             "side": "buy",
-            "price": 3.92,
-            "available": 100.0,
-            "min": 150.0,
-            "max": 390.0,
-            "payments": [
-              "UrPay"
-            ],
-            "merchant": "Crypto.Layman",
-            "orders": 667,
-            "completion": 0.9794
-          },
-          {
-            "side": "buy",
             "price": 3.94,
             "available": 323.0,
             "min": 1272.62,
@@ -1266,15 +1214,28 @@
           {
             "side": "buy",
             "price": 3.95,
-            "available": 21316.5,
+            "available": 15126.5,
             "min": 1000.0,
-            "max": 84200.19,
+            "max": 59749.69,
             "payments": [
               "bank"
             ],
             "merchant": "Abdullah-P2P",
             "orders": 6773,
             "completion": 0.9928
+          },
+          {
+            "side": "buy",
+            "price": 3.95,
+            "available": 6264.14,
+            "min": 10000.0,
+            "max": 24743.35,
+            "payments": [
+              "Cash in Person"
+            ],
+            "merchant": "K-MM",
+            "orders": 1121,
+            "completion": 0.9964
           }
         ],
         "sell": [
@@ -1346,8 +1307,21 @@
               "UrPay"
             ],
             "merchant": "إبوعبدالله",
-            "orders": 1803,
+            "orders": 1805,
             "completion": 0.9626
+          },
+          {
+            "side": "sell",
+            "price": 3.82,
+            "available": 147.0,
+            "min": 100.0,
+            "max": 561.54,
+            "payments": [
+              "Barq"
+            ],
+            "merchant": "Umar66",
+            "orders": 416,
+            "completion": 0.9904
           },
           {
             "side": "sell",
@@ -1389,38 +1363,22 @@
               "Barq"
             ],
             "merchant": "إبوعبدالله",
-            "orders": 1803,
+            "orders": 1805,
             "completion": 0.9626
           },
           {
             "side": "sell",
             "price": 3.81,
-            "available": 100.0,
-            "min": 90.0,
-            "max": 129.0,
+            "available": 59.84,
+            "min": 100.0,
+            "max": 227.99,
             "payments": [
+              "bank",
               "Mobile Pay",
               "D360"
             ],
-            "merchant": "Ansh077",
-            "orders": 3256,
-            "completion": 0.9512
-          },
-          {
-            "side": "sell",
-            "price": 3.8,
-            "available": 5179.0,
-            "min": 800.0,
-            "max": 19680.2,
-            "payments": [
-              "Al Rajhi Bank",
-              "Arab National Bank",
-              "UrPay",
-              "Barq",
-              "STC Pay"
-            ],
-            "merchant": "Dooff-",
-            "orders": 6756,
+            "merchant": "Mrb66",
+            "orders": 2067,
             "completion": 0.9805
           }
         ]
@@ -1440,13 +1398,24 @@
           },
           {
             "side": "buy",
+            "price": 3.93,
+            "available": 2853.1689,
+            "min": 1500.0,
+            "max": 6500.0,
+            "payments": [],
+            "merchant": "MYRXchange",
+            "orders": 712,
+            "completion": 0.98
+          },
+          {
+            "side": "buy",
             "price": 3.95,
-            "available": 5000.0,
+            "available": 3734.1774,
             "min": 2000.0,
-            "max": 19750.0,
+            "max": 14750.0,
             "payments": [],
             "merchant": "Ahmad42693399",
-            "orders": 131,
+            "orders": 133,
             "completion": 0.97
           },
           {
@@ -1457,7 +1426,7 @@
             "max": 10000.0,
             "payments": [],
             "merchant": "avemaria",
-            "orders": 279,
+            "orders": 280,
             "completion": 1.0
           },
           {
@@ -1474,12 +1443,12 @@
           {
             "side": "buy",
             "price": 3.97,
-            "available": 355.7321,
+            "available": 221.1765,
             "min": 500.0,
-            "max": 1412.25,
+            "max": 878.07,
             "payments": [],
             "merchant": "F_O_X_",
-            "orders": 165,
+            "orders": 166,
             "completion": 0.98
           },
           {
@@ -1496,9 +1465,9 @@
           {
             "side": "buy",
             "price": 3.98,
-            "available": 1349.3647,
+            "available": 1977.5054,
             "min": 2000.0,
-            "max": 5370.47,
+            "max": 7870.47,
             "payments": [],
             "merchant": "nonchalanttt",
             "orders": 101,
@@ -1507,12 +1476,12 @@
           {
             "side": "buy",
             "price": 3.99,
-            "available": 355.7321,
+            "available": 221.1765,
             "min": 400.0,
-            "max": 1419.37,
+            "max": 882.49,
             "payments": [],
             "merchant": "F_O_X_",
-            "orders": 165,
+            "orders": 166,
             "completion": 0.98
           },
           {
@@ -1523,22 +1492,22 @@
             "max": 5000.0,
             "payments": [],
             "merchant": "ALSNAID",
-            "orders": 302,
-            "completion": 1.0
-          },
-          {
-            "side": "buy",
-            "price": 4.0,
-            "available": 21988.5055,
-            "min": 1000.0,
-            "max": 10000.0,
-            "payments": [],
-            "merchant": "avemaria",
-            "orders": 279,
+            "orders": 303,
             "completion": 1.0
           }
         ],
         "sell": [
+          {
+            "side": "sell",
+            "price": 4.16,
+            "available": 86200.9306,
+            "min": 1000.0,
+            "max": 180000.0,
+            "payments": [],
+            "merchant": "kaitrade96",
+            "orders": 1229,
+            "completion": 0.99
+          },
           {
             "side": "sell",
             "price": 4.14,
@@ -1548,50 +1517,6 @@
             "payments": [],
             "merchant": "UPCRYPT",
             "orders": 112,
-            "completion": 1.0
-          },
-          {
-            "side": "sell",
-            "price": 4.14,
-            "available": 95086.2308,
-            "min": 1000.0,
-            "max": 180000.0,
-            "payments": [],
-            "merchant": "Goodday888",
-            "orders": 461,
-            "completion": 1.0
-          },
-          {
-            "side": "sell",
-            "price": 4.14,
-            "available": 66192.1601,
-            "min": 500.0,
-            "max": 50000.0,
-            "payments": [],
-            "merchant": "JackyChee",
-            "orders": 1371,
-            "completion": 0.99
-          },
-          {
-            "side": "sell",
-            "price": 4.06,
-            "available": 88549.0228,
-            "min": 100.0,
-            "max": 50000.0,
-            "payments": [],
-            "merchant": "JackyChee",
-            "orders": 1371,
-            "completion": 0.99
-          },
-          {
-            "side": "sell",
-            "price": 4.03,
-            "available": 4833.209,
-            "min": 100.0,
-            "max": 19477.83,
-            "payments": [],
-            "merchant": "PewPewPow.MY",
-            "orders": 172,
             "completion": 1.0
           },
           {
@@ -1608,17 +1533,6 @@
           {
             "side": "sell",
             "price": 3.85,
-            "available": 56364.9182,
-            "min": 50.0,
-            "max": 50000.0,
-            "payments": [],
-            "merchant": "JackyChee",
-            "orders": 1371,
-            "completion": 0.99
-          },
-          {
-            "side": "sell",
-            "price": 3.85,
             "available": 210.0,
             "min": 500.0,
             "max": 624.0,
@@ -1629,14 +1543,14 @@
           },
           {
             "side": "sell",
-            "price": 3.83,
-            "available": 500.0,
-            "min": 300.0,
-            "max": 500.0,
+            "price": 3.84,
+            "available": 129.9727,
+            "min": 100.0,
+            "max": 499.09,
             "payments": [],
-            "merchant": "sojun_khan",
-            "orders": 66,
-            "completion": 1.0
+            "merchant": "Muzammal333",
+            "orders": 288,
+            "completion": 0.99
           },
           {
             "side": "sell",
@@ -1648,6 +1562,17 @@
             "merchant": "علي١",
             "orders": 162,
             "completion": 0.98
+          },
+          {
+            "side": "sell",
+            "price": 3.8,
+            "available": 77884.1765,
+            "min": 200.0,
+            "max": 1500.0,
+            "payments": [],
+            "merchant": "shihabuddin",
+            "orders": 264,
+            "completion": 0.95
           }
         ]
       }
@@ -1657,10 +1582,10 @@
         "buy": [
           {
             "side": "buy",
-            "price": 5.667,
+            "price": 5.651,
             "available": 22306.8082,
             "min": 1500.0,
-            "max": 126412.68,
+            "max": 126055.77,
             "payments": [],
             "merchant": "Peloviski_DN",
             "orders": 716,
@@ -1668,80 +1593,91 @@
           },
           {
             "side": "buy",
-            "price": 5.669,
-            "available": 49750.0,
-            "min": 500.0,
-            "max": 150000.0,
+            "price": 5.654,
+            "available": 9426.5553,
+            "min": 400.0,
+            "max": 40000.0,
             "payments": [],
-            "merchant": "Silvercrypto",
-            "orders": 1868,
-            "completion": 0.98
+            "merchant": "KELLYINVESTMENT",
+            "orders": 736,
+            "completion": 1.0
           },
           {
             "side": "buy",
-            "price": 5.669,
-            "available": 4835.8692,
+            "price": 5.679,
+            "available": 4131.1046,
             "min": 100.0,
-            "max": 27414.53,
+            "max": 23460.53,
             "payments": [],
             "merchant": "Intermediação",
-            "orders": 2506,
+            "orders": 2509,
             "completion": 0.99
           },
           {
             "side": "buy",
-            "price": 5.67,
-            "available": 1048.0,
-            "min": 500.0,
-            "max": 5942.16,
-            "payments": [],
-            "merchant": "CambiosGN",
-            "orders": 569,
-            "completion": 0.99
-          },
-          {
-            "side": "buy",
-            "price": 5.674,
-            "available": 24817.0,
+            "price": 5.694,
+            "available": 23034.0,
             "min": 500.0,
             "max": 120000.0,
             "payments": [],
             "merchant": "RZ_DIGITAL",
-            "orders": 2770,
+            "orders": 2777,
             "completion": 0.98
           },
           {
             "side": "buy",
-            "price": 5.675,
+            "price": 5.695,
             "available": 8419.0085,
             "min": 200.0,
             "max": 30000.0,
             "payments": [],
             "merchant": "DANKELVIVN_BR",
-            "orders": 322,
+            "orders": 323,
             "completion": 0.99
           },
           {
             "side": "buy",
-            "price": 5.688,
-            "available": 4224.0,
+            "price": 5.697,
+            "available": 38839.0,
+            "min": 500.0,
+            "max": 150000.0,
+            "payments": [],
+            "merchant": "Silvercrypto",
+            "orders": 1869,
+            "completion": 0.98
+          },
+          {
+            "side": "buy",
+            "price": 5.697,
+            "available": 4575.0,
             "min": 100.0,
-            "max": 24026.0,
+            "max": 26063.0,
             "payments": [],
             "merchant": "ANDERSON.26",
-            "orders": 569,
+            "orders": 570,
             "completion": 0.99
           },
           {
             "side": "buy",
-            "price": 5.689,
-            "available": 2038.4975,
+            "price": 5.699,
+            "available": 1900.6877,
             "min": 300.0,
-            "max": 11597.01,
+            "max": 10832.01,
             "payments": [],
             "merchant": "EXPRESSO BF",
-            "orders": 335,
+            "orders": 336,
             "completion": 0.96
+          },
+          {
+            "side": "buy",
+            "price": 5.7,
+            "available": 1208.0,
+            "min": 500.0,
+            "max": 6885.6,
+            "payments": [],
+            "merchant": "CambiosGN",
+            "orders": 570,
+            "completion": 0.99
           },
           {
             "side": "buy",
@@ -1753,111 +1689,45 @@
             "merchant": "Peloviski_DN",
             "orders": 716,
             "completion": 0.99
-          },
-          {
-            "side": "buy",
-            "price": 5.738,
-            "available": 1555.6491,
-            "min": 50.0,
-            "max": 8926.31,
-            "payments": [],
-            "merchant": "Elsali",
-            "orders": 350,
-            "completion": 0.99
           }
         ],
         "sell": [
           {
             "side": "sell",
-            "price": 5.625,
-            "available": 349.0,
-            "min": 100.0,
-            "max": 1963.12,
-            "payments": [],
-            "merchant": "TRADINGDIGITAL",
-            "orders": 67,
-            "completion": 0.95
-          },
-          {
-            "side": "sell",
-            "price": 5.622,
-            "available": 282.7105,
-            "min": 50.0,
-            "max": 1589.39,
-            "payments": [],
-            "merchant": "YASOUL_DIGITAL",
-            "orders": 641,
-            "completion": 1.0
-          },
-          {
-            "side": "sell",
-            "price": 5.621,
-            "available": 35606.1955,
+            "price": 5.637,
+            "available": 35517.6701,
             "min": 1000.0,
             "max": 200000.0,
             "payments": [],
             "merchant": "Intermediação",
-            "orders": 2506,
+            "orders": 2509,
             "completion": 0.99
           },
           {
             "side": "sell",
-            "price": 5.62,
-            "available": 5000.0,
-            "min": 500.0,
-            "max": 28100.0,
-            "payments": [],
-            "merchant": "CambiosGN",
-            "orders": 569,
-            "completion": 0.99
-          },
-          {
-            "side": "sell",
-            "price": 5.618,
-            "available": 3567.6012,
-            "min": 1000.0,
-            "max": 20042.78,
-            "payments": [],
-            "merchant": "DANKELVIVN_BR",
-            "orders": 322,
-            "completion": 0.99
-          },
-          {
-            "side": "sell",
-            "price": 5.618,
-            "available": 3900.0,
-            "min": 1500.0,
-            "max": 21910.2,
-            "payments": [],
-            "merchant": "EXPRESSO BF",
-            "orders": 335,
-            "completion": 0.96
-          },
-          {
-            "side": "sell",
-            "price": 5.605,
+            "price": 5.636,
             "available": 50000.0,
             "min": 300.0,
             "max": 242550.0,
             "payments": [],
             "merchant": "ANDERSON.26",
-            "orders": 569,
+            "orders": 570,
             "completion": 0.99
           },
           {
             "side": "sell",
-            "price": 5.604,
-            "available": 37559.3478,
-            "min": 3000.0,
-            "max": 100000.0,
+            "price": 5.634,
+            "available": 3567.6012,
+            "min": 1000.0,
+            "max": 20099.86,
             "payments": [],
-            "merchant": "KELLYINVESTMENT",
-            "orders": 734,
-            "completion": 1.0
+            "merchant": "DANKELVIVN_BR",
+            "orders": 323,
+            "completion": 0.99
           },
           {
             "side": "sell",
-            "price": 5.602,
+            "price": 5.621,
             "available": 90284.0,
             "min": 5000.0,
             "max": 100000.0,
@@ -1868,13 +1738,68 @@
           },
           {
             "side": "sell",
-            "price": 5.6,
-            "available": 13555.0238,
-            "min": 1000.0,
-            "max": 75908.13,
+            "price": 5.621,
+            "available": 64000.1689,
+            "min": 2000.0,
+            "max": 260000.0,
             "payments": [],
-            "merchant": "SIMER-CAPITAL",
-            "orders": 959,
+            "merchant": "Peloviski_DN",
+            "orders": 716,
+            "completion": 0.99
+          },
+          {
+            "side": "sell",
+            "price": 5.62,
+            "available": 6573.1317,
+            "min": 500.0,
+            "max": 36941.0,
+            "payments": [],
+            "merchant": "CambiosGN",
+            "orders": 570,
+            "completion": 0.99
+          },
+          {
+            "side": "sell",
+            "price": 5.62,
+            "available": 4000.0,
+            "min": 1500.0,
+            "max": 21830.0,
+            "payments": [],
+            "merchant": "EXPRESSO BF",
+            "orders": 336,
+            "completion": 0.96
+          },
+          {
+            "side": "sell",
+            "price": 5.616,
+            "available": 282.7105,
+            "min": 50.0,
+            "max": 1587.7,
+            "payments": [],
+            "merchant": "YASOUL_DIGITAL",
+            "orders": 641,
+            "completion": 1.0
+          },
+          {
+            "side": "sell",
+            "price": 5.609,
+            "available": 37559.3478,
+            "min": 3000.0,
+            "max": 100000.0,
+            "payments": [],
+            "merchant": "KELLYINVESTMENT",
+            "orders": 736,
+            "completion": 1.0
+          },
+          {
+            "side": "sell",
+            "price": 5.607,
+            "available": 1165.2187,
+            "min": 100.0,
+            "max": 6533.38,
+            "payments": [],
+            "merchant": "Elsali",
+            "orders": 351,
             "completion": 0.99
           }
         ]
@@ -1884,22 +1809,22 @@
           {
             "side": "buy",
             "price": 5.73,
-            "available": 460.72,
+            "available": 408.37,
             "min": 48.0,
-            "max": 2639.92,
+            "max": 2339.96,
             "payments": [
               "PIX"
             ],
             "merchant": "Smart_P2P_",
-            "orders": 19676,
+            "orders": 19677,
             "completion": 0.9714
           },
           {
             "side": "buy",
             "price": 5.79,
-            "available": 1486.28,
+            "available": 1351.58,
             "min": 100.0,
-            "max": 8605.56,
+            "max": 7825.64,
             "payments": [
               "PIX",
               "ITAÚ"
@@ -1923,10 +1848,10 @@
           },
           {
             "side": "buy",
-            "price": 5.98,
+            "price": 6.0,
             "available": 2892.58,
             "min": 500.0,
-            "max": 17297.63,
+            "max": 17355.49,
             "payments": [
               "PIX"
             ],
@@ -1936,10 +1861,10 @@
           },
           {
             "side": "buy",
-            "price": 6.14,
+            "price": 6.17,
             "available": 594.93,
             "min": 6.0,
-            "max": 3652.89,
+            "max": 3670.74,
             "payments": [
               "PIX",
               "Whatsapp",
@@ -1950,15 +1875,15 @@
               "Mercadopago"
             ],
             "merchant": "befla",
-            "orders": 17482,
+            "orders": 17483,
             "completion": 0.9768
           },
           {
             "side": "buy",
-            "price": 6.7,
+            "price": 6.73,
             "available": 1000.0,
             "min": 50.0,
-            "max": 6700.0,
+            "max": 6730.0,
             "payments": [
               "bank",
               "PIX"
@@ -1970,14 +1895,14 @@
           {
             "side": "buy",
             "price": 7.0,
-            "available": 890.56,
+            "available": 609.35,
             "min": 50.0,
-            "max": 6233.92,
+            "max": 4265.45,
             "payments": [
               "PIX"
             ],
             "merchant": "RealTrader-Dio",
-            "orders": 4241,
+            "orders": 4242,
             "completion": 0.9558
           },
           {
@@ -1992,7 +1917,7 @@
               "Paysend"
             ],
             "merchant": "D0_Tradez_Chapchap",
-            "orders": 24300,
+            "orders": 24302,
             "completion": 0.9896
           },
           {
@@ -2007,26 +1932,53 @@
               "Paysend"
             ],
             "merchant": "D0_Tradez_Chapchap",
-            "orders": 24300,
+            "orders": 24302,
             "completion": 0.9896
           },
           {
             "side": "buy",
-            "price": 8.38,
+            "price": 8.41,
             "available": 594.93,
             "min": 50.0,
-            "max": 4985.54,
+            "max": 5003.39,
             "payments": [
               "bank",
               "PIX",
               "Banco do Brasil"
             ],
             "merchant": "befla",
-            "orders": 17482,
+            "orders": 17483,
             "completion": 0.9768
           }
         ],
         "sell": [
+          {
+            "side": "sell",
+            "price": 5.57,
+            "available": 1211.0,
+            "min": 100.0,
+            "max": 6745.27,
+            "payments": [
+              "PIX",
+              "Mercadopago"
+            ],
+            "merchant": "wilkase1991",
+            "orders": 220,
+            "completion": 0.9523
+          },
+          {
+            "side": "sell",
+            "price": 5.56,
+            "available": 1222.0,
+            "min": 1000.0,
+            "max": 6794.32,
+            "payments": [
+              "PIX"
+            ],
+            "merchant": "Alfonzzo",
+            "orders": 20000,
+            "completion": 0.9999
+          },
           {
             "side": "sell",
             "price": 5.53,
@@ -2037,22 +1989,8 @@
               "PIX"
             ],
             "merchant": "Smart_P2P_",
-            "orders": 19676,
+            "orders": 19677,
             "completion": 0.9714
-          },
-          {
-            "side": "sell",
-            "price": 5.53,
-            "available": 1211.0,
-            "min": 100.0,
-            "max": 6696.83,
-            "payments": [
-              "PIX",
-              "Mercadopago"
-            ],
-            "merchant": "wilkase1991",
-            "orders": 220,
-            "completion": 0.9523
           },
           {
             "side": "sell",
@@ -2096,19 +2034,6 @@
           },
           {
             "side": "sell",
-            "price": 5.43,
-            "available": 90000.0,
-            "min": 400.0,
-            "max": 434700.0,
-            "payments": [
-              "PIX"
-            ],
-            "merchant": "Zevix",
-            "orders": 1424,
-            "completion": 0.9882
-          },
-          {
-            "side": "sell",
             "price": 5.41,
             "available": 1834.31,
             "min": 50.0,
@@ -2117,12 +2042,12 @@
               "PIX"
             ],
             "merchant": "RealTrader-Dio",
-            "orders": 4241,
+            "orders": 4242,
             "completion": 0.9558
           },
           {
             "side": "sell",
-            "price": 5.37,
+            "price": 5.38,
             "available": 100000.0,
             "min": 500.0,
             "max": 478000.0,
@@ -2150,7 +2075,7 @@
               "Mercadopago"
             ],
             "merchant": "befla",
-            "orders": 17482,
+            "orders": 17483,
             "completion": 0.9768
           },
           {
@@ -2174,23 +2099,21 @@
         "buy": [
           {
             "side": "buy",
-            "price": 3.689,
-            "available": 454.63,
-            "min": 1500.0,
-            "max": 7000000.0,
+            "price": 3.698,
+            "available": 100.0,
+            "min": 219.0,
+            "max": 219.0,
             "payments": [
-              "Bank Transfer",
-              "ADIB: Abu Dhabi Islamic Bank",
-              "Transfers with specific bank"
+              "Bank Transfer"
             ],
-            "merchant": "Abu_Sultan_BTC",
-            "orders": 462,
-            "completion": 0.998
+            "merchant": "Fury-Ex",
+            "orders": 989,
+            "completion": 1.0
           },
           {
             "side": "buy",
             "price": 3.702,
-            "available": 70681.89,
+            "available": 55629.72,
             "min": 10000.0,
             "max": 7000000.0,
             "payments": [
@@ -2198,26 +2121,26 @@
               "Abu Dhabi Commercial Bank ADCB"
             ],
             "merchant": "ALPHA_DIGITAL_LLC",
-            "orders": 2076,
+            "orders": 2087,
             "completion": 0.997
           },
           {
             "side": "buy",
             "price": 3.703,
-            "available": 187465.8,
+            "available": 165054.13,
             "min": 9000.0,
             "max": 200000.0,
             "payments": [
               "Bank Transfer"
             ],
             "merchant": "Admol Digital FZCO",
-            "orders": 518,
+            "orders": 520,
             "completion": 0.98
           },
           {
             "side": "buy",
             "price": 3.703,
-            "available": 15629.75,
+            "available": 14542.61,
             "min": 5000.0,
             "max": 100000.0,
             "payments": [
@@ -2229,8 +2152,8 @@
           },
           {
             "side": "buy",
-            "price": 3.705,
-            "available": 8759.77,
+            "price": 3.707,
+            "available": 8268.46,
             "min": 10000.0,
             "max": 75000.0,
             "payments": [
@@ -2238,21 +2161,8 @@
               "Bank Transfer (Middle East)"
             ],
             "merchant": "BLOCKSY",
-            "orders": 3116,
+            "orders": 3118,
             "completion": 1.0
-          },
-          {
-            "side": "buy",
-            "price": 3.708,
-            "available": 21086.26,
-            "min": 5000.0,
-            "max": 100000.0,
-            "payments": [
-              "Bank Transfer"
-            ],
-            "merchant": "NOVA_DIGITAL_ASSET",
-            "orders": 4435,
-            "completion": 0.999
           },
           {
             "side": "buy",
@@ -2267,13 +2177,13 @@
               "AL MASHREQ Bank"
             ],
             "merchant": "Miss-B99",
-            "orders": 954,
+            "orders": 955,
             "completion": 0.999
           },
           {
             "side": "buy",
-            "price": 3.714,
-            "available": 19901.14,
+            "price": 3.71,
+            "available": 23373.47,
             "min": 10000.0,
             "max": 50000.0,
             "payments": [
@@ -2288,10 +2198,23 @@
           },
           {
             "side": "buy",
-            "price": 3.715,
+            "price": 3.712,
+            "available": 22435.76,
+            "min": 5000.0,
+            "max": 100000.0,
+            "payments": [
+              "Bank Transfer"
+            ],
+            "merchant": "NOVA_DIGITAL_ASSET",
+            "orders": 4445,
+            "completion": 0.999
+          },
+          {
+            "side": "buy",
+            "price": 3.718,
             "available": 22358.36,
             "min": 10000.0,
-            "max": 100000.0,
+            "max": 150000.0,
             "payments": [
               "Bank Transfer",
               "Abu Dhabi Commercial Bank ADCB",
@@ -2306,45 +2229,72 @@
           {
             "side": "buy",
             "price": 3.72,
-            "available": 272283.99,
+            "available": 261261.77,
             "min": 5000.0,
             "max": 5000000.0,
             "payments": [
               "AL MASHREQ Bank"
             ],
             "merchant": "ALNAQBI-UAE",
-            "orders": 503,
+            "orders": 504,
             "completion": 1.0
           }
         ],
         "sell": [
           {
             "side": "sell",
-            "price": 3.685,
-            "available": 6943.0,
-            "min": 10000.0,
-            "max": 25000.0,
+            "price": 3.688,
+            "available": 3504.0,
+            "min": 12000.0,
+            "max": 12900.0,
             "payments": [
               "Cash Deposit to Bank",
               "Emirates NBD",
               "Abu Dhabi Commercial Bank ADCB"
             ],
             "merchant": "Global-Trade-P2P-亗",
-            "orders": 101,
-            "completion": 0.962
+            "orders": 103,
+            "completion": 0.963
+          },
+          {
+            "side": "sell",
+            "price": 3.684,
+            "available": 641.68,
+            "min": 1000.0,
+            "max": 4556.0,
+            "payments": [
+              "Aani"
+            ],
+            "merchant": "User-e88e2",
+            "orders": 1279,
+            "completion": 0.995
+          },
+          {
+            "side": "sell",
+            "price": 3.681,
+            "available": 2208.45,
+            "min": 5000.0,
+            "max": 25000.0,
+            "payments": [
+              "Aani",
+              "Abu Dhabi Commercial Bank ADCB"
+            ],
+            "merchant": "Saleembhai",
+            "orders": 1205,
+            "completion": 0.983
           },
           {
             "side": "sell",
             "price": 3.68,
-            "available": 203.31,
+            "available": 450.0,
             "min": 300.0,
             "max": 5000.0,
             "payments": [
               "Aani"
             ],
             "merchant": "F___A___R___O__U___K",
-            "orders": 193,
-            "completion": 0.97
+            "orders": 194,
+            "completion": 0.966
           },
           {
             "side": "sell",
@@ -2358,6 +2308,48 @@
             "merchant": "KrishCryptoKing",
             "orders": 84,
             "completion": 0.977
+          },
+          {
+            "side": "sell",
+            "price": 3.676,
+            "available": 2722.0,
+            "min": 8000.0,
+            "max": 10000.0,
+            "payments": [
+              "Cash Deposit to Bank",
+              "Abu Dhabi Commercial Bank ADCB",
+              "Emirates NBD"
+            ],
+            "merchant": "MANUELJAY1",
+            "orders": 86,
+            "completion": 0.956
+          },
+          {
+            "side": "sell",
+            "price": 3.675,
+            "available": 2997.0,
+            "min": 1000.0,
+            "max": 11000.0,
+            "payments": [
+              "Bank Transfer",
+              "Aani"
+            ],
+            "merchant": "HabeebuRahman7",
+            "orders": 92,
+            "completion": 0.969
+          },
+          {
+            "side": "sell",
+            "price": 3.675,
+            "available": 1200.0,
+            "min": 1300.0,
+            "max": 3000.0,
+            "payments": [
+              "Aani"
+            ],
+            "merchant": "M-MOHIELDIN",
+            "orders": 486,
+            "completion": 0.99
           },
           {
             "side": "sell",
@@ -2375,89 +2367,15 @@
           {
             "side": "sell",
             "price": 3.674,
-            "available": 107.6,
-            "min": 250.0,
-            "max": 395.0,
+            "available": 39.56,
+            "min": 100.0,
+            "max": 145.0,
             "payments": [
               "Aani"
             ],
             "merchant": "_EXCHANGE_POINT_",
-            "orders": 1527,
+            "orders": 1528,
             "completion": 0.997
-          },
-          {
-            "side": "sell",
-            "price": 3.673,
-            "available": 2500.0,
-            "min": 6000.0,
-            "max": 8700.0,
-            "payments": [
-              "Bank Transfer"
-            ],
-            "merchant": "GOLWALA-AK",
-            "orders": 410,
-            "completion": 0.986
-          },
-          {
-            "side": "sell",
-            "price": 3.672,
-            "available": 1649699.61,
-            "min": 5000.0,
-            "max": 30000.0,
-            "payments": [
-              "Abu Dhabi Commercial Bank ADCB",
-              "Bank Transfer",
-              "Emirates NBD",
-              "ADIB: Abu Dhabi Islamic Bank",
-              "Aani"
-            ],
-            "merchant": "CamelP2P",
-            "orders": 277,
-            "completion": 0.972
-          },
-          {
-            "side": "sell",
-            "price": 3.671,
-            "available": 30321.08,
-            "min": 3000.0,
-            "max": 5200.0,
-            "payments": [
-              "Aani"
-            ],
-            "merchant": "ayu09",
-            "orders": 217,
-            "completion": 0.978
-          },
-          {
-            "side": "sell",
-            "price": 3.671,
-            "available": 458544.77,
-            "min": 10000.0,
-            "max": 1000000.0,
-            "payments": [
-              "Bank Transfer",
-              "Abu Dhabi Commercial Bank ADCB",
-              "Emirates NBD",
-              "AL MASHREQ Bank",
-              "ADIB: Abu Dhabi Islamic Bank"
-            ],
-            "merchant": "ALPHA_DIGITAL_LLC",
-            "orders": 2076,
-            "completion": 0.997
-          },
-          {
-            "side": "sell",
-            "price": 3.67,
-            "available": 1200.0,
-            "min": 2000.0,
-            "max": 5000.0,
-            "payments": [
-              "ADIB: Abu Dhabi Islamic Bank",
-              "Bank Transfer"
-            ],
-            "merchant": "Gobzy",
-            "orders": 91,
-            "completion": 0.979
           }
         ]
       }
@@ -2467,82 +2385,122 @@
         "buy": [
           {
             "side": "buy",
-            "price": 53.06,
-            "available": 200.0,
-            "min": 7000.0,
-            "max": 7001.0,
-            "payments": [
-              "Bank Transfer",
-              "Bank Transfer (Turkey)"
-            ],
-            "merchant": "Exchange_Point_ua",
-            "orders": 2184,
-            "completion": 1.0
-          },
-          {
-            "side": "buy",
-            "price": 53.43,
-            "available": 350.0,
+            "price": 52.89,
+            "available": 1037.3,
             "min": 10000.0,
             "max": 100000.0,
             "payments": [
-              "Ziraat"
+              "Bank Transfer (Turkey)",
+              "Ziraat",
+              "İŞBANK",
+              "Garanti"
             ],
-            "merchant": "striving",
-            "orders": 171,
-            "completion": 0.961
+            "merchant": "grand_master01",
+            "orders": 178,
+            "completion": 1.0
           },
           {
             "side": "buy",
-            "price": 53.49,
-            "available": 1031.89,
-            "min": 35000.0,
-            "max": 55000.0,
+            "price": 52.9,
+            "available": 1000.0,
+            "min": 50052.0,
+            "max": 50055.0,
+            "payments": [
+              "Bank Transfer (Turkey)",
+              "Ziraat",
+              "İŞBANK",
+              "VakifBank",
+              "Bank Transfer"
+            ],
+            "merchant": "WTFmzfck",
+            "orders": 3045,
+            "completion": 1.0
+          },
+          {
+            "side": "buy",
+            "price": 53.0,
+            "available": 3345.5,
+            "min": 50000.0,
+            "max": 99000.0,
+            "payments": [
+              "Bank Transfer",
+              "Denizbank",
+              "İŞBANK"
+            ],
+            "merchant": "Seroser217221",
+            "orders": 63,
+            "completion": 1.0
+          },
+          {
+            "side": "buy",
+            "price": 53.2,
+            "available": 2913.42,
+            "min": 10000.0,
+            "max": 100000.0,
             "payments": [
               "Bank Transfer"
             ],
-            "merchant": "MaxProUSDT",
-            "orders": 495,
+            "merchant": "ENG_EXCHANGE",
+            "orders": 346,
+            "completion": 0.995
+          },
+          {
+            "side": "buy",
+            "price": 53.45,
+            "available": 1955.73,
+            "min": 8000.0,
+            "max": 100000.0,
+            "payments": [
+              "Denizbank",
+              "Ziraat",
+              "Garanti",
+              "Kuveyt Turk",
+              "Bank Transfer"
+            ],
+            "merchant": "ONE PRO EXCHANGE TR",
+            "orders": 548,
+            "completion": 1.0
+          },
+          {
+            "side": "buy",
+            "price": 53.47,
+            "available": 5569.62,
+            "min": 10000.0,
+            "max": 100000.0,
+            "payments": [
+              "Bank Transfer"
+            ],
+            "merchant": "Mert_Gzbyk",
+            "orders": 1276,
+            "completion": 0.997
+          },
+          {
+            "side": "buy",
+            "price": 53.47,
+            "available": 801.55,
+            "min": 8000.0,
+            "max": 100000.0,
+            "payments": [
+              "Bank Transfer (Turkey)",
+              "Ziraat",
+              "Bank Transfer"
+            ],
+            "merchant": "LMAVtrading",
+            "orders": 73,
             "completion": 1.0
           },
           {
             "side": "buy",
             "price": 53.49,
-            "available": 5901.18,
-            "min": 30000.0,
-            "max": 100000.0,
-            "payments": [
-              "Bank Transfer"
-            ],
-            "merchant": "Quarej",
-            "orders": 126,
-            "completion": 0.993
-          },
-          {
-            "side": "buy",
-            "price": 53.5,
-            "available": 5161.52,
-            "min": 50000.0,
+            "available": 11177.16,
+            "min": 15000.0,
             "max": 100000.0,
             "payments": [
               "Bank Transfer (Turkey)"
             ],
-            "merchant": "TEKNOFEST",
-            "orders": 206,
-            "completion": 0.991
-          },
-          {
-            "side": "buy",
-            "price": 53.5,
-            "available": 10674.44,
-            "min": 30000.0,
-            "max": 100000.0,
-            "payments": [
-              "Fibabanka"
-            ],
-            "merchant": "PeakyBlindersss",
-            "orders": 364,
-            "completion": 0.998
+            "merchant": "istanbul__exchangr",
+            "orders": 665,
+            "completion": 1.0
           },
           {
             "side": "buy",
@@ -2569,55 +2527,9 @@
             "merchant": "_69_69_",
             "orders": 55,
             "completion": 1.0
-          },
-          {
-            "side": "buy",
-            "price": 53.5,
-            "available": 11550.99,
-            "min": 30000.0,
-            "max": 100000.0,
-            "payments": [
-              "Bank Transfer",
-              "alBaraka",
-              "Bank Transfer (Turkey)"
-            ],
-            "merchant": "Oleumcu",
-            "orders": 215,
-            "completion": 0.987
-          },
-          {
-            "side": "buy",
-            "price": 53.5,
-            "available": 2211.11,
-            "min": 50000.0,
-            "max": 100000.0,
-            "payments": [
-              "Garanti",
-              "Akbank"
-            ],
-            "merchant": "KayaXChange",
-            "orders": 125,
-            "completion": 1.0
           }
         ],
         "sell": [
-          {
-            "side": "sell",
-            "price": 52.6,
-            "available": 700.0,
-            "min": 25000.0,
-            "max": 30000.0,
-            "payments": [
-              "Bank Transfer (Turkey)",
-              "İŞBANK",
-              "VakifBank",
-              "Bank Transfer",
-              "Ziraat"
-            ],
-            "merchant": "US_p2p",
-            "orders": 311,
-            "completion": 0.957
-          },
           {
             "side": "sell",
             "price": 52.5,
@@ -2655,7 +2567,7 @@
           {
             "side": "sell",
             "price": 52.32,
-            "available": 5734.0,
+            "available": 4660.08,
             "min": 50000.0,
             "max": 100000.0,
             "payments": [
@@ -2666,25 +2578,8 @@
               "İŞBANK"
             ],
             "merchant": "Fawran Flash",
-            "orders": 315,
+            "orders": 316,
             "completion": 0.988
-          },
-          {
-            "side": "sell",
-            "price": 52.3,
-            "available": 600.0,
-            "min": 20000.0,
-            "max": 30000.0,
-            "payments": [
-              "Bank Transfer",
-              "Garanti",
-              "Ziraat",
-              "İŞBANK",
-              "Akbank"
-            ],
-            "merchant": "P2P-King87",
-            "orders": 406,
-            "completion": 0.998
           },
           {
             "side": "sell",
@@ -2706,19 +2601,101 @@
           {
             "side": "sell",
             "price": 52.3,
-            "available": 270.5,
-            "min": 3000.0,
-            "max": 52100.0,
+            "available": 1000.0,
+            "min": 20000.0,
+            "max": 50000.0,
             "payments": [
-              "VakifBank",
-              "HalkBank",
+              "Bank Transfer",
+              "Garanti",
+              "Ziraat",
+              "İŞBANK",
+              "Akbank"
+            ],
+            "merchant": "P2P-King87",
+            "orders": 407,
+            "completion": 0.998
+          },
+          {
+            "side": "sell",
+            "price": 52.27,
+            "available": 230.0,
+            "min": 6000.0,
+            "max": 10000.0,
+            "payments": [
+              "Bank Transfer",
+              "Garanti",
+              "Kuveyt Turk",
+              "QNB",
+              "Ziraat"
+            ],
+            "merchant": "HELP_1",
+            "orders": 937,
+            "completion": 0.989
+          },
+          {
+            "side": "sell",
+            "price": 52.24,
+            "available": 900.0,
+            "min": 31000.0,
+            "max": 45000.0,
+            "payments": [
+              "Bank Transfer",
+              "İŞBANK",
+              "Ziraat",
+              "Akbank",
+              "QNB"
+            ],
+            "merchant": "MaxProUSDT",
+            "orders": 496,
+            "completion": 1.0
+          },
+          {
+            "side": "sell",
+            "price": 52.23,
+            "available": 667.4,
+            "min": 15000.0,
+            "max": 54100.0,
+            "payments": [
+              "Bank Transfer",
+              "Bank Transfer (Turkey)"
+            ],
+            "merchant": "Trust-safety-Exchang",
+            "orders": 199,
+            "completion": 0.991
+          },
+          {
+            "side": "sell",
+            "price": 52.22,
+            "available": 829.91,
+            "min": 7000.0,
+            "max": 60000.0,
+            "payments": [
+              "Bank Transfer",
+              "Denizbank",
               "Ziraat",
               "Garanti",
-              "Kuveyt Turk"
+              "Akbank"
             ],
-            "merchant": "PROFEXCHANG",
-            "orders": 2199,
-            "completion": 0.997
+            "merchant": "LMAVtrading",
+            "orders": 73,
+            "completion": 1.0
+          },
+          {
+            "side": "sell",
+            "price": 52.21,
+            "available": 612.91,
+            "min": 5000.0,
+            "max": 32000.0,
+            "payments": [
+              "Bank Transfer",
+              "Bank Transfer (Turkey)",
+              "Ziraat",
+              "Garanti",
+              "VakifBank"
+            ],
+            "merchant": "xFASTPAYTR",
+            "orders": 1289,
+            "completion": 0.991
           }
         ]
       }
@@ -2736,33 +2713,33 @@
               "bank"
             ],
             "merchant": "Thodore1",
-            "orders": 246,
-            "completion": 0.9723
+            "orders": 252,
+            "completion": 0.9729
           },
           {
             "side": "buy",
             "price": 1451.89,
-            "available": 3.39,
+            "available": 2.5,
             "min": 1300.0,
-            "max": 4921.9,
+            "max": 3629.72,
             "payments": [
               "OPay"
             ],
             "merchant": "KAMSI-ONE",
-            "orders": 3843,
+            "orders": 3844,
             "completion": 0.9853
           },
           {
             "side": "buy",
             "price": 1451.99,
-            "available": 36.82,
+            "available": 26.49,
             "min": 1300.0,
             "max": 30000.0,
             "payments": [
               "bank"
             ],
             "merchant": "BOLLINGER_EXCHANGE",
-            "orders": 28830,
+            "orders": 28834,
             "completion": 0.9979
           },
           {
@@ -2782,15 +2759,28 @@
           {
             "side": "buy",
             "price": 1454.99,
-            "available": 163.91,
+            "available": 142.55,
             "min": 5000.0,
-            "max": 238489.58,
+            "max": 207408.82,
             "payments": [
               "Nombank"
             ],
             "merchant": "Kitan33",
-            "orders": 1513,
-            "completion": 0.9649
+            "orders": 1522,
+            "completion": 0.9651
+          },
+          {
+            "side": "buy",
+            "price": 1455.0,
+            "available": 3191.27,
+            "min": 100000.0,
+            "max": 4643297.85,
+            "payments": [
+              "bank"
+            ],
+            "merchant": "Damsong",
+            "orders": 14783,
+            "completion": 0.9993
           },
           {
             "side": "buy",
@@ -2807,28 +2797,28 @@
           },
           {
             "side": "buy",
-            "price": 1458.0,
-            "available": 3191.27,
-            "min": 100000.0,
-            "max": 4652871.66,
-            "payments": [
-              "bank"
-            ],
-            "merchant": "Damsong",
-            "orders": 14783,
-            "completion": 0.9993
-          },
-          {
-            "side": "buy",
-            "price": 1463.0,
-            "available": 1323.3,
-            "min": 5000.0,
-            "max": 1935987.9,
+            "price": 1457.9,
+            "available": 1315.1,
+            "min": 50000.0,
+            "max": 1917284.29,
             "payments": [
               "bank"
             ],
             "merchant": "Speedlyt",
-            "orders": 704,
+            "orders": 705,
+            "completion": 0.9901
+          },
+          {
+            "side": "buy",
+            "price": 1463.0,
+            "available": 1315.1,
+            "min": 5000.0,
+            "max": 1923991.3,
+            "payments": [
+              "bank"
+            ],
+            "merchant": "Speedlyt",
+            "orders": 705,
             "completion": 0.9901
           },
           {
@@ -2843,62 +2833,126 @@
             "merchant": "ABDULKAURA",
             "orders": 916,
             "completion": 0.9838
-          },
-          {
-            "side": "buy",
-            "price": 1464.8,
-            "available": 1323.3,
-            "min": 50000.0,
-            "max": 1938369.84,
-            "payments": [
-              "bank"
-            ],
-            "merchant": "Speedlyt",
-            "orders": 704,
-            "completion": 0.9901
           }
         ],
         "sell": [
           {
             "side": "sell",
-            "price": 1448.86,
-            "available": 40547.63,
-            "min": 150000.0,
-            "max": 58747839.2,
+            "price": 1450.0,
+            "available": 80000.0,
+            "min": 1000000.0,
+            "max": 116000000.0,
+            "payments": [
+              "bank",
+              "OPay",
+              "Moniepoint MFB",
+              "Palmpay Limited",
+              "Access Bank"
+            ],
+            "merchant": "RufaiAbubakar",
+            "orders": 1419,
+            "completion": 0.9679
+          },
+          {
+            "side": "sell",
+            "price": 1449.1,
+            "available": 79067.97,
+            "min": 100000.0,
+            "max": 114577395.32,
+            "payments": [
+              "bank",
+              "OPay",
+              "Moniepoint MFB",
+              "Palmpay Limited",
+              "Access Bank"
+            ],
+            "merchant": "RufaiAbubakar",
+            "orders": 1419,
+            "completion": 0.9679
+          },
+          {
+            "side": "sell",
+            "price": 1449.09,
+            "available": 2910.0,
+            "min": 1000000.0,
+            "max": 4216851.9,
+            "payments": [
+              "bank"
+            ],
+            "merchant": "t2k",
+            "orders": 453,
+            "completion": 0.9826
+          },
+          {
+            "side": "sell",
+            "price": 1449.0,
+            "available": 50714.27,
+            "min": 500000.0,
+            "max": 73484977.23,
+            "payments": [
+              "bank",
+              "OPay",
+              "Moniepoint MFB",
+              "Palmpay Limited",
+              "Nombank"
+            ],
+            "merchant": "LloydX",
+            "orders": 16136,
+            "completion": 0.9934
+          },
+          {
+            "side": "sell",
+            "price": 1449.0,
+            "available": 27940.46,
+            "min": 200000.0,
+            "max": 40485726.54,
+            "payments": [
+              "bank",
+              "OPay",
+              "Moniepoint MFB",
+              "Palmpay Limited",
+              "Access Bank"
+            ],
+            "merchant": "EMGRAPHIXX",
+            "orders": 20266,
+            "completion": 0.9965
+          },
+          {
+            "side": "sell",
+            "price": 1448.97,
+            "available": 57788.28,
+            "min": 100000.0,
+            "max": 970000.0,
             "payments": [
               "bank",
               "OPay",
               "Kuda Bank",
-              "Palmpay Limited",
-              "Access Bank"
+              "Chippercash",
+              "Palmpay Limited"
             ],
-            "merchant": "kepzy01",
-            "orders": 17374,
-            "completion": 1.0
+            "merchant": "SONYA/MAYA",
+            "orders": 2104,
+            "completion": 0.9524
           },
           {
             "side": "sell",
-            "price": 1448.85,
-            "available": 81210.11,
+            "price": 1448.92,
+            "available": 26218.99,
             "min": 300000.0,
-            "max": 117661267.87,
+            "max": 37989218.99,
             "payments": [
-              "bank",
-              "OPay",
-              "Palmpay Limited",
-              "Nombank",
-              "Access Bank"
+              "bank"
             ],
-            "merchant": "DAN_GATAN_AREWA",
-            "orders": 23022,
-            "completion": 0.9844
+            "merchant": "Vickywealth",
+            "orders": 427,
+            "completion": 0.951
           },
           {
             "side": "sell",
-            "price": 1448.81,
+            "price": 1448.91,
             "available": 1970.0,
             "min": 100000.0,
-            "max": 2854155.7,
+            "max": 2854352.7,
             "payments": [
               "bank",
               "OPay",
@@ -2909,6 +2963,23 @@
             "merchant": "Ijapatiroko",
             "orders": 1205,
             "completion": 0.9694
+          },
+          {
+            "side": "sell",
+            "price": 1448.56,
+            "available": 77686.37,
+            "min": 300000.0,
+            "max": 112533368.12,
+            "payments": [
+              "bank",
+              "OPay",
+              "Palmpay Limited",
+              "Nombank",
+              "Access Bank"
+            ],
+            "merchant": "DAN_GATAN_AREWA",
+            "orders": 23028,
+            "completion": 0.9844
           },
           {
             "side": "sell",
@@ -2924,105 +2995,8 @@
               "Access Bank"
             ],
             "merchant": "DAN_GATAN_AREWA",
-            "orders": 23022,
+            "orders": 23028,
             "completion": 0.9844
-          },
-          {
-            "side": "sell",
-            "price": 1448.53,
-            "available": 79814.19,
-            "min": 300000.0,
-            "max": 115613248.64,
-            "payments": [
-              "bank",
-              "OPay",
-              "Providus Bank Limited",
-              "Palmpay Limited",
-              "Nombank"
-            ],
-            "merchant": "DAN_GATAN_AREWA",
-            "orders": 23022,
-            "completion": 0.9844
-          },
-          {
-            "side": "sell",
-            "price": 1448.51,
-            "available": 77253.0,
-            "min": 500000.0,
-            "max": 111901743.03,
-            "payments": [
-              "bank",
-              "OPay",
-              "Moniepoint MFB",
-              "Palmpay Limited",
-              "Access Bank"
-            ],
-            "merchant": "DAN_GATAN_AREWA",
-            "orders": 23022,
-            "completion": 0.9844
-          },
-          {
-            "side": "sell",
-            "price": 1448.33,
-            "available": 1440.1,
-            "min": 200000.0,
-            "max": 2085740.03,
-            "payments": [
-              "bank"
-            ],
-            "merchant": "MIJINYAWA_EX",
-            "orders": 767,
-            "completion": 0.9516
-          },
-          {
-            "side": "sell",
-            "price": 1448.05,
-            "available": 41621.41,
-            "min": 1000000.0,
-            "max": 60269882.75,
-            "payments": [
-              "bank",
-              "OPay",
-              "Moniepoint MFB",
-              "Palmpay Limited",
-              "Nombank"
-            ],
-            "merchant": "Beryl01",
-            "orders": 17854,
-            "completion": 0.9942
-          },
-          {
-            "side": "sell",
-            "price": 1448.0,
-            "available": 81628.76,
-            "min": 200000.0,
-            "max": 118198444.48,
-            "payments": [
-              "bank",
-              "OPay",
-              "Palmpay Limited",
-              "GTCO"
-            ],
-            "merchant": "Zany.",
-            "orders": 22226,
-            "completion": 0.9897
-          },
-          {
-            "side": "sell",
-            "price": 1448.0,
-            "available": 76676.85,
-            "min": 145000.0,
-            "max": 111028078.8,
-            "payments": [
-              "bank",
-              "OPay",
-              "Kuda Bank",
-              "Palmpay Limited",
-              "Access Bank"
-            ],
-            "merchant": "Beryl01",
-            "orders": 17854,
-            "completion": 0.9942
           }
         ]
       },
@@ -3030,113 +3004,113 @@
         "buy": [
           {
             "side": "buy",
-            "price": 1445.0,
-            "available": 75.796,
+            "price": 1444.0,
+            "available": 183.4989,
             "min": 4500.0,
-            "max": 5000.0,
+            "max": 6000.0,
             "payments": [],
-            "merchant": "YourCashOutPlug",
-            "orders": 150,
-            "completion": 1.0
-          },
-          {
-            "side": "buy",
-            "price": 1445.0,
-            "available": 216.2849,
-            "min": 4500.0,
-            "max": 5000.0,
-            "payments": [],
-            "merchant": "Youngpurity",
-            "orders": 584,
+            "merchant": "𝐂𝐫𝐲𝐩𝐭𝐨_𝐁𝐨𝐬s",
+            "orders": 377,
             "completion": 0.98
           },
           {
             "side": "buy",
+            "price": 1444.2,
+            "available": 483.1806,
+            "min": 4500.0,
+            "max": 6000.0,
+            "payments": [],
+            "merchant": "𝐂𝐫𝐲𝐩𝐭𝐨_𝐏𝐨𝐢𝐧t",
+            "orders": 732,
+            "completion": 0.99
+          },
+          {
+            "side": "buy",
+            "price": 1444.99,
+            "available": 3.5415,
+            "min": 5000.0,
+            "max": 5000.0,
+            "payments": [],
+            "merchant": "JATACRYPT",
+            "orders": 413,
+            "completion": 0.99
+          },
+          {
+            "side": "buy",
+            "price": 1445.0,
+            "available": 501.6868,
+            "min": 5000.0,
+            "max": 9999.0,
+            "payments": [],
+            "merchant": "꧁𝑮𝑹𝑨𝑭_𝑬𝑿𝑪𝑯𝑨𝑵𝑮𝑬꧂",
+            "orders": 1425,
+            "completion": 0.99
+          },
+          {
+            "side": "buy",
+            "price": 1445.0,
+            "available": 58.502,
+            "min": 4500.0,
+            "max": 5000.0,
+            "payments": [],
+            "merchant": "YourCashOutPlug",
+            "orders": 156,
+            "completion": 1.0
+          },
+          {
+            "side": "buy",
+            "price": 1445.0,
+            "available": 137.0464,
+            "min": 4500.0,
+            "max": 5000.0,
+            "payments": [],
+            "merchant": "Youngpurity",
+            "orders": 607,
+            "completion": 0.98
+          },
+          {
+            "side": "buy",
+            "price": 1445.0,
+            "available": 46.677,
+            "min": 4500.0,
+            "max": 6500.0,
+            "payments": [],
+            "merchant": "Ziigiexchang75",
+            "orders": 386,
+            "completion": 0.96
+          },
+          {
+            "side": "buy",
             "price": 1446.0,
-            "available": 108.1831,
+            "available": 31.6836,
             "min": 5000.0,
             "max": 10000.0,
             "payments": [],
             "merchant": "JFB",
-            "orders": 364,
+            "orders": 381,
             "completion": 1.0
           },
           {
             "side": "buy",
             "price": 1446.0,
-            "available": 7.0017,
+            "available": 93.776,
             "min": 5000.0,
-            "max": 5000.0,
+            "max": 9000.0,
             "payments": [],
-            "merchant": "JATACRYPT",
-            "orders": 412,
+            "merchant": "ANIKE xchange",
+            "orders": 123,
             "completion": 0.99
           },
           {
             "side": "buy",
             "price": 1446.19,
-            "available": 7169.0805,
+            "available": 7162.1659,
             "min": 4500.0,
             "max": 5000.0,
             "payments": [],
             "merchant": "Divinetrader",
-            "orders": 415,
+            "orders": 418,
             "completion": 0.99
-          },
-          {
-            "side": "buy",
-            "price": 1446.25,
-            "available": 164.6666,
-            "min": 4500.0,
-            "max": 5100.0,
-            "payments": [],
-            "merchant": "CashnCarry247",
-            "orders": 202,
-            "completion": 1.0
-          },
-          {
-            "side": "buy",
-            "price": 1448.99,
-            "available": 6.3211,
-            "min": 4500.0,
-            "max": 9159.21,
-            "payments": [],
-            "merchant": "SPINKY_FX",
-            "orders": 144,
-            "completion": 0.95
-          },
-          {
-            "side": "buy",
-            "price": 1449.5,
-            "available": 3273.7403,
-            "min": 1000000.0,
-            "max": 4745286.56,
-            "payments": [],
-            "merchant": "NaskiiFX",
-            "orders": 56,
-            "completion": 1.0
-          },
-          {
-            "side": "buy",
-            "price": 1449.5,
-            "available": 7.912,
-            "min": 4500.0,
-            "max": 11468.44,
-            "payments": [],
-            "merchant": "MJAYEXCHANGE001",
-            "orders": 282,
-            "completion": 1.0
-          },
-          {
-            "side": "buy",
-            "price": 1449.55,
-            "available": 85.7296,
-            "min": 5000.0,
-            "max": 18000.0,
-            "payments": [],
-            "merchant": "HUBU~XCHANGE",
-            "orders": 1279,
-            "completion": 1.0
           }
         ],
         "sell": [
@@ -3154,7 +3128,7 @@
           {
             "side": "sell",
             "price": 1452.07,
-            "available": 85824.7018,
+            "available": 85686.9674,
             "min": 200000.0,
             "max": 200000.0,
             "payments": [],
@@ -3165,7 +3139,7 @@
           {
             "side": "sell",
             "price": 1452.07,
-            "available": 99862.259,
+            "available": 99724.5246,
             "min": 200000.0,
             "max": 200000.0,
             "payments": [],
@@ -3205,6 +3179,17 @@
             "merchant": "NwachiConcept",
             "orders": 95,
             "completion": 0.95
+          },
+          {
+            "side": "sell",
+            "price": 1446.55,
+            "available": 44853.1831,
+            "min": 200000.0,
+            "max": 20000000.0,
+            "payments": [],
+            "merchant": "CURRENCYY",
+            "orders": 8320,
+            "completion": 1.0
           }
         ]
       }
@@ -3214,60 +3199,73 @@
         "buy": [
           {
             "side": "buy",
-            "price": 102.97,
-            "available": 184.18,
+            "price": 102.92,
+            "available": 669.56,
+            "min": 200.0,
+            "max": 400.0,
+            "payments": [
+              "UPI"
+            ],
+            "merchant": "P2P-0ca352a8",
+            "orders": 1498,
+            "completion": 1.0
+          },
+          {
+            "side": "buy",
+            "price": 102.93,
+            "available": 90.11,
             "min": 200.0,
             "max": 450.0,
             "payments": [
               "UPI"
             ],
             "merchant": "BLEXUM_EMPIRE_IND",
-            "orders": 1130,
+            "orders": 1153,
             "completion": 1.0
           },
           {
             "side": "buy",
             "price": 102.98,
-            "available": 392.37,
+            "available": 340.48,
             "min": 200.0,
             "max": 400.0,
             "payments": [
               "UPI"
             ],
             "merchant": "User-1b0541ae",
-            "orders": 4543,
+            "orders": 4559,
             "completion": 1.0
           },
           {
             "side": "buy",
             "price": 102.98,
-            "available": 423.09,
-            "min": 200.0,
-            "max": 400.0,
-            "payments": [
-              "UPI"
-            ],
-            "merchant": "VIKRANT-VDA-PVT-LTD",
-            "orders": 1607,
-            "completion": 0.999
-          },
-          {
-            "side": "buy",
-            "price": 102.98,
-            "available": 1537.28,
+            "available": 1486.74,
             "min": 200.0,
             "max": 400.0,
             "payments": [
               "UPI"
             ],
             "merchant": "User-f38c1bzk",
-            "orders": 3282,
+            "orders": 3296,
+            "completion": 1.0
+          },
+          {
+            "side": "buy",
+            "price": 103.0,
+            "available": 110.0,
+            "min": 9799.0,
+            "max": 9800.0,
+            "payments": [
+              "Digital eRupee"
+            ],
+            "merchant": "Zf36",
+            "orders": 531,
             "completion": 1.0
           },
           {
             "side": "buy",
             "price": 103.76,
-            "available": 10829.75,
+            "available": 10578.88,
             "min": 20000.0,
             "max": 75000.0,
             "payments": [
@@ -3276,66 +3274,52 @@
               "UPI"
             ],
             "merchant": "SafeFundxIN",
-            "orders": 210,
+            "orders": 211,
             "completion": 1.0
           },
           {
             "side": "buy",
             "price": 103.8,
-            "available": 142.44,
+            "available": 133.78,
             "min": 200.0,
             "max": 350.0,
             "payments": [
               "Lightning UPI"
             ],
             "merchant": "SAMIR_LEGEND",
-            "orders": 3804,
+            "orders": 3807,
             "completion": 1.0
           },
           {
             "side": "buy",
-            "price": 103.89,
-            "available": 70.94,
+            "price": 103.85,
+            "available": 69.02,
             "min": 200.0,
             "max": 400.0,
             "payments": [
               "Digital eRupee"
             ],
             "merchant": "DELHI_TRADER",
-            "orders": 429,
+            "orders": 430,
             "completion": 0.998
           },
           {
             "side": "buy",
             "price": 103.99,
-            "available": 21.45,
+            "available": 145.29,
             "min": 200.0,
-            "max": 320.0,
-            "payments": [
-              "UPI",
-              "Digital eRupee"
-            ],
-            "merchant": "Naina_Treders",
-            "orders": 170,
-            "completion": 0.978
-          },
-          {
-            "side": "buy",
-            "price": 103.99,
-            "available": 1210.35,
-            "min": 500.0,
             "max": 1500.0,
             "payments": [
               "Digital eRupee"
             ],
-            "merchant": "AKS_Fx_Trader",
-            "orders": 484,
-            "completion": 0.992
+            "merchant": "Rizi_Finance ",
+            "orders": 1109,
+            "completion": 0.995
           },
           {
             "side": "buy",
             "price": 104.0,
-            "available": 2045.23,
+            "available": 745.24,
             "min": 1000.0,
             "max": 50000.0,
             "payments": [
@@ -3343,11 +3327,41 @@
               "UPI"
             ],
             "merchant": "KALKI1999",
-            "orders": 186,
+            "orders": 189,
             "completion": 1.0
           }
         ],
         "sell": [
+          {
+            "side": "sell",
+            "price": 104.17,
+            "available": 4.27,
+            "min": 200.0,
+            "max": 900.0,
+            "payments": [
+              "Paytm",
+              "UPI",
+              "PhonePe",
+              "Google Pay (GPay)",
+              "Bank Transfer (India)"
+            ],
+            "merchant": "Vortex1357",
+            "orders": 181,
+            "completion": 0.958
+          },
+          {
+            "side": "sell",
+            "price": 104.17,
+            "available": 1600.08,
+            "min": 5000.0,
+            "max": 9000.0,
+            "payments": [
+              "Digital eRupee"
+            ],
+            "merchant": "safe-perfect-crypto",
+            "orders": 324,
+            "completion": 0.988
+          },
           {
             "side": "sell",
             "price": 104.16,
@@ -3367,7 +3381,7 @@
           {
             "side": "sell",
             "price": 104.15,
-            "available": 109.07,
+            "available": 23.52,
             "min": 1000.0,
             "max": 5000.0,
             "payments": [
@@ -3377,8 +3391,8 @@
               "PhonePe"
             ],
             "merchant": "Hayat-Traderss",
-            "orders": 76,
-            "completion": 0.95
+            "orders": 77,
+            "completion": 0.951
           },
           {
             "side": "sell",
@@ -3392,21 +3406,6 @@
             "merchant": "baba_btc_traders",
             "orders": 827,
             "completion": 0.993
-          },
-          {
-            "side": "sell",
-            "price": 104.14,
-            "available": 200.0,
-            "min": 400.0,
-            "max": 1000.0,
-            "payments": [
-              "UPI",
-              "IMPS",
-              "Bank Transfer (India)"
-            ],
-            "merchant": "Middle_Class",
-            "orders": 430,
-            "completion": 1.0
           }
         ]
       }
@@ -3432,153 +3431,130 @@
           },
           {
             "side": "buy",
-            "price": 292.79,
-            "available": 219.63,
-            "min": 64000.0,
-            "max": 750000.0,
+            "price": 292.3,
+            "available": 4557.13,
+            "min": 200000.0,
+            "max": 6000000.0,
             "payments": [
-              "The United Bank",
               "Bank Transfer"
             ],
-            "merchant": "Malik-Brother-Trader",
-            "orders": 543,
-            "completion": 0.984
+            "merchant": "DUA-TRADERS-OFFICIAL",
+            "orders": 349,
+            "completion": 0.998
           },
           {
             "side": "buy",
-            "price": 292.79,
-            "available": 8208.95,
+            "price": 292.32,
+            "available": 5805.03,
             "min": 200000.0,
             "max": 4000000.0,
             "payments": [
               "Bank Transfer"
             ],
-            "merchant": "AJ-Traders5344",
-            "orders": 337,
-            "completion": 0.995
+            "merchant": "WATTOO-Crypto-Empire",
+            "orders": 535,
+            "completion": 0.999
           },
           {
             "side": "buy",
-            "price": 292.8,
-            "available": 2974.19,
+            "price": 292.35,
+            "available": 3300.23,
+            "min": 250000.0,
+            "max": 3000000.0,
+            "payments": [
+              "Bank Transfer"
+            ],
+            "merchant": "coin-sense",
+            "orders": 552,
+            "completion": 0.992
+          },
+          {
+            "side": "buy",
+            "price": 292.45,
+            "available": 1465.48,
             "min": 100000.0,
+            "max": 5000000.0,
+            "payments": [
+              "Bank Transfer"
+            ],
+            "merchant": "SAT_Traders",
+            "orders": 176,
+            "completion": 1.0
+          },
+          {
+            "side": "buy",
+            "price": 292.45,
+            "available": 2063.7,
+            "min": 200000.0,
+            "max": 6000000.0,
+            "payments": [
+              "Bank Transfer"
+            ],
+            "merchant": "ABC-ENTERPRISES ",
+            "orders": 307,
+            "completion": 0.978
+          },
+          {
+            "side": "buy",
+            "price": 292.46,
+            "available": 1410.43,
+            "min": 200000.0,
             "max": 4000000.0,
             "payments": [
-              "Bank Transfer",
-              "The United Bank",
-              "Meezan Bank"
-            ],
-            "merchant": "AL_GHAZI_TRADER",
-            "orders": 1460,
-            "completion": 1.0
-          },
-          {
-            "side": "buy",
-            "price": 292.8,
-            "available": 3168.95,
-            "min": 200000.0,
-            "max": 6000000.0,
-            "payments": [
               "Bank Transfer"
             ],
-            "merchant": "AL-BURAQ-TRADERS",
-            "orders": 593,
-            "completion": 0.995
+            "merchant": "Al__Rehman__Exchange",
+            "orders": 219,
+            "completion": 0.974
           },
           {
             "side": "buy",
-            "price": 292.84,
-            "available": 5000.0,
+            "price": 292.49,
+            "available": 349.74,
             "min": 100000.0,
-            "max": 900000.0,
+            "max": 300000.0,
+            "payments": [
+              "Bank Transfer",
+              "The United Bank"
+            ],
+            "merchant": "genius-trader_",
+            "orders": 3061,
+            "completion": 0.982
+          },
+          {
+            "side": "buy",
+            "price": 292.7,
+            "available": 944.86,
+            "min": 200000.0,
+            "max": 3000000.0,
             "payments": [
               "Bank Transfer"
             ],
-            "merchant": "Al_Madina_Traders",
-            "orders": 1564,
-            "completion": 1.0
+            "merchant": "Star_TeamWarior_WISE",
+            "orders": 314,
+            "completion": 0.976
           },
           {
             "side": "buy",
-            "price": 292.89,
-            "available": 12878.19,
-            "min": 400000.0,
-            "max": 1600000.0,
-            "payments": [
-              "The United Bank",
-              "Bank Transfer",
-              "Meezan Bank",
-              "Allied Bank Limited, Wholesale Branch",
-              "Standard Chartered Bank"
-            ],
-            "merchant": "Big--Brother",
-            "orders": 133,
-            "completion": 0.993
-          },
-          {
-            "side": "buy",
-            "price": 292.9,
-            "available": 6657.3,
-            "min": 200000.0,
-            "max": 6000000.0,
-            "payments": [
-              "Bank Transfer",
-              "Meezan Bank",
-              "The United Bank",
-              "Raast",
-              "Allied Bank Limited, Wholesale Branch"
-            ],
-            "merchant": "Wadera_Traders",
-            "orders": 736,
-            "completion": 0.995
-          },
-          {
-            "side": "buy",
-            "price": 292.92,
-            "available": 8601.71,
-            "min": 200000.0,
+            "price": 292.73,
+            "available": 2805.03,
+            "min": 500000.0,
             "max": 6000000.0,
             "payments": [
               "Bank Transfer"
             ],
-            "merchant": "PRIME-Crypto-Empire",
-            "orders": 231,
-            "completion": 1.0
-          },
-          {
-            "side": "buy",
-            "price": 292.95,
-            "available": 7284.92,
-            "min": 200000.0,
-            "max": 2000000.0,
-            "payments": [
-              "Bank Transfer"
-            ],
-            "merchant": "--Quick-Payment--",
-            "orders": 299,
-            "completion": 0.981
+            "merchant": "--MNT--",
+            "orders": 204,
+            "completion": 0.972
           }
         ],
         "sell": [
           {
             "side": "sell",
-            "price": 296.02,
-            "available": 53.16,
+            "price": 295.46,
+            "available": 14.81,
             "min": 350.0,
             "max": 3000.0,
-            "payments": [
-              "Easypaisa-PK Only"
-            ],
-            "merchant": "-DollaR-_-HouSe-",
-            "orders": 646,
-            "completion": 0.993
-          },
-          {
-            "side": "sell",
-            "price": 295.05,
-            "available": 61.06,
-            "min": 350.0,
-            "max": 5000.0,
             "payments": [
               "Easypaisa-PK Only",
               "Bank Transfer",
@@ -3587,21 +3563,51 @@
               "SadaPay"
             ],
             "merchant": "-DIAMOND_TWO-",
-            "orders": 221,
+            "orders": 225,
             "completion": 1.0
           },
           {
             "side": "sell",
-            "price": 295.01,
-            "available": 59.28,
+            "price": 295.45,
+            "available": 42.11,
             "min": 350.0,
-            "max": 4000.0,
+            "max": 3200.0,
             "payments": [
               "Easypaisa-PK Only"
             ],
             "merchant": "Royal__Express",
-            "orders": 1439,
+            "orders": 1448,
             "completion": 1.0
+          },
+          {
+            "side": "sell",
+            "price": 295.22,
+            "available": 28.9,
+            "min": 350.0,
+            "max": 3000.0,
+            "payments": [
+              "Easypaisa-PK Only"
+            ],
+            "merchant": "-DollaR-_-HouSe-",
+            "orders": 651,
+            "completion": 0.993
+          },
+          {
+            "side": "sell",
+            "price": 294.77,
+            "available": 9.65,
+            "min": 350.0,
+            "max": 15000.0,
+            "payments": [
+              "Bank Transfer",
+              "Easypaisa-PK Only",
+              "NayaPay",
+              "Raast",
+              "SadaPay"
+            ],
+            "merchant": "HKIExchange",
+            "orders": 939,
+            "completion": 0.999
           },
           {
             "side": "sell",
@@ -3622,85 +3628,83 @@
           },
           {
             "side": "sell",
-            "price": 294.75,
-            "available": 60.86,
-            "min": 2000.0,
-            "max": 30000.0,
+            "price": 293.15,
+            "available": 100.0,
+            "min": 1000.0,
+            "max": 7000.0,
             "payments": [
               "Easypaisa-PK Only",
+              "Bank Transfer",
               "NayaPay",
               "SadaPay"
             ],
-            "merchant": "User-21b451lz",
-            "orders": 948,
+            "merchant": "User-d4b37",
+            "orders": 393,
+            "completion": 1.0
+          },
+          {
+            "side": "sell",
+            "price": 292.95,
+            "available": 68.48,
+            "min": 350.0,
+            "max": 30000.0,
+            "payments": [
+              "Bank Transfer",
+              "Easypaisa-PK Only",
+              "NayaPay",
+              "SadaPay",
+              "Raast"
+            ],
+            "merchant": "LAFANGA-TRADER",
+            "orders": 578,
+            "completion": 0.995
+          },
+          {
+            "side": "sell",
+            "price": 292.83,
+            "available": 48967.0,
+            "min": 350.0,
+            "max": 15600.0,
+            "payments": [
+              "The United Bank",
+              "Meezan Bank",
+              "NayaPay",
+              "Easypaisa-PK Only",
+              "Bank Transfer"
+            ],
+            "merchant": "Protrader901",
+            "orders": 1287,
+            "completion": 1.0
+          },
+          {
+            "side": "sell",
+            "price": 292.33,
+            "available": 84.52,
+            "min": 20000.0,
+            "max": 158271.0,
+            "payments": [
+              "Easypaisa-PK Only"
+            ],
+            "merchant": "---ZAROON---",
+            "orders": 5401,
             "completion": 0.999
           },
           {
             "side": "sell",
-            "price": 292.66,
-            "available": 220.0,
-            "min": 400.0,
-            "max": 605100.0,
-            "payments": [
-              "Bank Transfer",
-              "Easypaisa-PK Only",
-              "Raast",
-              "SadaPay",
-              "Meezan Bank"
-            ],
-            "merchant": "Engr-Mysn",
-            "orders": 338,
-            "completion": 1.0
-          },
-          {
-            "side": "sell",
-            "price": 292.5,
-            "available": 40.07,
-            "min": 350.0,
-            "max": 15000.0,
-            "payments": [
-              "Bank Transfer",
-              "SadaPay",
-              "Raast",
-              "Easypaisa-PK Only"
-            ],
-            "merchant": "JK_1990",
-            "orders": 862,
-            "completion": 0.997
-          },
-          {
-            "side": "sell",
-            "price": 292.46,
-            "available": 182.45,
-            "min": 500.0,
-            "max": 500000.0,
-            "payments": [
-              "Easypaisa-PK Only",
-              "The United Bank",
-              "Raast",
-              "Meezan Bank",
-              "Bank Transfer"
-            ],
-            "merchant": "Ch_Arham_Khalid_",
-            "orders": 1230,
-            "completion": 1.0
-          },
-          {
-            "side": "sell",
-            "price": 292.2,
-            "available": 970.54,
-            "min": 50000.0,
+            "price": 292.3,
+            "available": 304.0,
+            "min": 2500.0,
             "max": 750000.0,
             "payments": [
-              "Raast",
-              "The United Bank",
-              "Meezan Bank",
+              "Bank Transfer",
               "Easypaisa-PK Only",
-              "Bank Transfer"
+              "NayaPay",
+              "SadaPay",
+              "Raast"
             ],
-            "merchant": "AL RAHEEL EXCHANGE ",
-            "orders": 226,
-            "completion": 0.992
+            "merchant": "Expert_Trader2240",
+            "orders": 629,
+            "completion": 1.0
           }
         ]
       }
@@ -3710,34 +3714,34 @@
         "buy": [
           {
             "side": "buy",
-            "price": 6.66,
-            "available": 4500.0,
-            "min": 24000.0,
-            "max": 24000.0,
+            "price": 6.67,
+            "available": 196476.77,
+            "min": 5000.0,
+            "max": 99999.0,
             "payments": [
               "Alipay"
             ],
-            "merchant": "麦当劳商行-实名付款",
-            "orders": 524,
+            "merchant": "财神爷的小侄女",
+            "orders": 8996,
             "completion": 1.0
           },
           {
             "side": "buy",
             "price": 6.67,
-            "available": 40862.74,
+            "available": 33353.3,
             "min": 50000.0,
             "max": 1500000.0,
             "payments": [
               "Alipay"
             ],
             "merchant": "永盛资本-实名支付-大额无忧",
-            "orders": 1524,
+            "orders": 1527,
             "completion": 0.999
           },
           {
             "side": "buy",
             "price": 6.67,
-            "available": 20092.76,
+            "available": 27589.01,
             "min": 50000.0,
             "max": 1500000.0,
             "payments": [
@@ -3763,20 +3767,20 @@
           {
             "side": "buy",
             "price": 6.67,
-            "available": 35958.6,
-            "min": 50000.0,
-            "max": 1500000.0,
+            "available": 55103.22,
+            "min": 1000.0,
+            "max": 30000.0,
             "payments": [
               "Alipay"
             ],
-            "merchant": "寰宇-实名付款-神盾零冻",
-            "orders": 1564,
-            "completion": 0.995
+            "merchant": "金典2号商行-资金安全24h",
+            "orders": 2500,
+            "completion": 1.0
           },
           {
             "side": "buy",
             "price": 6.67,
-            "available": 64976.76,
+            "available": 73956.76,
             "min": 50000.0,
             "max": 1500000.0,
             "payments": [
@@ -3785,19 +3789,6 @@
             "merchant": "平贵资本商行",
             "orders": 692,
             "completion": 0.998
-          },
-          {
-            "side": "buy",
-            "price": 6.67,
-            "available": 8489.07,
-            "min": 50000.0,
-            "max": 1500000.0,
-            "payments": [
-              "Alipay"
-            ],
-            "merchant": "福小铺--资金安全--24小时",
-            "orders": 340,
-            "completion": 0.983
           },
           {
             "side": "buy",
@@ -3815,20 +3806,7 @@
           {
             "side": "buy",
             "price": 6.67,
-            "available": 4219.97,
-            "min": 2000.0,
-            "max": 20000.0,
-            "payments": [
-              "Alipay"
-            ],
-            "merchant": "洪崖洞",
-            "orders": 8226,
-            "completion": 1.0
-          },
-          {
-            "side": "buy",
-            "price": 6.67,
-            "available": 34214.14,
+            "available": 26717.89,
             "min": 50000.0,
             "max": 1500000.0,
             "payments": [
@@ -3837,48 +3815,35 @@
             "merchant": "汤崎资本",
             "orders": 451,
             "completion": 0.985
-          }
-        ],
-        "sell": [
+          },
           {
-            "side": "sell",
-            "price": 6.65,
-            "available": 93182.72,
-            "min": 4000.0,
-            "max": 25000.0,
+            "side": "buy",
+            "price": 6.67,
+            "available": 15111.1,
+            "min": 1000.0,
+            "max": 200000.0,
             "payments": [
-              "WeChat"
+              "Alipay"
             ],
-            "merchant": "金玉堂-账户干净-24h",
-            "orders": 1795,
+            "merchant": "临海-帆哥资本-凯",
+            "orders": 21583,
             "completion": 1.0
           },
           {
-            "side": "sell",
-            "price": 6.65,
-            "available": 4511.0,
-            "min": 20000.0,
+            "side": "buy",
+            "price": 6.67,
+            "available": 57419.56,
+            "min": 1000.0,
             "max": 30000.0,
             "payments": [
-              "WeChat"
+              "Alipay"
             ],
-            "merchant": "满仓商行-资金安全-黑资勿扰-24H",
-            "orders": 155,
-            "completion": 0.957
-          },
-          {
-            "side": "sell",
-            "price": 6.65,
-            "available": 189014.38,
-            "min": 10000.0,
-            "max": 30000.0,
-            "payments": [
-              "WeChat"
-            ],
-            "merchant": "金恒商贸",
-            "orders": 1030,
-            "completion": 0.983
-          },
+            "merchant": "华裔商贸-实名付款资金0冻结",
+            "orders": 24040,
+            "completion": 1.0
+          }
+        ],
+        "sell": [
           {
             "side": "sell",
             "price": 6.65,
@@ -3886,7 +3851,6 @@
             "min": 5000.0,
             "max": 1500000.0,
             "payments": [
-              "Bank Transfer",
               "Alipay"
             ],
             "merchant": "龙峰商行-老商安全-资金保障",
@@ -3895,21 +3859,60 @@
           },
           {
             "side": "sell",
-            "price": 6.64,
-            "available": 130752.72,
-            "min": 40000.0,
-            "max": 50000.0,
+            "price": 6.65,
+            "available": 190507.48,
+            "min": 5000.0,
+            "max": 20000.0,
             "payments": [
-              "Bank Transfer"
+              "WeChat"
             ],
-            "merchant": "聚福严选店-支持信用咔花呗",
-            "orders": 72,
+            "merchant": "慕容阁-24小时-资金安全",
+            "orders": 1364,
+            "completion": 0.995
+          },
+          {
+            "side": "sell",
+            "price": 6.65,
+            "available": 183705.55,
+            "min": 10000.0,
+            "max": 18000.0,
+            "payments": [
+              "WeChat"
+            ],
+            "merchant": "金恒商贸",
+            "orders": 1035,
+            "completion": 0.983
+          },
+          {
+            "side": "sell",
+            "price": 6.65,
+            "available": 198954.9,
+            "min": 2000.0,
+            "max": 1500000.0,
+            "payments": [
+              "Alipay"
+            ],
+            "merchant": "肯德基-实名付款-安全零冻结",
+            "orders": 21980,
+            "completion": 0.999
+          },
+          {
+            "side": "sell",
+            "price": 6.65,
+            "available": 200000.0,
+            "min": 1000.0,
+            "max": 5000.0,
+            "payments": [
+              "WeChat"
+            ],
+            "merchant": "至诚集团-实名支付",
+            "orders": 2701,
             "completion": 1.0
           },
           {
             "side": "sell",
             "price": 6.64,
-            "available": 90822.39,
+            "available": 44737.48,
             "min": 5000.0,
             "max": 1500000.0,
             "payments": [
@@ -3917,7 +3920,7 @@
               "Bank Transfer"
             ],
             "merchant": "悟空商行-实名支付-资金安全24h",
-            "orders": 4569,
+            "orders": 4599,
             "completion": 0.997
           },
           {
@@ -3962,15 +3965,15 @@
           {
             "side": "sell",
             "price": 6.64,
-            "available": 183188.33,
-            "min": 3000.0,
-            "max": 30000.0,
+            "available": 121291.48,
+            "min": 20000.0,
+            "max": 50000.0,
             "payments": [
               "WeChat"
             ],
-            "merchant": "闽东海汇商行-资金安全-全天在线",
-            "orders": 663,
-            "completion": 0.98
+            "merchant": "洋發商贸-资金安全-诚寻合作",
+            "orders": 1139,
+            "completion": 0.99
           }
         ]
       }
@@ -3980,22 +3983,22 @@
         "buy": [
           {
             "side": "buy",
-            "price": 18490.0,
-            "available": 1191.35,
+            "price": 18482.0,
+            "available": 2155.21,
             "min": 10000000.0,
-            "max": 800000000.0,
+            "max": 3000000000.0,
             "payments": [
-              "Bank Mandiri",
-              "Bank Transfer"
+              "Bank Transfer",
+              "BCA"
             ],
-            "merchant": "ZEUS_BITELIONS",
-            "orders": 904,
-            "completion": 1.0
+            "merchant": "3B-SILOKA",
+            "orders": 1642,
+            "completion": 0.988
           },
           {
             "side": "buy",
-            "price": 18494.0,
-            "available": 4090.37,
+            "price": 18483.0,
+            "available": 4010.98,
             "min": 10000000.0,
             "max": 500000000.0,
             "payments": [
@@ -4003,40 +4006,40 @@
               "Bank Transfer"
             ],
             "merchant": "DIGITAL-XPRESS亗VIP77",
-            "orders": 2167,
+            "orders": 2170,
             "completion": 0.992
           },
           {
             "side": "buy",
-            "price": 18495.0,
-            "available": 8123.96,
-            "min": 30000000.0,
-            "max": 2500000000.0,
+            "price": 18486.0,
+            "available": 21134.22,
+            "min": 10000000.0,
+            "max": 1500000000.0,
             "payments": [
               "Bank Mandiri",
               "Bank Transfer"
             ],
-            "merchant": "SATOSHI-XYZ",
-            "orders": 1699,
-            "completion": 0.998
+            "merchant": "Equanimity_Unity",
+            "orders": 2087,
+            "completion": 0.996
           },
           {
             "side": "buy",
-            "price": 18495.0,
-            "available": 3592.6,
-            "min": 5000000.0,
-            "max": 500000000.0,
+            "price": 18488.0,
+            "available": 8998.0,
+            "min": 10000000.0,
+            "max": 1500000000.0,
             "payments": [
-              "Permata Me",
-              "Bank Transfer"
+              "Bank Transfer",
+              "Permata Me"
             ],
-            "merchant": "NexaMarkets",
-            "orders": 1615,
-            "completion": 1.0
+            "merchant": "Max_CRYPTEX",
+            "orders": 237,
+            "completion": 0.976
           },
           {
             "side": "buy",
-            "price": 18495.0,
+            "price": 18489.0,
             "available": 45000.0,
             "min": 10000000.0,
             "max": 3000000000.0,
@@ -4045,27 +4048,28 @@
               "Bank Transfer"
             ],
             "merchant": "BAGUS_SELLER_CRYPTO",
-            "orders": 3807,
+            "orders": 3815,
             "completion": 1.0
           },
           {
             "side": "buy",
-            "price": 18496.0,
-            "available": 2700.0,
-            "min": 10000000.0,
+            "price": 18490.0,
+            "available": 5771.96,
+            "min": 20000000.0,
             "max": 500000000.0,
             "payments": [
+              "Permata Me",
               "Bank Mandiri",
               "Bank Transfer"
             ],
-            "merchant": "SUPER_CEPAT",
-            "orders": 1443,
-            "completion": 0.994
+            "merchant": "PRIORITAS-X",
+            "orders": 494,
+            "completion": 0.992
           },
           {
             "side": "buy",
-            "price": 18496.0,
-            "available": 7000.0,
+            "price": 18491.0,
+            "available": 49075.45,
             "min": 10000000.0,
             "max": 1000000000.0,
             "payments": [
@@ -4073,76 +4077,74 @@
               "Bank Mandiri"
             ],
             "merchant": "21POINTS_EXCHANGER",
-            "orders": 1204,
+            "orders": 1208,
             "completion": 0.98
           },
           {
             "side": "buy",
-            "price": 18505.0,
-            "available": 2411.42,
+            "price": 18497.0,
+            "available": 329.21,
             "min": 5000000.0,
-            "max": 500000000.0,
-            "payments": [
-              "Bank BRI",
-              "CIMB Niaga",
-              "Permata Me"
-            ],
-            "merchant": "DOMINIIION",
-            "orders": 899,
-            "completion": 0.973
-          },
-          {
-            "side": "buy",
-            "price": 18507.0,
-            "available": 3244.34,
-            "min": 5000000.0,
-            "max": 50000000.0,
-            "payments": [
-              "Bank Transfer",
-              "Permata Me",
-              "Bank BRI"
-            ],
-            "merchant": "KRAYY_EXCHANGER",
-            "orders": 289,
-            "completion": 0.997
-          },
-          {
-            "side": "buy",
-            "price": 18514.0,
-            "available": 5771.96,
-            "min": 20000000.0,
             "max": 500000000.0,
             "payments": [
               "Bank Mandiri",
               "Bank Transfer"
             ],
-            "merchant": "PRIORITAS-X",
-            "orders": 494,
-            "completion": 0.992
+            "merchant": "IDR-VANGUARD",
+            "orders": 700,
+            "completion": 0.966
+          },
+          {
+            "side": "buy",
+            "price": 18498.0,
+            "available": 317.57,
+            "min": 3000000.0,
+            "max": 500000000.0,
+            "payments": [
+              "Permata Me",
+              "Bank Transfer"
+            ],
+            "merchant": "NexaMarkets",
+            "orders": 1617,
+            "completion": 1.0
+          },
+          {
+            "side": "buy",
+            "price": 18499.0,
+            "available": 2155.21,
+            "min": 5000000.0,
+            "max": 500000000.0,
+            "payments": [
+              "Bank Transfer",
+              "BCA"
+            ],
+            "merchant": "3B-SILOKA",
+            "orders": 1642,
+            "completion": 0.988
           }
         ],
         "sell": [
           {
             "side": "sell",
-            "price": 18496.0,
-            "available": 875.72,
-            "min": 20000.0,
-            "max": 3200000.0,
+            "price": 18445.0,
+            "available": 741.69,
+            "min": 10000000.0,
+            "max": 2600000000.0,
             "payments": [
-              "Yap! (BNI)",
-              "ShopeePay-SEA",
+              "Permata Me",
               "Bank Transfer",
-              "GoPay",
-              "DANA(Indonesia)"
+              "Bank Mandiri",
+              "Bank BRI",
+              "BCA"
             ],
-            "merchant": "ArunaXchanger",
-            "orders": 1381,
-            "completion": 0.99
+            "merchant": "三MYC三",
+            "orders": 13057,
+            "completion": 0.999
           },
           {
             "side": "sell",
-            "price": 18459.0,
-            "available": 220.0,
+            "price": 18444.0,
+            "available": 136.0,
             "min": 100000.0,
             "max": 2000000.0,
             "payments": [
@@ -4152,113 +4154,20 @@
               "Bank BRI"
             ],
             "merchant": "Amelia_Exchanger",
-            "orders": 890,
+            "orders": 893,
             "completion": 0.999
           },
           {
             "side": "sell",
             "price": 18444.0,
-            "available": 44920.16,
-            "min": 1000000.0,
-            "max": 15000000.0,
+            "available": 1667.64,
+            "min": 15000000.0,
+            "max": 3000000000.0,
             "payments": [
+              "Bank Mandiri",
               "Bank Transfer",
               "BCA",
               "SEA Bank",
-              "Bank Mandiri",
-              "Permata Me"
-            ],
-            "merchant": "SELLER_BIG_ONE",
-            "orders": 171,
-            "completion": 0.983
-          },
-          {
-            "side": "sell",
-            "price": 18442.0,
-            "available": 3454.0,
-            "min": 20000000.0,
-            "max": 500000000.0,
-            "payments": [
-              "BNI",
-              "Bank Mandiri",
-              "Bank Transfer",
-              "Bank Jago",
-              "SEA Bank"
-            ],
-            "merchant": "Frantsuz_",
-            "orders": 108,
-            "completion": 1.0
-          },
-          {
-            "side": "sell",
-            "price": 18441.0,
-            "available": 711370.71,
-            "min": 50000000.0,
-            "max": 500000000.0,
-            "payments": [
-              "Permata Me",
-              "Bank Mandiri",
-              "Bank Transfer",
-              "Bank Jago",
-              "BCA"
-            ],
-            "merchant": "21POINTS_EXCHANGER",
-            "orders": 1204,
-            "completion": 0.98
-          },
-          {
-            "side": "sell",
-            "price": 18440.0,
-            "available": 150000.0,
-            "min": 100000000.0,
-            "max": 1500000000.0,
-            "payments": [
-              "Bank BRI",
-              "BCA",
-              "Bank Transfer",
-              "Bank Mandiri"
-            ],
-            "merchant": "Ruvinn",
-            "orders": 523,
-            "completion": 0.999
-          },
-          {
-            "side": "sell",
-            "price": 18436.0,
-            "available": 739.64,
-            "min": 2000000.0,
-            "max": 500000000.0,
-            "payments": [
-              "BCA"
-            ],
-            "merchant": "TanuBeny_Exchanger",
-            "orders": 266,
-            "completion": 0.978
-          },
-          {
-            "side": "sell",
-            "price": 18436.0,
-            "available": 1159194.84,
-            "min": 69000000.0,
-            "max": 70000000.0,
-            "payments": [
-              "Bank BRI",
-              "Bank Mandiri",
-              "Bank Transfer",
-              "BCA",
-              "SEA Bank"
-            ],
-            "merchant": "Fortuna-Exchange",
-            "orders": 190,
-            "completion": 1.0
-          },
-          {
-            "side": "sell",
-            "price": 18431.0,
-            "available": 7993.63,
-            "min": 20000000.0,
-            "max": 3000000000.0,
-            "payments": [
               "Bank BRI"
             ],
             "merchant": "AURIXpay",
@@ -4267,8 +4176,102 @@
           },
           {
             "side": "sell",
+            "price": 18443.0,
+            "available": 5949.0,
+            "min": 20000000.0,
+            "max": 500000000.0,
+            "payments": [
+              "Bank Mandiri",
+              "Bank Transfer",
+              "BCA",
+              "Permata Me",
+              "SEA Bank"
+            ],
+            "merchant": "Benteng_beton",
+            "orders": 262,
+            "completion": 1.0
+          },
+          {
+            "side": "sell",
+            "price": 18441.0,
+            "available": 12129.0,
+            "min": 20000000.0,
+            "max": 247000000.0,
+            "payments": [
+              "Bank Mandiri"
+            ],
+            "merchant": "BoBoBoY-X",
+            "orders": 288,
+            "completion": 0.99
+          },
+          {
+            "side": "sell",
+            "price": 18438.0,
+            "available": 7783.0,
+            "min": 25000000.0,
+            "max": 1350000000.0,
+            "payments": [
+              "BCA"
+            ],
+            "merchant": "Turbo-X-Trade",
+            "orders": 750,
+            "completion": 0.995
+          },
+          {
+            "side": "sell",
+            "price": 18435.0,
+            "available": 10000.0,
+            "min": 20000000.0,
+            "max": 250000000.0,
+            "payments": [
+              "Bank Transfer",
+              "SEA Bank",
+              "BCA",
+              "Bank Mandiri",
+              "Bank BRI"
+            ],
+            "merchant": "SUPER_CEPAT",
+            "orders": 1445,
+            "completion": 0.994
+          },
+          {
+            "side": "sell",
+            "price": 18435.0,
+            "available": 5445.42,
+            "min": 30000000.0,
+            "max": 100386317.0,
+            "payments": [
+              "Permata Me",
+              "Bank Mandiri",
+              "Bank Transfer",
+              "BCA",
+              "Bank BRI"
+            ],
+            "merchant": "SINARMAS_EXCHANGE",
+            "orders": 1692,
+            "completion": 0.995
+          },
+          {
+            "side": "sell",
+            "price": 18431.0,
+            "available": 151717.49,
+            "min": 17000000.0,
+            "max": 18000000.0,
+            "payments": [
+              "Bank BRI",
+              "Bank Mandiri",
+              "Bank Transfer",
+              "BCA",
+              "SEA Bank"
+            ],
+            "merchant": "Fortuna-Exchange",
+            "orders": 191,
+            "completion": 1.0
+          },
+          {
+            "side": "sell",
             "price": 18430.0,
-            "available": 125.95,
+            "available": 114.78,
             "min": 50000.0,
             "max": 1500000.0,
             "payments": [
