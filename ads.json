@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:33:53Z",
+  "generated_at": "2026-12-14T00:48:54Z",
   "note": "Top P2P USDT ads after filtering advertisers below 95% completion or 50 monthly orders. side 'buy' = price a user pays to buy USDT.",
   "pairs": {
     "USDT_EGP": {
@@ -7,45 +7,41 @@
         "buy": [
           {
             "side": "buy",
-            "price": 56.0,
-            "available": 115.5,
-            "id": "12951427860134559744",
-            "url": "https://c2c.binance.com/en/adv?code=12951427860134559744",
+            "price": 56.05,
+            "available": 263.06,
+            "id": "12959013007983235072",
+            "url": "https://c2c.binance.com/en/adv?code=12959013007983235072",
             "link_type": "ad",
-            "min": 6440.0,
-            "max": 6450.0,
+            "min": 1000.0,
+            "max": 500000.0,
             "payments": [
-              "Instapay",
               "Banque Misr",
-              "Bank Transfer"
+              "Instapay"
             ],
-            "merchant": "DR_SAMHAN",
-            "orders": 59,
+            "merchant": "IGMSS",
+            "orders": 144,
+            "completion": 0.967
+          },
+          {
+            "side": "buy",
+            "price": 56.09,
+            "available": 17.11,
+            "id": "12965425947491401728",
+            "url": "https://c2c.binance.com/en/adv?code=12965425947491401728",
+            "link_type": "ad",
+            "min": 900.0,
+            "max": 500000.0,
+            "payments": [
+              "Bank Transfer",
+              "Instapay"
+            ],
+            "merchant": "osmanesta",
+            "orders": 69,
             "completion": 1.0
           },
           {
             "side": "buy",
-            "price": 56.08,
-            "available": 17000.0,
-            "id": "13958850350614253568",
-            "url": "https://c2c.binance.com/en/adv?code=13958850350614253568",
-            "link_type": "ad",
-            "min": 200000.0,
-            "max": 930000.0,
-            "payments": [
-              "Instapay",
-              "Bank Transfer",
-              "Alex Bank",
-              "Emirates NBD",
-              "Abu Dhabi Commercial Bank ADCB"
-            ],
-            "merchant": "ELTERSAWY",
-            "orders": 239,
-            "completion": 0.996
-          },
-          {
-            "side": "buy",
-            "price": 56.08,
+            "price": 56.1,
             "available": 502.25,
             "id": "12953134877521199104",
             "url": "https://c2c.binance.com/en/adv?code=12953134877521199104",
@@ -59,24 +55,6 @@
             "merchant": "mohamedghonem",
             "orders": 328,
             "completion": 0.994
-          },
-          {
-            "side": "buy",
-            "price": 56.1,
-            "available": 2210.23,
-            "id": "13961756160928178176",
-            "url": "https://c2c.binance.com/en/adv?code=13961756160928178176",
-            "link_type": "ad",
-            "min": 10000.0,
-            "max": 120000.0,
-            "payments": [
-              "National Bank of Egypt (NBE)",
-              "Banque Misr",
-              "Instapay"
-            ],
-            "merchant": "Crypto-basha",
-            "orders": 808,
-            "completion": 0.95
           },
           {
             "side": "buy",
@@ -94,23 +72,6 @@
             "merchant": "G_o_o_d_2024",
             "orders": 1234,
             "completion": 0.985
-          },
-          {
-            "side": "buy",
-            "price": 56.11,
-            "available": 17.11,
-            "id": "12965425947491401728",
-            "url": "https://c2c.binance.com/en/adv?code=12965425947491401728",
-            "link_type": "ad",
-            "min": 900.0,
-            "max": 500000.0,
-            "payments": [
-              "Bank Transfer",
-              "Instapay"
-            ],
-            "merchant": "osmanesta",
-            "orders": 69,
-            "completion": 1.0
           },
           {
             "side": "buy",
@@ -135,7 +96,25 @@
           {
             "side": "buy",
             "price": 56.16,
-            "available": 15.01,
+            "available": 713.05,
+            "id": "13961756160928178176",
+            "url": "https://c2c.binance.com/en/adv?code=13961756160928178176",
+            "link_type": "ad",
+            "min": 10000.0,
+            "max": 120000.0,
+            "payments": [
+              "National Bank of Egypt (NBE)",
+              "Banque Misr",
+              "Instapay"
+            ],
+            "merchant": "Crypto-basha",
+            "orders": 810,
+            "completion": 0.95
+          },
+          {
+            "side": "buy",
+            "price": 56.16,
+            "available": 10.0,
             "id": "12937636243027628032",
             "url": "https://c2c.binance.com/en/adv?code=12937636243027628032",
             "link_type": "ad",
@@ -145,7 +124,7 @@
               "Instapay"
             ],
             "merchant": "noorexchang",
-            "orders": 1123,
+            "orders": 1124,
             "completion": 0.968
           },
           {
@@ -183,61 +162,79 @@
             "merchant": "BlackMarketPro",
             "orders": 921,
             "completion": 0.993
+          },
+          {
+            "side": "buy",
+            "price": 56.17,
+            "available": 203.11,
+            "id": "12963373707881172992",
+            "url": "https://c2c.binance.com/en/adv?code=12963373707881172992",
+            "link_type": "ad",
+            "min": 500.0,
+            "max": 500000.0,
+            "payments": [
+              "Bank Transfer",
+              "Instapay",
+              "AL MASHREQ Bank"
+            ],
+            "merchant": "Mohm_ed",
+            "orders": 58,
+            "completion": 1.0
           }
         ],
         "sell": [
           {
             "side": "sell",
-            "price": 56.56,
-            "available": 200.0,
-            "id": "12957986272431087616",
-            "url": "https://c2c.binance.com/en/adv?code=12957986272431087616",
+            "price": 56.55,
+            "available": 464.48,
+            "id": "12882115953709101056",
+            "url": "https://c2c.binance.com/en/adv?code=12882115953709101056",
             "link_type": "ad",
-            "min": 10000.0,
-            "max": 10001.0,
+            "min": 19900.0,
+            "max": 19901.0,
             "payments": [
               "VodafoneCash"
             ],
-            "merchant": "KeroAlKnj",
-            "orders": 2497,
-            "completion": 1.0
+            "merchant": "99KHALIL99",
+            "orders": 1793,
+            "completion": 0.999
           },
           {
             "side": "sell",
-            "price": 56.52,
-            "available": 300.0,
-            "id": "12884593917545291776",
-            "url": "https://c2c.binance.com/en/adv?code=12884593917545291776",
+            "price": 56.54,
+            "available": 100.0,
+            "id": "12958748086250700800",
+            "url": "https://c2c.binance.com/en/adv?code=12958748086250700800",
             "link_type": "ad",
-            "min": 15000.0,
-            "max": 15001.0,
+            "min": 5000.0,
+            "max": 5001.0,
             "payments": [
               "VodafoneCash"
             ],
-            "merchant": "el_qayser",
-            "orders": 851,
-            "completion": 0.988
+            "merchant": "7cats",
+            "orders": 1877,
+            "completion": 0.987
           },
           {
             "side": "sell",
-            "price": 56.52,
-            "available": 300.0,
-            "id": "12857153018744893440",
-            "url": "https://c2c.binance.com/en/adv?code=12857153018744893440",
+            "price": 56.53,
+            "available": 650.0,
+            "id": "12832354031665872896",
+            "url": "https://c2c.binance.com/en/adv?code=12832354031665872896",
             "link_type": "ad",
-            "min": 15000.0,
-            "max": 15001.0,
+            "min": 20000.0,
+            "max": 33000.0,
             "payments": [
               "VodafoneCash"
             ],
-            "merchant": "User-118e1",
-            "orders": 213,
-            "completion": 0.978
+            "merchant": "Abu-karas-p2p",
+            "orders": 1812,
+            "completion": 0.986
           },
           {
             "side": "sell",
             "price": 56.5,
-            "available": 4016.82,
+            "available": 3485.85,
             "id": "12964527095297048576",
             "url": "https://c2c.binance.com/en/adv?code=12964527095297048576",
             "link_type": "ad",
@@ -247,44 +244,8 @@
               "telda"
             ],
             "merchant": "Mr_Gohst",
-            "orders": 432,
+            "orders": 433,
             "completion": 1.0
-          },
-          {
-            "side": "sell",
-            "price": 56.5,
-            "available": 550.07,
-            "id": "12861790085950009344",
-            "url": "https://c2c.binance.com/en/adv?code=12861790085950009344",
-            "link_type": "ad",
-            "min": 10000.0,
-            "max": 50000.0,
-            "payments": [
-              "VodafoneCash",
-              "EtisalatCash",
-              "OrangeCash",
-              "we Pay",
-              "Axis"
-            ],
-            "merchant": "ENG__X",
-            "orders": 1492,
-            "completion": 0.999
-          },
-          {
-            "side": "sell",
-            "price": 56.46,
-            "available": 170.0,
-            "id": "12832354031665872896",
-            "url": "https://c2c.binance.com/en/adv?code=12832354031665872896",
-            "link_type": "ad",
-            "min": 8000.0,
-            "max": 9000.0,
-            "payments": [
-              "VodafoneCash"
-            ],
-            "merchant": "Abu-karas-p2p",
-            "orders": 1812,
-            "completion": 0.986
           },
           {
             "side": "sell",
@@ -299,7 +260,7 @@
               "VodafoneCash"
             ],
             "merchant": "MEGA_TRADE_PRO",
-            "orders": 583,
+            "orders": 585,
             "completion": 0.995
           },
           {
@@ -352,6 +313,38 @@
             "merchant": "MARYAM_P2P",
             "orders": 715,
             "completion": 0.999
+          },
+          {
+            "side": "sell",
+            "price": 56.35,
+            "available": 5000.0,
+            "id": "12953210773746155520",
+            "url": "https://c2c.binance.com/en/adv?code=12953210773746155520",
+            "link_type": "ad",
+            "min": 10000.0,
+            "max": 291000.0,
+            "payments": [
+              "VodafoneCash"
+            ],
+            "merchant": "el-mahdy",
+            "orders": 407,
+            "completion": 0.996
+          },
+          {
+            "side": "sell",
+            "price": 56.35,
+            "available": 210.0,
+            "id": "12928863541450543104",
+            "url": "https://c2c.binance.com/en/adv?code=12928863541450543104",
+            "link_type": "ad",
+            "min": 3000.0,
+            "max": 70000.0,
+            "payments": [
+              "VodafoneCash"
+            ],
+            "merchant": "The-Balck-Horse",
+            "orders": 556,
+            "completion": 0.997
           }
         ]
       },
@@ -376,28 +369,12 @@
           {
             "side": "buy",
             "price": 56.22,
-            "available": 32.08,
-            "id": "261214075148660",
-            "url": "https://www.okx.com/p2p-markets/egp/buy-usdt",
-            "link_type": "market",
-            "min": 1000.0,
-            "max": 1803.53,
-            "payments": [
-              "InstaPay"
-            ],
-            "merchant": "ELSHAHED",
-            "orders": 23337,
-            "completion": 0.9858
-          },
-          {
-            "side": "buy",
-            "price": 56.22,
-            "available": 686.96,
+            "available": 575.95,
             "id": "261214082448306",
             "url": "https://www.okx.com/p2p-markets/egp/buy-usdt",
             "link_type": "market",
             "min": 500.0,
-            "max": 38620.89,
+            "max": 32379.9,
             "payments": [
               "InstaPay",
               "Mashreq Bank",
@@ -405,8 +382,24 @@
               "CIB Bank"
             ],
             "merchant": "AbuElela1",
-            "orders": 141,
-            "completion": 0.986
+            "orders": 143,
+            "completion": 0.9862
+          },
+          {
+            "side": "buy",
+            "price": 56.22,
+            "available": 61.3,
+            "id": "261214083530103",
+            "url": "https://www.okx.com/p2p-markets/egp/buy-usdt",
+            "link_type": "market",
+            "min": 1000.0,
+            "max": 3446.28,
+            "payments": [
+              "InstaPay"
+            ],
+            "merchant": "ELSHAHED",
+            "orders": 23338,
+            "completion": 0.9858
           },
           {
             "side": "buy",
@@ -476,27 +469,6 @@
           {
             "side": "buy",
             "price": 56.35,
-            "available": 2042.07,
-            "id": "261214065030205",
-            "url": "https://www.okx.com/p2p-markets/egp/buy-usdt",
-            "link_type": "market",
-            "min": 30000.0,
-            "max": 115070.64,
-            "payments": [
-              "bank",
-              "Bank of Alexandria",
-              "InstaPay",
-              "CIB Bank",
-              "Emirates NBD",
-              "National Bank of Egypt"
-            ],
-            "merchant": "Amr_GaMal",
-            "orders": 9999,
-            "completion": 0.9938
-          },
-          {
-            "side": "buy",
-            "price": 56.35,
             "available": 38.94,
             "id": "261214070329954",
             "url": "https://www.okx.com/p2p-markets/egp/buy-usdt",
@@ -528,25 +500,25 @@
             "merchant": "General-_-",
             "orders": 404,
             "completion": 0.9901
+          },
+          {
+            "side": "buy",
+            "price": 56.5,
+            "available": 841.16,
+            "id": "261214015924652",
+            "url": "https://www.okx.com/p2p-markets/egp/buy-usdt",
+            "link_type": "market",
+            "min": 500.0,
+            "max": 47525.54,
+            "payments": [
+              "InstaPay"
+            ],
+            "merchant": "Zzero",
+            "orders": 104,
+            "completion": 0.9811
           }
         ],
         "sell": [
-          {
-            "side": "sell",
-            "price": 56.55,
-            "available": 42019.56,
-            "id": "261214051404630",
-            "url": "https://www.okx.com/p2p-markets/egp/sell-usdt",
-            "link_type": "market",
-            "min": 20000.0,
-            "max": 60000.0,
-            "payments": [
-              "Vodafone cash"
-            ],
-            "merchant": "Mohamed-fa",
-            "orders": 3276,
-            "completion": 0.9623
-          },
           {
             "side": "sell",
             "price": 56.5,
@@ -562,22 +534,22 @@
             ],
             "merchant": "EGMSG",
             "orders": 4494,
-            "completion": 0.9754
+            "completion": 0.9752
           },
           {
             "side": "sell",
             "price": 56.32,
-            "available": 1391.96,
+            "available": 1285.43,
             "id": "261214070541495",
             "url": "https://www.okx.com/p2p-markets/egp/sell-usdt",
             "link_type": "market",
             "min": 500.0,
-            "max": 78395.18,
+            "max": 72395.41,
             "payments": [
               "Vodafone cash"
             ],
             "merchant": "FastAli",
-            "orders": 19377,
+            "orders": 19379,
             "completion": 0.9982
           },
           {
@@ -694,6 +666,22 @@
             "merchant": "لليان",
             "orders": 166,
             "completion": 1.0
+          },
+          {
+            "side": "sell",
+            "price": 55.97,
+            "available": 150.0,
+            "id": "261213183302996",
+            "url": "https://www.okx.com/p2p-markets/egp/sell-usdt",
+            "link_type": "market",
+            "min": 1000.0,
+            "max": 8395.5,
+            "payments": [
+              "Vodafone cash"
+            ],
+            "merchant": "AURA+++",
+            "orders": 9459,
+            "completion": 0.9899
           }
         ]
       },
@@ -701,92 +689,50 @@
         "buy": [
           {
             "side": "buy",
-            "price": 55.8,
-            "available": 226.8083,
-            "id": "2131501529314738176",
-            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=EGP",
-            "link_type": "market",
-            "min": 55.8,
-            "max": 150.0,
-            "payments": [],
-            "merchant": "بواب",
-            "orders": 304,
-            "completion": 1.0
-          },
-          {
-            "side": "buy",
-            "price": 56.06,
-            "available": 4795.1468,
-            "id": "2086090997716393984",
-            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=EGP",
-            "link_type": "market",
-            "min": 50000.0,
-            "max": 268815.92,
-            "payments": [],
-            "merchant": "M.EXPRESS",
-            "orders": 1798,
-            "completion": 0.99
-          },
-          {
-            "side": "buy",
-            "price": 56.08,
-            "available": 570.1435,
-            "id": "2063013433171611648",
-            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=EGP",
-            "link_type": "market",
-            "min": 10000.0,
-            "max": 31973.64,
-            "payments": [],
-            "merchant": "ChaChing",
-            "orders": 969,
-            "completion": 0.99
-          },
-          {
-            "side": "buy",
             "price": 56.09,
-            "available": 41.0381,
+            "available": 130.1009,
             "id": "2124228319377907712",
             "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=EGP",
             "link_type": "market",
             "min": 2000.0,
-            "max": 2301.82,
+            "max": 7297.35,
             "payments": [],
             "merchant": "pandabox",
-            "orders": 947,
+            "orders": 948,
             "completion": 0.98
           },
           {
             "side": "buy",
             "price": 56.1,
-            "available": 374.858,
-            "id": "2081843471804870656",
+            "available": 100.0,
+            "id": "2132207759188410368",
             "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=EGP",
             "link_type": "market",
-            "min": 500.0,
-            "max": 21029.53,
+            "min": 5000.0,
+            "max": 5610.0,
             "payments": [],
-            "merchant": "Alphabets",
-            "orders": 723,
-            "completion": 0.97
+            "merchant": "الحمد لله",
+            "orders": 233,
+            "completion": 0.98
           },
           {
             "side": "buy",
             "price": 56.11,
-            "available": 254.3784,
+            "available": 140.3168,
             "id": "2090613195286704128",
             "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=EGP",
             "link_type": "market",
             "min": 5000.0,
-            "max": 14273.17,
+            "max": 7873.17,
             "payments": [],
             "merchant": "omar77",
-            "orders": 534,
+            "orders": 522,
             "completion": 0.99
           },
           {
             "side": "buy",
             "price": 56.13,
-            "available": 5513.9441,
+            "available": 5246.7074,
             "id": "2128162271212961792",
             "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=EGP",
             "link_type": "market",
@@ -794,7 +740,7 @@
             "max": 15000.0,
             "payments": [],
             "merchant": "Random.",
-            "orders": 4252,
+            "orders": 4253,
             "completion": 0.99
           },
           {
@@ -827,76 +773,62 @@
           },
           {
             "side": "buy",
-            "price": 56.17,
+            "price": 56.2,
+            "available": 5429.5058,
+            "id": "2086090997716393984",
+            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=EGP",
+            "link_type": "market",
+            "min": 50000.0,
+            "max": 305138.22,
+            "payments": [],
+            "merchant": "M.EXPRESS",
+            "orders": 1800,
+            "completion": 0.99
+          },
+          {
+            "side": "buy",
+            "price": 56.23,
+            "available": 10.7203,
+            "id": "1876274564559532032",
+            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=EGP",
+            "link_type": "market",
+            "min": 100.0,
+            "max": 602.8,
+            "payments": [],
+            "merchant": "Mohamed lotf",
+            "orders": 877,
+            "completion": 0.99
+          },
+          {
+            "side": "buy",
+            "price": 56.24,
             "available": 12000.0,
             "id": "1944515105722134528",
             "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=EGP",
             "link_type": "market",
             "min": 20000.0,
-            "max": 674040.0,
+            "max": 674880.0,
             "payments": [],
             "merchant": "Barashi 1",
-            "orders": 593,
+            "orders": 546,
             "completion": 0.98
+          },
+          {
+            "side": "buy",
+            "price": 56.24,
+            "available": 242.4464,
+            "id": "2128361445402357760",
+            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=EGP",
+            "link_type": "market",
+            "min": 56.24,
+            "max": 13635.18,
+            "payments": [],
+            "merchant": "Demonemo",
+            "orders": 1405,
+            "completion": 0.95
           }
         ],
         "sell": [
-          {
-            "side": "sell",
-            "price": 56.4,
-            "available": 32.3781,
-            "id": "2131819687019921408",
-            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=0&token=USDT&fiat=EGP",
-            "link_type": "market",
-            "min": 1000.0,
-            "max": 1826.12,
-            "payments": [],
-            "merchant": "Demonemo",
-            "orders": 1404,
-            "completion": 0.95
-          },
-          {
-            "side": "sell",
-            "price": 56.35,
-            "available": 1383.7042,
-            "id": "2068660866847436800",
-            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=0&token=USDT&fiat=EGP",
-            "link_type": "market",
-            "min": 5000.0,
-            "max": 77971.73,
-            "payments": [],
-            "merchant": "Khaled-JP",
-            "orders": 897,
-            "completion": 0.98
-          },
-          {
-            "side": "sell",
-            "price": 56.33,
-            "available": 90411.332,
-            "id": "2128595648077852672",
-            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=0&token=USDT&fiat=EGP",
-            "link_type": "market",
-            "min": 2000.0,
-            "max": 240000.0,
-            "payments": [],
-            "merchant": "Random.",
-            "orders": 4252,
-            "completion": 0.99
-          },
-          {
-            "side": "sell",
-            "price": 56.33,
-            "available": 1874.3408,
-            "id": "2132239899984773120",
-            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=0&token=USDT&fiat=EGP",
-            "link_type": "market",
-            "min": 3000.0,
-            "max": 105581.61,
-            "payments": [],
-            "merchant": "فزاع",
-            "orders": 780,
-            "completion": 0.99
-          },
           {
             "side": "sell",
             "price": 56.3,
@@ -922,64 +854,120 @@
             "max": 5630.0,
             "payments": [],
             "merchant": "Demonemo",
-            "orders": 1404,
+            "orders": 1405,
             "completion": 0.95
           },
           {
             "side": "sell",
-            "price": 56.2,
-            "available": 404.4,
-            "id": "2019968205105799168",
+            "price": 56.13,
+            "available": 90411.332,
+            "id": "2128595648077852672",
             "url": "https://www.bybit.com/fiat/trade/otc/?actionType=0&token=USDT&fiat=EGP",
             "link_type": "market",
-            "min": 2000.0,
-            "max": 22727.28,
+            "min": 1000.0,
+            "max": 240000.0,
             "payments": [],
-            "merchant": "Gunner14",
-            "orders": 647,
-            "completion": 0.96
+            "merchant": "Random.",
+            "orders": 4253,
+            "completion": 0.99
           },
           {
             "side": "sell",
-            "price": 56.1,
-            "available": 2173.4355,
-            "id": "1988565858520035328",
+            "price": 56.12,
+            "available": 1874.3408,
+            "id": "2132239899984773120",
             "url": "https://www.bybit.com/fiat/trade/otc/?actionType=0&token=USDT&fiat=EGP",
             "link_type": "market",
             "min": 3000.0,
-            "max": 121929.73,
+            "max": 105188.0,
             "payments": [],
-            "merchant": "Khaled-JP",
-            "orders": 897,
-            "completion": 0.98
+            "merchant": "فزاع",
+            "orders": 748,
+            "completion": 0.99
           },
           {
             "side": "sell",
-            "price": 56.1,
-            "available": 8.3354,
-            "id": "2122564686298689536",
+            "price": 56.07,
+            "available": 777.1206,
+            "id": "2014879556848721920",
             "url": "https://www.bybit.com/fiat/trade/otc/?actionType=0&token=USDT&fiat=EGP",
             "link_type": "market",
-            "min": 100.0,
-            "max": 467.61,
+            "min": 1000.0,
+            "max": 35000.0,
             "payments": [],
-            "merchant": "AHMED__HESHAM",
-            "orders": 568,
+            "merchant": "Dr.Avatar",
+            "orders": 180,
             "completion": 0.98
           },
           {
             "side": "sell",
-            "price": 56.05,
-            "available": 100.0,
+            "price": 56.07,
+            "available": 84.6477,
             "id": "2127439408554147840",
             "url": "https://www.bybit.com/fiat/trade/otc/?actionType=0&token=USDT&fiat=EGP",
             "link_type": "market",
             "min": 300.0,
-            "max": 5600.0,
+            "max": 4746.19,
             "payments": [],
             "merchant": "tantawi",
-            "orders": 375,
+            "orders": 377,
             "completion": 0.97
+          },
+          {
+            "side": "sell",
+            "price": 56.06,
+            "available": 194.1856,
+            "id": "2125655078518353920",
+            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=0&token=USDT&fiat=EGP",
+            "link_type": "market",
+            "min": 100.0,
+            "max": 1990.0,
+            "payments": [],
+            "merchant": "Ahmed Hosam",
+            "orders": 336,
+            "completion": 0.99
+          },
+          {
+            "side": "sell",
+            "price": 56.0,
+            "available": 85.4465,
+            "id": "2131546770029465600",
+            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=0&token=USDT&fiat=EGP",
+            "link_type": "market",
+            "min": 300.0,
+            "max": 4785.0,
+            "payments": [],
+            "merchant": "EsraaAdel",
+            "orders": 1110,
+            "completion": 0.99
+          },
+          {
+            "side": "sell",
+            "price": 55.96,
+            "available": 188.337,
+            "id": "2114620278477733888",
+            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=0&token=USDT&fiat=EGP",
+            "link_type": "market",
+            "min": 100.0,
+            "max": 10539.33,
+            "payments": [],
+            "merchant": "gana.gomaa",
+            "orders": 495,
+            "completion": 0.96
+          },
+          {
+            "side": "sell",
+            "price": 55.9,
+            "available": 2470.2661,
+            "id": "1866987959818555392",
+            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=0&token=USDT&fiat=EGP",
+            "link_type": "market",
+            "min": 7000.0,
+            "max": 138087.87,
+            "payments": [],
+            "merchant": "KAISER",
+            "orders": 665,
+            "completion": 0.99
           }
         ]
       }
@@ -990,7 +978,7 @@
           {
             "side": "buy",
             "price": 3.79,
-            "available": 78985.08,
+            "available": 100778.45,
             "id": "13962341577189470208",
             "url": "https://c2c.binance.com/en/adv?code=13962341577189470208",
             "link_type": "ad",
@@ -1004,6 +992,22 @@
             ],
             "merchant": "Da7my",
             "orders": 187,
+            "completion": 1.0
+          },
+          {
+            "side": "buy",
+            "price": 3.79,
+            "available": 50.0,
+            "id": "12962514443621867520",
+            "url": "https://c2c.binance.com/en/adv?code=12962514443621867520",
+            "link_type": "ad",
+            "min": 143.0,
+            "max": 143.0,
+            "payments": [
+              "Bank Transfer"
+            ],
+            "merchant": "BadhanSheikh",
+            "orders": 1155,
             "completion": 1.0
           },
           {
@@ -1046,7 +1050,7 @@
           {
             "side": "buy",
             "price": 3.8,
-            "available": 26642.31,
+            "available": 21558.04,
             "id": "13960286453893255168",
             "url": "https://c2c.binance.com/en/adv?code=13960286453893255168",
             "link_type": "ad",
@@ -1080,24 +1084,6 @@
             "merchant": "ABDULLAH_SALEHa",
             "orders": 96,
             "completion": 0.99
-          },
-          {
-            "side": "buy",
-            "price": 3.8,
-            "available": 21657.39,
-            "id": "12965380501562097664",
-            "url": "https://c2c.binance.com/en/adv?code=12965380501562097664",
-            "link_type": "ad",
-            "min": 4000.0,
-            "max": 100000.0,
-            "payments": [
-              "Alinma Bank",
-              "Al Rajhi Bank",
-              "Saudi National Bank (AlAhli Bank)"
-            ],
-            "merchant": "ADEEBFAHAD",
-            "orders": 109,
-            "completion": 1.0
           },
           {
             "side": "buy",
@@ -1161,45 +1147,23 @@
           {
             "side": "buy",
             "price": 3.8,
-            "available": 21566.97,
-            "id": "12953364642848329728",
-            "url": "https://c2c.binance.com/en/adv?code=12953364642848329728",
+            "available": 6874.57,
+            "id": "12933214857763532800",
+            "url": "https://c2c.binance.com/en/adv?code=12933214857763532800",
             "link_type": "ad",
-            "min": 6000.0,
+            "min": 5000.0,
             "max": 100000.0,
             "payments": [
-              "urpay",
               "barq",
-              "Bank Transfer",
-              "Bank Albilad",
-              "Alinma Bank"
+              "Al Rajhi Bank",
+              "Riyad Bank"
             ],
-            "merchant": "alialmoatik",
-            "orders": 144,
+            "merchant": "Fahadalmutiq",
+            "orders": 135,
             "completion": 1.0
           }
         ],
         "sell": [
-          {
-            "side": "sell",
-            "price": 3.84,
-            "available": 166.67,
-            "id": "12940732054239608832",
-            "url": "https://c2c.binance.com/en/adv?code=12940732054239608832",
-            "link_type": "ad",
-            "min": 399.0,
-            "max": 640.0,
-            "payments": [
-              "barq",
-              "Bank Transfer",
-              "stc pay",
-              "Alinma Bank",
-              "Al Rajhi Bank"
-            ],
-            "merchant": "Ccy_Boutique",
-            "orders": 402,
-            "completion": 0.996
-          },
           {
             "side": "sell",
             "price": 3.83,
@@ -1301,12 +1265,12 @@
           {
             "side": "buy",
             "price": 3.88,
-            "available": 4761.78,
+            "available": 5355.3,
             "id": "261213091502128",
             "url": "https://www.okx.com/p2p-markets/sar/buy-usdt",
             "link_type": "market",
             "min": 10000.0,
-            "max": 18475.73,
+            "max": 20778.59,
             "payments": [
               "Revolut",
               "Emirates NBD",
@@ -1355,12 +1319,12 @@
           {
             "side": "buy",
             "price": 3.94,
-            "available": 4510.53,
+            "available": 5114.59,
             "id": "261214073459100",
             "url": "https://www.okx.com/p2p-markets/sar/buy-usdt",
             "link_type": "market",
             "min": 100.0,
-            "max": 17771.48,
+            "max": 20151.48,
             "payments": [
               "bank",
               "Revolut",
@@ -1428,35 +1392,6 @@
           {
             "side": "buy",
             "price": 3.95,
-            "available": 2699.45,
-            "id": "261214064802636",
-            "url": "https://www.okx.com/p2p-markets/sar/buy-usdt",
-            "link_type": "market",
-            "min": 50.0,
-            "max": 10662.84,
-            "payments": [
-              "bank",
-              "Al Rajhi Bank",
-              "Alinma Bank",
-              "Arab National Bank",
-              "Bank AlBilad",
-              "Bank AlJazira",
-              "Banque Saudi Fransi",
-              "Meem Digital Bank",
-              "Riyad Bank",
-              "Saudi Investment Bank",
-              "The Saudi British Bank",
-              "UrPay",
-              "Saudi National Bank (AlAhli Bank)",
-              "Barq"
-            ],
-            "merchant": "Dooff-",
-            "orders": 7438,
-            "completion": 0.9823
-          },
-          {
-            "side": "buy",
-            "price": 3.95,
             "available": 534.22,
             "id": "261214063052311",
             "url": "https://www.okx.com/p2p-markets/sar/buy-usdt",
@@ -1469,8 +1404,37 @@
               "Barq"
             ],
             "merchant": "OUD-SOUL",
-            "orders": 9949,
+            "orders": 9950,
             "completion": 0.992
+          },
+          {
+            "side": "buy",
+            "price": 3.96,
+            "available": 51674.27,
+            "id": "261212202459855",
+            "url": "https://www.okx.com/p2p-markets/sar/buy-usdt",
+            "link_type": "market",
+            "min": 3000.0,
+            "max": 204630.1,
+            "payments": [
+              "Al Rajhi Bank",
+              "Alinma Bank",
+              "Arab National Bank",
+              "Bank AlBilad",
+              "Bank AlJazira",
+              "Banque Saudi Fransi",
+              "Emirates NBD",
+              "Riyad Bank",
+              "Saudi Investment Bank",
+              "The Saudi British Bank",
+              "Saudi National Bank (AlAhli Bank)",
+              "Barq",
+              "D360",
+              "Cash in Person"
+            ],
+            "merchant": "الكنق",
+            "orders": 910,
+            "completion": 0.9589
           }
         ],
         "sell": [
@@ -1490,26 +1454,6 @@
             "merchant": "سِديم",
             "orders": 145,
             "completion": 0.9931
-          },
-          {
-            "side": "sell",
-            "price": 3.8,
-            "available": 1855.0,
-            "id": "261214072713276",
-            "url": "https://www.okx.com/p2p-markets/sar/sell-usdt",
-            "link_type": "market",
-            "min": 1000.0,
-            "max": 7049.0,
-            "payments": [
-              "bank",
-              "Al Rajhi Bank",
-              "Alinma Bank",
-              "UrPay",
-              "Barq"
-            ],
-            "merchant": "Dooff-",
-            "orders": 7438,
-            "completion": 0.9823
           },
           {
             "side": "sell",
@@ -1643,23 +1587,36 @@
           },
           {
             "side": "sell",
-            "price": 3.76,
-            "available": 5532.0,
-            "id": "261213040830572",
+            "price": 3.75,
+            "available": 144977.05,
+            "id": "260829002300346",
             "url": "https://www.okx.com/p2p-markets/sar/sell-usdt",
             "link_type": "market",
-            "min": 800.0,
-            "max": 20800.32,
+            "min": 5000.0,
+            "max": 543663.93,
             "payments": [
-              "Bank AlJazira",
-              "Banque Saudi Fransi",
-              "Meem Digital Bank",
-              "Saudi Investment Bank",
-              "The Saudi British Bank"
+              "bank",
+              "Saudi National Bank (AlAhli Bank)"
             ],
-            "merchant": "Dooff-",
-            "orders": 7438,
-            "completion": 0.9823
+            "merchant": "Mohammed_USD",
+            "orders": 349,
+            "completion": 0.9775
+          },
+          {
+            "side": "sell",
+            "price": 3.75,
+            "available": 389526.32,
+            "id": "261126170323506",
+            "url": "https://www.okx.com/p2p-markets/sar/sell-usdt",
+            "link_type": "market",
+            "min": 10000.0,
+            "max": 1460723.7,
+            "payments": [
+              "Cash in Person"
+            ],
+            "merchant": "ABDULMOHSEN",
+            "orders": 6876,
+            "completion": 0.994
           }
         ]
       },
@@ -1748,6 +1705,20 @@
             "merchant": "علي١",
             "orders": 205,
             "completion": 0.97
+          },
+          {
+            "side": "buy",
+            "price": 4.04,
+            "available": 333.0669,
+            "id": "2130152576896282624",
+            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=SAR",
+            "link_type": "market",
+            "min": 100.0,
+            "max": 1345.59,
+            "payments": [],
+            "merchant": "Mr.Rozuvaev",
+            "orders": 155,
+            "completion": 0.97
           }
         ],
         "sell": [
@@ -1762,7 +1733,7 @@
             "max": 180000.0,
             "payments": [],
             "merchant": "kaitrade96",
-            "orders": 1345,
+            "orders": 1295,
             "completion": 0.99
           },
           {
@@ -1830,15 +1801,15 @@
           {
             "side": "buy",
             "price": 5.817,
-            "available": 13186.7154,
+            "available": 12433.9858,
             "id": "2083565884859256832",
             "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=BRL",
             "link_type": "market",
             "min": 100.0,
-            "max": 76707.12,
+            "max": 72328.49,
             "payments": [],
             "merchant": "Intermediação",
-            "orders": 3069,
+            "orders": 3075,
             "completion": 0.99
           },
           {
@@ -1852,7 +1823,7 @@
             "max": 581.0,
             "payments": [],
             "merchant": "Elsali",
-            "orders": 245,
+            "orders": 246,
             "completion": 0.98
           },
           {
@@ -1880,26 +1851,12 @@
             "max": 6015.05,
             "payments": [],
             "merchant": "WillowBR",
-            "orders": 340,
+            "orders": 332,
             "completion": 0.96
           },
           {
             "side": "buy",
-            "price": 5.858,
-            "available": 7047.143,
-            "id": "2131036760585650176",
-            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=BRL",
-            "link_type": "market",
-            "min": 300.0,
-            "max": 20000.0,
-            "payments": [],
-            "merchant": "EXPRESSO BF",
-            "orders": 634,
-            "completion": 0.97
-          },
-          {
-            "side": "buy",
-            "price": 5.859,
+            "price": 5.872,
             "available": 14574.5368,
             "id": "2128089809068109824",
             "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=BRL",
@@ -1908,21 +1865,35 @@
             "max": 40000.0,
             "payments": [],
             "merchant": "KELVIN-BR",
-            "orders": 513,
+            "orders": 508,
             "completion": 0.99
           },
           {
             "side": "buy",
+            "price": 5.873,
+            "available": 7047.143,
+            "id": "2131036760585650176",
+            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=BRL",
+            "link_type": "market",
+            "min": 300.0,
+            "max": 20000.0,
+            "payments": [],
+            "merchant": "EXPRESSO BF",
+            "orders": 630,
+            "completion": 0.97
+          },
+          {
+            "side": "buy",
             "price": 5.878,
-            "available": 11669.5652,
+            "available": 11329.3322,
             "id": "2058943565299314688",
             "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=BRL",
             "link_type": "market",
             "min": 100.0,
-            "max": 68593.7,
+            "max": 66593.81,
             "payments": [],
             "merchant": "SIMER-CAPITAL",
-            "orders": 1084,
+            "orders": 1085,
             "completion": 1.0
           },
           {
@@ -1936,7 +1907,7 @@
             "max": 12960.29,
             "payments": [],
             "merchant": "KELVIN-BR",
-            "orders": 513,
+            "orders": 508,
             "completion": 0.99
           },
           {
@@ -1958,15 +1929,15 @@
           {
             "side": "sell",
             "price": 5.762,
-            "available": 3000.0,
+            "available": 2390.5729,
             "id": "2130426335941599232",
             "url": "https://www.bybit.com/fiat/trade/otc/?actionType=0&token=USDT&fiat=BRL",
             "link_type": "market",
             "min": 1500.0,
-            "max": 16000.0,
+            "max": 13774.48,
             "payments": [],
             "merchant": "EXPRESSO BF",
-            "orders": 634,
+            "orders": 630,
             "completion": 0.97
           },
           {
@@ -1980,7 +1951,7 @@
             "max": 62023.61,
             "payments": [],
             "merchant": "KELVIN-BR",
-            "orders": 513,
+            "orders": 508,
             "completion": 0.99
           },
           {
@@ -1994,7 +1965,7 @@
             "max": 100000.0,
             "payments": [],
             "merchant": "SrMENESES-3011",
-            "orders": 233,
+            "orders": 234,
             "completion": 0.99
           },
           {
@@ -2008,7 +1979,7 @@
             "max": 199999.99,
             "payments": [],
             "merchant": "Intermediação",
-            "orders": 3069,
+            "orders": 3075,
             "completion": 0.99
           },
           {
@@ -2022,22 +1993,8 @@
             "max": 90400.0,
             "payments": [],
             "merchant": "SIMER-CAPITAL",
-            "orders": 1084,
+            "orders": 1085,
             "completion": 1.0
-          },
-          {
-            "side": "sell",
-            "price": 5.65,
-            "available": 151.0444,
-            "id": "2126707162299199488",
-            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=0&token=USDT&fiat=BRL",
-            "link_type": "market",
-            "min": 150.0,
-            "max": 853.4,
-            "payments": [],
-            "merchant": "Elsali",
-            "orders": 246,
-            "completion": 0.98
           },
           {
             "side": "sell",
@@ -2055,8 +2012,22 @@
           },
           {
             "side": "sell",
+            "price": 5.61,
+            "available": 388.0,
+            "id": "2126707162299199488",
+            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=0&token=USDT&fiat=BRL",
+            "link_type": "market",
+            "min": 150.0,
+            "max": 2176.68,
+            "payments": [],
+            "merchant": "Elsali",
+            "orders": 246,
+            "completion": 0.98
+          },
+          {
+            "side": "sell",
             "price": 5.588,
-            "available": 96712.0791,
+            "available": 96672.3691,
             "id": "2115536708825112576",
             "url": "https://www.bybit.com/fiat/trade/otc/?actionType=0&token=USDT&fiat=BRL",
             "link_type": "market",
@@ -2064,7 +2035,7 @@
             "max": 100000.0,
             "payments": [],
             "merchant": "SrMENESES-3011",
-            "orders": 233,
+            "orders": 234,
             "completion": 0.99
           },
           {
@@ -2078,7 +2049,7 @@
             "max": 27000.0,
             "payments": [],
             "merchant": "EXPRESSO BF",
-            "orders": 634,
+            "orders": 630,
             "completion": 0.97
           }
         ]
@@ -2148,22 +2119,6 @@
             "merchant": "wilkase1991",
             "orders": 314,
             "completion": 0.9661
-          },
-          {
-            "side": "buy",
-            "price": 6.05,
-            "available": 60.64,
-            "id": "261213065614477",
-            "url": "https://www.okx.com/p2p-markets/brl/buy-usdt",
-            "link_type": "market",
-            "min": 6.0,
-            "max": 366.87,
-            "payments": [
-              "PIX"
-            ],
-            "merchant": "alejandrocripto",
-            "orders": 180,
-            "completion": 0.9836
           },
           {
             "side": "buy",
@@ -2458,24 +2413,7 @@
           },
           {
             "side": "buy",
-            "price": 3.687,
-            "available": 8323.66,
-            "id": "13949854707712360448",
-            "url": "https://c2c.binance.com/en/adv?code=13949854707712360448",
-            "link_type": "ad",
-            "min": 20000.0,
-            "max": 30000.0,
-            "payments": [
-              "Cash Deposit to Bank",
-              "Bank Transfer"
-            ],
-            "merchant": "-Hunterr-",
-            "orders": 302,
-            "completion": 0.987
-          },
-          {
-            "side": "buy",
-            "price": 3.688,
+            "price": 3.694,
             "available": 14634.92,
             "id": "13920322777362104320",
             "url": "https://c2c.binance.com/en/adv?code=13920322777362104320",
@@ -2491,19 +2429,60 @@
           },
           {
             "side": "buy",
-            "price": 3.694,
-            "available": 130831.96,
-            "id": "13956774355287826432",
-            "url": "https://c2c.binance.com/en/adv?code=13956774355287826432",
+            "price": 3.695,
+            "available": 64823.22,
+            "id": "13950095747906715648",
+            "url": "https://c2c.binance.com/en/adv?code=13950095747906715648",
+            "link_type": "ad",
+            "min": 15000.0,
+            "max": 1000000.0,
+            "payments": [
+              "Bank Transfer",
+              "ADIB: Abu Dhabi Islamic Bank",
+              "Abu Dhabi Commercial Bank ADCB",
+              "Emirates NBD",
+              "Transfers with specific bank"
+            ],
+            "merchant": "XPro-Merchant",
+            "orders": 435,
+            "completion": 0.994
+          },
+          {
+            "side": "buy",
+            "price": 3.698,
+            "available": 49033.65,
+            "id": "13955264507903897600",
+            "url": "https://c2c.binance.com/en/adv?code=13955264507903897600",
             "link_type": "ad",
             "min": 10000.0,
-            "max": 100000.0,
+            "max": 7000000.0,
             "payments": [
-              "Bank Transfer"
+              "Bank Transfer",
+              "Bank Transfer (Middle East)",
+              "ADIB: Abu Dhabi Islamic Bank",
+              "Abu Dhabi Commercial Bank ADCB",
+              "Emirates NBD"
             ],
-            "merchant": "NOVA_DIGITAL_ASSET",
-            "orders": 7993,
-            "completion": 0.999
+            "merchant": "Rahat_Exchange",
+            "orders": 919,
+            "completion": 1.0
+          },
+          {
+            "side": "buy",
+            "price": 3.699,
+            "available": 6202.45,
+            "id": "13954992050867220480",
+            "url": "https://c2c.binance.com/en/adv?code=13954992050867220480",
+            "link_type": "ad",
+            "min": 10000.0,
+            "max": 75000.0,
+            "payments": [
+              "Bank Transfer",
+              "Bank Transfer (Middle East)"
+            ],
+            "merchant": "BLOCKSY",
+            "orders": 3096,
+            "completion": 1.0
           },
           {
             "side": "buy",
@@ -2524,39 +2503,20 @@
           },
           {
             "side": "buy",
-            "price": 3.701,
-            "available": 64823.22,
-            "id": "13950095747906715648",
-            "url": "https://c2c.binance.com/en/adv?code=13950095747906715648",
+            "price": 3.7,
+            "available": 8323.66,
+            "id": "13949854707712360448",
+            "url": "https://c2c.binance.com/en/adv?code=13949854707712360448",
             "link_type": "ad",
-            "min": 15000.0,
-            "max": 1000000.0,
+            "min": 20000.0,
+            "max": 30000.0,
             "payments": [
-              "Bank Transfer",
-              "ADIB: Abu Dhabi Islamic Bank",
-              "Abu Dhabi Commercial Bank ADCB",
-              "Emirates NBD",
-              "Transfers with specific bank"
-            ],
-            "merchant": "XPro-Merchant",
-            "orders": 435,
-            "completion": 0.994
-          },
-          {
-            "side": "buy",
-            "price": 3.708,
-            "available": 1662.69,
-            "id": "13907566381307166720",
-            "url": "https://c2c.binance.com/en/adv?code=13907566381307166720",
-            "link_type": "ad",
-            "min": 2000.0,
-            "max": 49999.0,
-            "payments": [
+              "Cash Deposit to Bank",
               "Bank Transfer"
             ],
-            "merchant": "Royal_Traders_",
-            "orders": 466,
-            "completion": 0.996
+            "merchant": "-Hunterr-",
+            "orders": 302,
+            "completion": 0.987
           },
           {
             "side": "buy",
@@ -2579,7 +2539,7 @@
           },
           {
             "side": "buy",
-            "price": 3.712,
+            "price": 3.722,
             "available": 68614.0,
             "id": "13949114435331125248",
             "url": "https://c2c.binance.com/en/adv?code=13949114435331125248",
@@ -2598,19 +2558,23 @@
           },
           {
             "side": "buy",
-            "price": 3.713,
-            "available": 130336.31,
-            "id": "13956304928653139968",
-            "url": "https://c2c.binance.com/en/adv?code=13956304928653139968",
+            "price": 3.728,
+            "available": 49033.65,
+            "id": "13955264758140526592",
+            "url": "https://c2c.binance.com/en/adv?code=13955264758140526592",
             "link_type": "ad",
             "min": 5000.0,
-            "max": 100000.0,
+            "max": 700000.0,
             "payments": [
-              "Bank Transfer"
+              "Bank Transfer",
+              "Bank Transfer (Middle East)",
+              "ADIB: Abu Dhabi Islamic Bank",
+              "Abu Dhabi Commercial Bank ADCB",
+              "Emirates NBD"
             ],
-            "merchant": "NOVA_DIGITAL_ASSET",
-            "orders": 7993,
-            "completion": 0.999
+            "merchant": "Rahat_Exchange",
+            "orders": 919,
+            "completion": 1.0
           }
         ],
         "sell": [
@@ -2685,24 +2649,8 @@
           },
           {
             "side": "sell",
-            "price": 3.663,
-            "available": 1880448.94,
-            "id": "12952806267529584640",
-            "url": "https://c2c.binance.com/en/adv?code=12952806267529584640",
-            "link_type": "ad",
-            "min": 500.0,
-            "max": 1800.0,
-            "payments": [
-              "Aani"
-            ],
-            "merchant": "Usdt20",
-            "orders": 474,
-            "completion": 0.986
-          },
-          {
-            "side": "sell",
             "price": 3.661,
-            "available": 6468.95,
+            "available": 6300.74,
             "id": "12728575024632500224",
             "url": "https://c2c.binance.com/en/adv?code=12728575024632500224",
             "link_type": "ad",
@@ -2714,12 +2662,12 @@
               "Transfers with specific bank"
             ],
             "merchant": "Your-Banker",
-            "orders": 584,
+            "orders": 585,
             "completion": 0.999
           },
           {
             "side": "sell",
-            "price": 3.658,
+            "price": 3.66,
             "available": 2319.0,
             "id": "12919518643975823360",
             "url": "https://c2c.binance.com/en/adv?code=12919518643975823360",
@@ -2790,6 +2738,22 @@
             "merchant": "HassanChaudhary",
             "orders": 54,
             "completion": 1.0
+          },
+          {
+            "side": "sell",
+            "price": 3.652,
+            "available": 2000.0,
+            "id": "12944997630210134016",
+            "url": "https://c2c.binance.com/en/adv?code=12944997630210134016",
+            "link_type": "ad",
+            "min": 1000.0,
+            "max": 20000.0,
+            "payments": [
+              "Aani"
+            ],
+            "merchant": "AhmedAudi",
+            "orders": 178,
+            "completion": 0.989
           }
         ]
       }
@@ -2799,27 +2763,7 @@
         "buy": [
           {
             "side": "buy",
-            "price": 52.89,
-            "available": 488.86,
-            "id": "13964616714462326784",
-            "url": "https://c2c.binance.com/en/adv?code=13964616714462326784",
-            "link_type": "ad",
-            "min": 25549.0,
-            "max": 25550.0,
-            "payments": [
-              "Bank Transfer",
-              "Akbank",
-              "Garanti",
-              "Ziraat",
-              "Kuveyt Turk"
-            ],
-            "merchant": "Fast_ChangeQ",
-            "orders": 862,
-            "completion": 0.996
-          },
-          {
-            "side": "buy",
-            "price": 52.92,
+            "price": 52.91,
             "available": 921.37,
             "id": "13951047596127461376",
             "url": "https://c2c.binance.com/en/adv?code=13951047596127461376",
@@ -2832,6 +2776,22 @@
             "merchant": "Swift-FlowTR",
             "orders": 52,
             "completion": 1.0
+          },
+          {
+            "side": "buy",
+            "price": 52.94,
+            "available": 7652.59,
+            "id": "12955637448265383936",
+            "url": "https://c2c.binance.com/en/adv?code=12955637448265383936",
+            "link_type": "ad",
+            "min": 20000.0,
+            "max": 100000.0,
+            "payments": [
+              "Bank Transfer"
+            ],
+            "merchant": "Serkan-Usdt",
+            "orders": 216,
+            "completion": 0.978
           },
           {
             "side": "buy",
@@ -3019,13 +2979,13 @@
               "Garanti"
             ],
             "merchant": "lstanbultrade",
-            "orders": 135,
+            "orders": 136,
             "completion": 0.965
           },
           {
             "side": "sell",
             "price": 51.4,
-            "available": 35487.69,
+            "available": 35055.1,
             "id": "12950558643077881856",
             "url": "https://c2c.binance.com/en/adv?code=12950558643077881856",
             "link_type": "ad",
@@ -3100,6 +3060,22 @@
           },
           {
             "side": "sell",
+            "price": 51.12,
+            "available": 22.0,
+            "id": "12963266502695305216",
+            "url": "https://c2c.binance.com/en/adv?code=12963266502695305216",
+            "link_type": "ad",
+            "min": 1000.0,
+            "max": 100000.0,
+            "payments": [
+              "Bank Transfer"
+            ],
+            "merchant": "User-9e0f8",
+            "orders": 58,
+            "completion": 0.951
+          },
+          {
+            "side": "sell",
             "price": 51.1,
             "available": 39742.62,
             "id": "12950558552205877248",
@@ -3117,22 +3093,6 @@
             "merchant": "SafeBridge",
             "orders": 941,
             "completion": 0.996
-          },
-          {
-            "side": "sell",
-            "price": 51.07,
-            "available": 44.01,
-            "id": "12930053263789801472",
-            "url": "https://c2c.binance.com/en/adv?code=12930053263789801472",
-            "link_type": "ad",
-            "min": 1000.0,
-            "max": 2248.0,
-            "payments": [
-              "Ziraat"
-            ],
-            "merchant": "Abmmmmmm01xz",
-            "orders": 170,
-            "completion": 0.956
           }
         ]
       }
@@ -3363,6 +3323,26 @@
           },
           {
             "side": "sell",
+            "price": 1492.01,
+            "available": 435.0,
+            "id": "261214083318438",
+            "url": "https://www.okx.com/p2p-markets/ngn/sell-usdt",
+            "link_type": "market",
+            "min": 100000.0,
+            "max": 649024.35,
+            "payments": [
+              "bank",
+              "OPay",
+              "Kuda Bank",
+              "Moniepoint MFB",
+              "Palmpay Limited"
+            ],
+            "merchant": "ABDULKAURA",
+            "orders": 1025,
+            "completion": 0.9818
+          },
+          {
+            "side": "sell",
             "price": 1492.0,
             "available": 57177.34,
             "id": "261214083024729",
@@ -3423,26 +3403,6 @@
           },
           {
             "side": "sell",
-            "price": 1491.36,
-            "available": 435.0,
-            "id": "261214082231800",
-            "url": "https://www.okx.com/p2p-markets/ngn/sell-usdt",
-            "link_type": "market",
-            "min": 100000.0,
-            "max": 648741.6,
-            "payments": [
-              "bank",
-              "OPay",
-              "Kuda Bank",
-              "Moniepoint MFB",
-              "Palmpay Limited"
-            ],
-            "merchant": "ABDULKAURA",
-            "orders": 1025,
-            "completion": 0.9818
-          },
-          {
-            "side": "sell",
             "price": 1491.02,
             "available": 75845.74,
             "id": "261214052119193",
@@ -3456,26 +3416,6 @@
             "merchant": "Sheezicoin",
             "orders": 9997,
             "completion": 0.9866
-          },
-          {
-            "side": "sell",
-            "price": 1490.06,
-            "available": 720.0,
-            "id": "261214082748114",
-            "url": "https://www.okx.com/p2p-markets/ngn/sell-usdt",
-            "link_type": "market",
-            "min": 100000.0,
-            "max": 1072843.2,
-            "payments": [
-              "bank",
-              "OPay",
-              "Moniepoint MFB",
-              "Palmpay Limited",
-              "Access Bank"
-            ],
-            "merchant": "OJPLUS_EXCHANGE",
-            "orders": 1722,
-            "completion": 0.9925
           },
           {
             "side": "sell",
@@ -3496,6 +3436,25 @@
             "merchant": "kepzy01",
             "orders": 17515,
             "completion": 0.9998
+          },
+          {
+            "side": "sell",
+            "price": 1490.01,
+            "available": 80857.91,
+            "id": "261213171314497",
+            "url": "https://www.okx.com/p2p-markets/ngn/sell-usdt",
+            "link_type": "market",
+            "min": 200000.0,
+            "max": 120479094.47,
+            "payments": [
+              "bank",
+              "OPay",
+              "Palmpay Limited",
+              "GTCO"
+            ],
+            "merchant": "Zany.",
+            "orders": 22593,
+            "completion": 0.9897
           }
         ]
       },
@@ -3526,7 +3485,7 @@
             "max": 7000.0,
             "payments": [],
             "merchant": "AxGold",
-            "orders": 292,
+            "orders": 293,
             "completion": 1.0
           },
           {
@@ -3559,6 +3518,20 @@
           },
           {
             "side": "buy",
+            "price": 1493.56,
+            "available": 63.5475,
+            "id": "2130431379231621120",
+            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=NGN",
+            "link_type": "market",
+            "min": 5000.0,
+            "max": 9999.0,
+            "payments": [],
+            "merchant": "Cmthesurvival",
+            "orders": 255,
+            "completion": 1.0
+          },
+          {
+            "side": "buy",
             "price": 1493.7,
             "available": 3950.9029,
             "id": "2032720192622964736",
@@ -3568,8 +3541,36 @@
             "max": 5901463.66,
             "payments": [],
             "merchant": "𝐅𝐀𝐑𝐎𝐎𝐐_𝐄𝐗𝐂𝐇",
-            "orders": 890,
+            "orders": 891,
             "completion": 1.0
+          },
+          {
+            "side": "buy",
+            "price": 1493.7,
+            "available": 10007.0882,
+            "id": "2115912854554857472",
+            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=NGN",
+            "link_type": "market",
+            "min": 1000000.0,
+            "max": 14947587.64,
+            "payments": [],
+            "merchant": "Jet-Payment",
+            "orders": 3723,
+            "completion": 1.0
+          },
+          {
+            "side": "buy",
+            "price": 1493.7,
+            "available": 10399.7852,
+            "id": "1777313460145782784",
+            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=NGN",
+            "link_type": "market",
+            "min": 1000000.0,
+            "max": 15534159.15,
+            "payments": [],
+            "merchant": "Arewablog_Fx",
+            "orders": 11936,
+            "completion": 0.99
           },
           {
             "side": "buy",
@@ -3582,71 +3583,29 @@
             "max": 8070355.37,
             "payments": [],
             "merchant": "Baffa",
-            "orders": 44066,
+            "orders": 44081,
             "completion": 1.0
           },
           {
             "side": "buy",
             "price": 1493.79,
-            "available": 20280.1623,
-            "id": "2063131592782913536",
-            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=NGN",
-            "link_type": "market",
-            "min": 1000000.0,
-            "max": 30294303.64,
-            "payments": [],
-            "merchant": "MUSA_TRANSACTIO",
-            "orders": 17405,
-            "completion": 0.99
-          },
-          {
-            "side": "buy",
-            "price": 1493.8,
-            "available": 11400.0,
+            "available": 16426.7942,
             "id": "1842855781916639232",
             "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=NGN",
             "link_type": "market",
             "min": 1000000.0,
-            "max": 17029320.0,
+            "max": 24538180.9,
             "payments": [],
             "merchant": "Netshop",
-            "orders": 997,
+            "orders": 1006,
             "completion": 1.0
-          },
-          {
-            "side": "buy",
-            "price": 1493.8,
-            "available": 16931.8347,
-            "id": "1746535702880395264",
-            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=NGN",
-            "link_type": "market",
-            "min": 500000.0,
-            "max": 25292774.67,
-            "payments": [],
-            "merchant": "vickz_Trader",
-            "orders": 10575,
-            "completion": 0.99
-          },
-          {
-            "side": "buy",
-            "price": 1493.8,
-            "available": 2200.1149,
-            "id": "2088214406284546048",
-            "url": "https://www.bybit.com/fiat/trade/otc/?actionType=1&token=USDT&fiat=NGN",
-            "link_type": "market",
-            "min": 1000000.0,
-            "max": 3286531.63,
-            "payments": [],
-            "merchant": "laminboi",
-            "orders": 28400,
-            "completion": 0.99
           }
         ],
         "sell": [
           {
             "side": "sell",
             "price": 1492.0,
-            "available": 19880.2514,
+            "available": 19864.5008,
             "id": "2132139808695046144",
             "url": "https://www.bybit.com/fiat/trade/otc/?actionType=0&token=USDT&fiat=NGN",
             "link_type": "market",
@@ -3688,12 +3647,12 @@
           {
             "side": "sell",
             "price": 1490.0,
-            "available": 43090.4196,
+            "available": 42988.8741,
             "id": "2131044085060653056",
             "url": "https://www.bybit.com/fiat/trade/otc/?actionType=0&token=USDT&fiat=NGN",
             "link_type": "market",
             "min": 50000.0,
-            "max": 64204725.2,
+            "max": 64053422.4,
             "payments": [],
             "merchant": "coinwax",
             "orders": 78,
@@ -3740,7 +3699,7 @@
           {
             "side": "buy",
             "price": 102.98,
-            "available": 722.91,
+            "available": 714.19,
             "id": "12954656946176593920",
             "url": "https://c2c.binance.com/en/adv?code=12954656946176593920",
             "link_type": "ad",
@@ -3750,7 +3709,7 @@
               "UPI"
             ],
             "merchant": "BLEXUM_EMPIRE_IND",
-            "orders": 3272,
+            "orders": 3273,
             "completion": 1.0
           },
           {
@@ -3772,7 +3731,7 @@
           {
             "side": "buy",
             "price": 103.5,
-            "available": 1121.25,
+            "available": 1098.66,
             "id": "13963674674295156736",
             "url": "https://c2c.binance.com/en/adv?code=13963674674295156736",
             "link_type": "ad",
@@ -3782,7 +3741,7 @@
               "Lightning UPI"
             ],
             "merchant": "Rapido_FAST-INR",
-            "orders": 4941,
+            "orders": 4947,
             "completion": 0.999
           },
           {
@@ -3836,6 +3795,38 @@
           },
           {
             "side": "buy",
+            "price": 103.61,
+            "available": 41.5,
+            "id": "12956033876381347840",
+            "url": "https://c2c.binance.com/en/adv?code=12956033876381347840",
+            "link_type": "ad",
+            "min": 4000.0,
+            "max": 10000.0,
+            "payments": [
+              "Digital eRupee"
+            ],
+            "merchant": "GUBBALAMAGAMA_TRADER",
+            "orders": 260,
+            "completion": 0.997
+          },
+          {
+            "side": "buy",
+            "price": 103.69,
+            "available": 146.27,
+            "id": "12910707007557111808",
+            "url": "https://c2c.binance.com/en/adv?code=12910707007557111808",
+            "link_type": "ad",
+            "min": 1500.0,
+            "max": 4000.0,
+            "payments": [
+              "Digital eRupee"
+            ],
+            "merchant": "User-0c4520cc",
+            "orders": 528,
+            "completion": 0.999
+          },
+          {
+            "side": "buy",
             "price": 103.7,
             "available": 8596.96,
             "id": "13965128442350370816",
@@ -3851,45 +3842,13 @@
             "merchant": "PrimeOTC",
             "orders": 538,
             "completion": 1.0
-          },
-          {
-            "side": "buy",
-            "price": 103.7,
-            "available": 207.62,
-            "id": "13878115319696883712",
-            "url": "https://c2c.binance.com/en/adv?code=13878115319696883712",
-            "link_type": "ad",
-            "min": 5000.0,
-            "max": 50000.0,
-            "payments": [
-              "Digital eRupee"
-            ],
-            "merchant": "ExchangeIN",
-            "orders": 687,
-            "completion": 1.0
-          },
-          {
-            "side": "buy",
-            "price": 103.74,
-            "available": 184.83,
-            "id": "12910707007557111808",
-            "url": "https://c2c.binance.com/en/adv?code=12910707007557111808",
-            "link_type": "ad",
-            "min": 1500.0,
-            "max": 4000.0,
-            "payments": [
-              "Digital eRupee"
-            ],
-            "merchant": "User-0c4520cc",
-            "orders": 524,
-            "completion": 0.999
           }
         ],
         "sell": [
           {
             "side": "sell",
             "price": 103.56,
-            "available": 403.44,
+            "available": 306.88,
             "id": "12920160030478417920",
             "url": "https://c2c.binance.com/en/adv?code=12920160030478417920",
             "link_type": "ad",
@@ -3899,7 +3858,7 @@
               "Digital eRupee"
             ],
             "merchant": "vitneika",
-            "orders": 427,
+            "orders": 429,
             "completion": 0.991
           },
           {
@@ -3947,13 +3906,13 @@
               "Digital eRupee"
             ],
             "merchant": "mandava_",
-            "orders": 534,
+            "orders": 535,
             "completion": 0.991
           },
           {
             "side": "sell",
             "price": 103.55,
-            "available": 1000.0,
+            "available": 903.43,
             "id": "12953826267352334336",
             "url": "https://c2c.binance.com/en/adv?code=12953826267352334336",
             "link_type": "ad",
@@ -3963,7 +3922,7 @@
               "Digital eRupee"
             ],
             "merchant": "Thalari-Gopi-Trader",
-            "orders": 367,
+            "orders": 368,
             "completion": 0.984
           },
           {
@@ -3979,7 +3938,7 @@
               "Digital eRupee"
             ],
             "merchant": "CHANDUP2PTRADERS",
-            "orders": 449,
+            "orders": 450,
             "completion": 0.968
           }
         ]
@@ -3990,8 +3949,25 @@
         "buy": [
           {
             "side": "buy",
+            "price": 290.88,
+            "available": 122.66,
+            "id": "12961843072020058112",
+            "url": "https://c2c.binance.com/en/adv?code=12961843072020058112",
+            "link_type": "ad",
+            "min": 35500.0,
+            "max": 750000.0,
+            "payments": [
+              "The United Bank",
+              "Bank Transfer"
+            ],
+            "merchant": "Malik-Brother-Trader",
+            "orders": 420,
+            "completion": 0.993
+          },
+          {
+            "side": "buy",
             "price": 290.89,
-            "available": 2527.8,
+            "available": 24208.19,
             "id": "13910611466034778112",
             "url": "https://c2c.binance.com/en/adv?code=13910611466034778112",
             "link_type": "ad",
@@ -4080,44 +4056,23 @@
           },
           {
             "side": "buy",
-            "price": 291.38,
-            "available": 5455.74,
-            "id": "13954776264445009920",
-            "url": "https://c2c.binance.com/en/adv?code=13954776264445009920",
+            "price": 291.3,
+            "available": 1912.62,
+            "id": "13965591211181174784",
+            "url": "https://c2c.binance.com/en/adv?code=13965591211181174784",
             "link_type": "ad",
-            "min": 100000.0,
-            "max": 4000000.0,
+            "min": 50000.0,
+            "max": 350000.0,
             "payments": [
-              "Easypaisa-PK Only",
-              "Bank Transfer",
-              "The United Bank",
-              "Meezan Bank",
-              "Raast"
-            ],
-            "merchant": "AL-BURHAAN-TRADERS",
-            "orders": 2471,
-            "completion": 0.999
-          },
-          {
-            "side": "buy",
-            "price": 291.45,
-            "available": 4931.07,
-            "id": "13962406668540076032",
-            "url": "https://c2c.binance.com/en/adv?code=13962406668540076032",
-            "link_type": "ad",
-            "min": 100000.0,
-            "max": 1700000.0,
-            "payments": [
-              "The United Bank",
               "Bank Transfer"
             ],
-            "merchant": "ShahmeerCryptoEmpire",
-            "orders": 2099,
-            "completion": 0.999
+            "merchant": "THE-HONEST",
+            "orders": 1386,
+            "completion": 1.0
           },
           {
             "side": "buy",
-            "price": 291.48,
+            "price": 291.4,
             "available": 4168.95,
             "id": "13965588538305556480",
             "url": "https://c2c.binance.com/en/adv?code=13965588538305556480",
@@ -4134,59 +4089,39 @@
           },
           {
             "side": "buy",
-            "price": 291.49,
-            "available": 14094.7,
-            "id": "13963265361289023488",
-            "url": "https://c2c.binance.com/en/adv?code=13963265361289023488",
+            "price": 291.45,
+            "available": 5315.81,
+            "id": "13962406668540076032",
+            "url": "https://c2c.binance.com/en/adv?code=13962406668540076032",
             "link_type": "ad",
             "min": 100000.0,
-            "max": 6000000.0,
+            "max": 1700000.0,
             "payments": [
+              "The United Bank",
               "Bank Transfer"
             ],
-            "merchant": "Makki_Exchange",
-            "orders": 394,
-            "completion": 0.995
+            "merchant": "ShahmeerCryptoEmpire",
+            "orders": 2099,
+            "completion": 0.999
           },
           {
             "side": "buy",
-            "price": 291.5,
-            "available": 583.24,
-            "id": "13955779656670433280",
-            "url": "https://c2c.binance.com/en/adv?code=13955779656670433280",
+            "price": 291.45,
+            "available": 5049.92,
+            "id": "13962859827139239936",
+            "url": "https://c2c.binance.com/en/adv?code=13962859827139239936",
             "link_type": "ad",
             "min": 50000.0,
-            "max": 500001.0,
+            "max": 500000.0,
             "payments": [
-              "Bank Transfer",
-              "The United Bank"
+              "Bank Transfer"
             ],
-            "merchant": "Denning_Traders",
-            "orders": 2273,
-            "completion": 1.0
+            "merchant": "PrimeX_Exchange",
+            "orders": 1076,
+            "completion": 0.999
           }
         ],
         "sell": [
-          {
-            "side": "sell",
-            "price": 291.85,
-            "available": 483.68,
-            "id": "12939234166191828992",
-            "url": "https://c2c.binance.com/en/adv?code=12939234166191828992",
-            "link_type": "ad",
-            "min": 500.0,
-            "max": 8000.0,
-            "payments": [
-              "Bank Transfer",
-              "Upaisa",
-              "SadaPay",
-              "NayaPay",
-              "Easypaisa-PK Only"
-            ],
-            "merchant": "804_EXCHANGERS",
-            "orders": 289,
-            "completion": 0.997
-          },
           {
             "side": "sell",
             "price": 291.16,
@@ -4209,42 +4144,6 @@
           },
           {
             "side": "sell",
-            "price": 290.61,
-            "available": 300.0,
-            "id": "12947222153853304832",
-            "url": "https://c2c.binance.com/en/adv?code=12947222153853304832",
-            "link_type": "ad",
-            "min": 50000.0,
-            "max": 350000.0,
-            "payments": [
-              "Easypaisa-PK Only"
-            ],
-            "merchant": "-Crypto_Bazaar-",
-            "orders": 4477,
-            "completion": 1.0
-          },
-          {
-            "side": "sell",
-            "price": 290.6,
-            "available": 2500.0,
-            "id": "12932430445023272960",
-            "url": "https://c2c.binance.com/en/adv?code=12932430445023272960",
-            "link_type": "ad",
-            "min": 100000.0,
-            "max": 800000.0,
-            "payments": [
-              "Bank Transfer",
-              "Allied Bank Limited, Wholesale Branch",
-              "DIB: Dubai Islamic Bank",
-              "The United Bank",
-              "Meezan Bank"
-            ],
-            "merchant": "Ch_Athar_Langrial",
-            "orders": 14215,
-            "completion": 0.998
-          },
-          {
-            "side": "sell",
             "price": 290.6,
             "available": 235.5,
             "id": "12919798126608539648",
@@ -4262,6 +4161,98 @@
             "merchant": "CNA_TRADERS",
             "orders": 776,
             "completion": 0.999
+          },
+          {
+            "side": "sell",
+            "price": 290.6,
+            "available": 1133.0,
+            "id": "12952583308441833472",
+            "url": "https://c2c.binance.com/en/adv?code=12952583308441833472",
+            "link_type": "ad",
+            "min": 150000.0,
+            "max": 328900.0,
+            "payments": [
+              "Easypaisa-PK Only"
+            ],
+            "merchant": "Crown-_Exchange-_-",
+            "orders": 17286,
+            "completion": 1.0
+          },
+          {
+            "side": "sell",
+            "price": 290.57,
+            "available": 600.06,
+            "id": "12954598786655444992",
+            "url": "https://c2c.binance.com/en/adv?code=12954598786655444992",
+            "link_type": "ad",
+            "min": 50000.0,
+            "max": 4000000.0,
+            "payments": [
+              "Bank Transfer",
+              "Meezan Bank",
+              "Raast",
+              "Standard Chartered Bank",
+              "The United Bank"
+            ],
+            "merchant": "Ch_Arham_Khalid",
+            "orders": 11280,
+            "completion": 0.999
+          },
+          {
+            "side": "sell",
+            "price": 290.55,
+            "available": 28783.42,
+            "id": "12789626014534356992",
+            "url": "https://c2c.binance.com/en/adv?code=12789626014534356992",
+            "link_type": "ad",
+            "min": 500.0,
+            "max": 25000.0,
+            "payments": [
+              "Bank Transfer",
+              "AL MASHREQ Bank",
+              "Upaisa",
+              "Easypaisa-PK Only",
+              "SadaPay"
+            ],
+            "merchant": "Red--Rose",
+            "orders": 294,
+            "completion": 0.99
+          },
+          {
+            "side": "sell",
+            "price": 290.55,
+            "available": 1290.23,
+            "id": "12900232948934746112",
+            "url": "https://c2c.binance.com/en/adv?code=12900232948934746112",
+            "link_type": "ad",
+            "min": 30000.0,
+            "max": 6000000.0,
+            "payments": [
+              "The United Bank",
+              "SadaPay",
+              "NayaPay",
+              "Bank Transfer",
+              "Easypaisa-PK Only"
+            ],
+            "merchant": "UNIQUE_TRADER_CR7",
+            "orders": 2879,
+            "completion": 0.998
+          },
+          {
+            "side": "sell",
+            "price": 290.54,
+            "available": 100.0,
+            "id": "12933947577331531776",
+            "url": "https://c2c.binance.com/en/adv?code=12933947577331531776",
+            "link_type": "ad",
+            "min": 10000.0,
+            "max": 24000.0,
+            "payments": [
+              "Bank Transfer"
+            ],
+            "merchant": "rajput trader",
+            "orders": 1475,
+            "completion": 0.981
           }
         ]
       }
@@ -4272,7 +4263,7 @@
           {
             "side": "buy",
             "price": 6.63,
-            "available": 178.46,
+            "available": 100.95,
             "id": "13963392154729492480",
             "url": "https://c2c.binance.com/en/adv?code=13963392154729492480",
             "link_type": "ad",
@@ -4282,39 +4273,23 @@
               "Alipay"
             ],
             "merchant": "信达金融",
-            "orders": 16019,
+            "orders": 16041,
             "completion": 1.0
           },
           {
             "side": "buy",
             "price": 6.63,
-            "available": 5265.14,
-            "id": "13964992877452038144",
-            "url": "https://c2c.binance.com/en/adv?code=13964992877452038144",
+            "available": 36200.73,
+            "id": "13953275695207006208",
+            "url": "https://c2c.binance.com/en/adv?code=13953275695207006208",
             "link_type": "ad",
             "min": 1000.0,
-            "max": 10000.0,
+            "max": 50000.0,
             "payments": [
               "Alipay"
             ],
-            "merchant": "刘亦菲888",
-            "orders": 582,
-            "completion": 0.994
-          },
-          {
-            "side": "buy",
-            "price": 6.64,
-            "available": 92599.57,
-            "id": "13962021208703791104",
-            "url": "https://c2c.binance.com/en/adv?code=13962021208703791104",
-            "link_type": "ad",
-            "min": 1000.0,
-            "max": 49999.0,
-            "payments": [
-              "Alipay"
-            ],
-            "merchant": "尊享牛栏山",
-            "orders": 6529,
+            "merchant": "喜乐-开心",
+            "orders": 15277,
             "completion": 1.0
           },
           {
@@ -4416,7 +4391,7 @@
           {
             "side": "buy",
             "price": 6.64,
-            "available": 39885.09,
+            "available": 31526.99,
             "id": "13941429413975474176",
             "url": "https://c2c.binance.com/en/adv?code=13941429413975474176",
             "link_type": "ad",
@@ -4426,17 +4401,33 @@
               "Alipay"
             ],
             "merchant": "三国鼎立-老牌商家",
-            "orders": 3546,
+            "orders": 3555,
             "completion": 1.0
+          },
+          {
+            "side": "buy",
+            "price": 6.64,
+            "available": 58016.16,
+            "id": "13963456195920777216",
+            "url": "https://c2c.binance.com/en/adv?code=13963456195920777216",
+            "link_type": "ad",
+            "min": 50000.0,
+            "max": 1500000.0,
+            "payments": [
+              "Alipay"
+            ],
+            "merchant": "平贵资本商行",
+            "orders": 718,
+            "completion": 0.998
           }
         ],
         "sell": [
           {
             "side": "sell",
             "price": 6.65,
-            "available": 8626.28,
-            "id": "12965581987608367104",
-            "url": "https://c2c.binance.com/en/adv?code=12965581987608367104",
+            "available": 8362.22,
+            "id": "12965591556765319168",
+            "url": "https://c2c.binance.com/en/adv?code=12965591556765319168",
             "link_type": "ad",
             "min": 27712.0,
             "max": 27799.0,
@@ -4467,7 +4458,7 @@
           {
             "side": "sell",
             "price": 6.64,
-            "available": 166748.57,
+            "available": 165543.76,
             "id": "12962320282708938752",
             "url": "https://c2c.binance.com/en/adv?code=12962320282708938752",
             "link_type": "ad",
@@ -4477,13 +4468,13 @@
               "Bank Transfer"
             ],
             "merchant": "钱包鼓鼓-美女客服-资金安全",
-            "orders": 286,
+            "orders": 287,
             "completion": 0.99
           },
           {
             "side": "sell",
             "price": 6.64,
-            "available": 30000.0,
+            "available": 16741.68,
             "id": "12943558049855705088",
             "url": "https://c2c.binance.com/en/adv?code=12943558049855705088",
             "link_type": "ad",
@@ -4493,7 +4484,7 @@
               "Bank Transfer"
             ],
             "merchant": "大中华商行-实名收付-资金安全",
-            "orders": 321,
+            "orders": 323,
             "completion": 1.0
           },
           {
@@ -4589,7 +4580,7 @@
               "Bank Transfer"
             ],
             "merchant": "八爪鱼统领",
-            "orders": 1300,
+            "orders": 1301,
             "completion": 1.0
           }
         ]
@@ -4600,28 +4591,8 @@
         "buy": [
           {
             "side": "buy",
-            "price": 18480.0,
-            "available": 955.04,
-            "id": "13962045720660312064",
-            "url": "https://c2c.binance.com/en/adv?code=13962045720660312064",
-            "link_type": "ad",
-            "min": 5000000.0,
-            "max": 500000000.0,
-            "payments": [
-              "Bank Transfer",
-              "BCA",
-              "Blu",
-              "Permata Me",
-              "Bank Mandiri"
-            ],
-            "merchant": "Miss_Veee",
-            "orders": 2589,
-            "completion": 0.999
-          },
-          {
-            "side": "buy",
-            "price": 18481.0,
-            "available": 23536.76,
+            "price": 18477.0,
+            "available": 18773.12,
             "id": "13926657969230217216",
             "url": "https://c2c.binance.com/en/adv?code=13926657969230217216",
             "link_type": "ad",
@@ -4632,12 +4603,12 @@
               "Bank Transfer"
             ],
             "merchant": "STONE_BITELIONS",
-            "orders": 486,
+            "orders": 489,
             "completion": 0.998
           },
           {
             "side": "buy",
-            "price": 18482.0,
+            "price": 18478.0,
             "available": 6025.44,
             "id": "13950700562722537472",
             "url": "https://c2c.binance.com/en/adv?code=13950700562722537472",
@@ -4652,6 +4623,91 @@
             "merchant": "__INTERceptor",
             "orders": 792,
             "completion": 0.992
+          },
+          {
+            "side": "buy",
+            "price": 18479.0,
+            "available": 6178.5,
+            "id": "13948957039887421440",
+            "url": "https://c2c.binance.com/en/adv?code=13948957039887421440",
+            "link_type": "ad",
+            "min": 5000000.0,
+            "max": 500000000.0,
+            "payments": [
+              "Bank Transfer",
+              "Bank Mandiri"
+            ],
+            "merchant": "리 TWENTYONE",
+            "orders": 2474,
+            "completion": 1.0
+          },
+          {
+            "side": "buy",
+            "price": 18480.0,
+            "available": 15771.19,
+            "id": "13961208332086300672",
+            "url": "https://c2c.binance.com/en/adv?code=13961208332086300672",
+            "link_type": "ad",
+            "min": 10000000.0,
+            "max": 1000000000.0,
+            "payments": [
+              "Bank Mandiri",
+              "Bank Transfer"
+            ],
+            "merchant": "VERIFIED-P2P",
+            "orders": 2874,
+            "completion": 0.994
+          },
+          {
+            "side": "buy",
+            "price": 18480.0,
+            "available": 1182.99,
+            "id": "13890320131196243968",
+            "url": "https://c2c.binance.com/en/adv?code=13890320131196243968",
+            "link_type": "ad",
+            "min": 3000000.0,
+            "max": 300000000.0,
+            "payments": [
+              "Bank Mandiri",
+              "Bank Transfer"
+            ],
+            "merchant": "Warung_Klontong",
+            "orders": 1726,
+            "completion": 1.0
+          },
+          {
+            "side": "buy",
+            "price": 18481.0,
+            "available": 8138.09,
+            "id": "13965569386510233600",
+            "url": "https://c2c.binance.com/en/adv?code=13965569386510233600",
+            "link_type": "ad",
+            "min": 10000000.0,
+            "max": 500000000.0,
+            "payments": [
+              "Bank Transfer",
+              "Bank Mandiri"
+            ],
+            "merchant": "DIGITAL-XPRESS亗VIP77",
+            "orders": 1735,
+            "completion": 0.974
+          },
+          {
+            "side": "buy",
+            "price": 18482.0,
+            "available": 35274.43,
+            "id": "13960876075192954880",
+            "url": "https://c2c.binance.com/en/adv?code=13960876075192954880",
+            "link_type": "ad",
+            "min": 5000000.0,
+            "max": 600000000.0,
+            "payments": [
+              "Bank Transfer",
+              "Bank Mandiri"
+            ],
+            "merchant": "PHOENIX_BITELIONS",
+            "orders": 293,
+            "completion": 1.0
           },
           {
             "side": "buy",
@@ -4673,108 +4729,38 @@
           },
           {
             "side": "buy",
-            "price": 18486.0,
-            "available": 4819.75,
-            "id": "13965569386510233600",
-            "url": "https://c2c.binance.com/en/adv?code=13965569386510233600",
+            "price": 18490.0,
+            "available": 33009.9,
+            "id": "13896362153714888704",
+            "url": "https://c2c.binance.com/en/adv?code=13896362153714888704",
             "link_type": "ad",
-            "min": 10000000.0,
-            "max": 500000000.0,
+            "min": 50000000.0,
+            "max": 800000050.0,
             "payments": [
-              "Bank Transfer",
-              "Bank Mandiri"
+              "BCA",
+              "Bank Mandiri",
+              "Bank Transfer"
             ],
-            "merchant": "DIGITAL-XPRESS亗VIP77",
-            "orders": 1734,
-            "completion": 0.974
-          },
-          {
-            "side": "buy",
-            "price": 18487.0,
-            "available": 4555.09,
-            "id": "13948957039887421440",
-            "url": "https://c2c.binance.com/en/adv?code=13948957039887421440",
-            "link_type": "ad",
-            "min": 5000000.0,
-            "max": 500000000.0,
-            "payments": [
-              "Bank Transfer",
-              "Bank Mandiri"
-            ],
-            "merchant": "리 TWENTYONE",
-            "orders": 2473,
+            "merchant": "Goldman",
+            "orders": 5063,
             "completion": 1.0
           },
           {
             "side": "buy",
-            "price": 18494.0,
-            "available": 60000.0,
-            "id": "13918350674382643200",
-            "url": "https://c2c.binance.com/en/adv?code=13918350674382643200",
+            "price": 18493.0,
+            "available": 3938.32,
+            "id": "13788437105349771264",
+            "url": "https://c2c.binance.com/en/adv?code=13788437105349771264",
             "link_type": "ad",
-            "min": 50000000.0,
-            "max": 1000000000.0,
+            "min": 10000000.0,
+            "max": 800000000.0,
             "payments": [
-              "Bank Mandiri",
-              "BSI",
               "Bank Transfer",
-              "Bank BRI"
-            ],
-            "merchant": "EXA_NIAGA_FAST",
-            "orders": 495,
-            "completion": 0.99
-          },
-          {
-            "side": "buy",
-            "price": 18495.0,
-            "available": 1498.81,
-            "id": "13957973072232357888",
-            "url": "https://c2c.binance.com/en/adv?code=13957973072232357888",
-            "link_type": "ad",
-            "min": 4000000.0,
-            "max": 150000000.0,
-            "payments": [
-              "Yap! (BNI)",
-              "BCA",
               "Bank Mandiri"
             ],
-            "merchant": "MUTIARA-Exchanger_",
-            "orders": 984,
-            "completion": 0.979
-          },
-          {
-            "side": "buy",
-            "price": 18495.0,
-            "available": 17283.98,
-            "id": "13964841495221067776",
-            "url": "https://c2c.binance.com/en/adv?code=13964841495221067776",
-            "link_type": "ad",
-            "min": 10000000.0,
-            "max": 500000000.0,
-            "payments": [
-              "BCA"
-            ],
-            "merchant": "MichaelRonaldo",
-            "orders": 1578,
-            "completion": 0.999
-          },
-          {
-            "side": "buy",
-            "price": 18499.0,
-            "available": 6999.12,
-            "id": "13836863332760743936",
-            "url": "https://c2c.binance.com/en/adv?code=13836863332760743936",
-            "link_type": "ad",
-            "min": 10000000.0,
-            "max": 50000000.0,
-            "payments": [
-              "Blu",
-              "BCA",
-              "Bank Transfer"
-            ],
-            "merchant": "ㅣㄹㄷㅇㅇㄴㅣ",
-            "orders": 680,
-            "completion": 0.998
+            "merchant": "POP-MIE_BITELIONS",
+            "orders": 580,
+            "completion": 1.0
           }
         ],
         "sell": [
@@ -4800,7 +4786,27 @@
           },
           {
             "side": "sell",
-            "price": 18412.0,
+            "price": 18422.0,
+            "available": 174.0,
+            "id": "12940113835479519232",
+            "url": "https://c2c.binance.com/en/adv?code=12940113835479519232",
+            "link_type": "ad",
+            "min": 100000.0,
+            "max": 4000000.0,
+            "payments": [
+              "Bank BRI",
+              "Bank Mandiri",
+              "Bank Transfer",
+              "BCA",
+              "BNI"
+            ],
+            "merchant": "Amelia_Exchanger",
+            "orders": 1025,
+            "completion": 1.0
+          },
+          {
+            "side": "sell",
+            "price": 18414.0,
             "available": 1500.0,
             "id": "12885981263847440384",
             "url": "https://c2c.binance.com/en/adv?code=12885981263847440384",
@@ -4811,38 +4817,38 @@
               "Bank Mandiri"
             ],
             "merchant": "ZAROpay",
-            "orders": 534,
+            "orders": 535,
             "completion": 0.999
           },
           {
             "side": "sell",
-            "price": 18412.0,
-            "available": 1232.93,
-            "id": "12907331960109678592",
-            "url": "https://c2c.binance.com/en/adv?code=12907331960109678592",
+            "price": 18413.0,
+            "available": 3950.0,
+            "id": "12888160190943227904",
+            "url": "https://c2c.binance.com/en/adv?code=12888160190943227904",
             "link_type": "ad",
             "min": 10000000.0,
-            "max": 100000000.0,
+            "max": 250000000.0,
             "payments": [
-              "Bank BRI",
-              "Permata Me",
+              "Krom Bank",
               "Bank Mandiri",
+              "Bank Transfer",
               "BCA",
-              "Bank Transfer"
+              "Bank BRI"
             ],
-            "merchant": "gadogado_Exchanger",
-            "orders": 709,
-            "completion": 0.998
+            "merchant": "Manggala_exchanger",
+            "orders": 1376,
+            "completion": 0.995
           },
           {
             "side": "sell",
             "price": 18411.0,
-            "available": 336998.29,
+            "available": 301713.29,
             "id": "12929390537955295232",
             "url": "https://c2c.binance.com/en/adv?code=12929390537955295232",
             "link_type": "ad",
             "min": 20000000.0,
-            "max": 600000000.0,
+            "max": 500000000.0,
             "payments": [
               "Permata Me",
               "Bank Mandiri",
@@ -4851,7 +4857,7 @@
               "SEA Bank"
             ],
             "merchant": "PHOENIX_BITELIONS",
-            "orders": 289,
+            "orders": 293,
             "completion": 1.0
           },
           {
@@ -4871,13 +4877,13 @@
               "SEA Bank"
             ],
             "merchant": "Meta-verse",
-            "orders": 7485,
+            "orders": 7489,
             "completion": 1.0
           },
           {
             "side": "sell",
             "price": 18410.0,
-            "available": 11000.0,
+            "available": 9274.83,
             "id": "11475675452220706816",
             "url": "https://c2c.binance.com/en/adv?code=11475675452220706816",
             "link_type": "ad",
@@ -4890,7 +4896,7 @@
               "BCA"
             ],
             "merchant": "Warung_Klontong",
-            "orders": 1722,
+            "orders": 1726,
             "completion": 1.0
           },
           {
@@ -4914,26 +4920,6 @@
           {
             "side": "sell",
             "price": 18405.0,
-            "available": 802029.48,
-            "id": "12961205051326840832",
-            "url": "https://c2c.binance.com/en/adv?code=12961205051326840832",
-            "link_type": "ad",
-            "min": 50000000.0,
-            "max": 800000000.0,
-            "payments": [
-              "Bank Mandiri",
-              "Permata Me",
-              "Bank Transfer",
-              "BCA",
-              "SEA Bank"
-            ],
-            "merchant": "VERIFIED-P2P",
-            "orders": 2873,
-            "completion": 0.994
-          },
-          {
-            "side": "sell",
-            "price": 18405.0,
             "available": 1344.2,
             "id": "12828773063027720192",
             "url": "https://c2c.binance.com/en/adv?code=12828773063027720192",
@@ -4953,23 +4939,23 @@
           },
           {
             "side": "sell",
-            "price": 18404.0,
-            "available": 818985.22,
-            "id": "12961204839506485248",
-            "url": "https://c2c.binance.com/en/adv?code=12961204839506485248",
+            "price": 18403.0,
+            "available": 6676.49,
+            "id": "12795217474120187904",
+            "url": "https://c2c.binance.com/en/adv?code=12795217474120187904",
             "link_type": "ad",
-            "min": 10000000.0,
-            "max": 1000000000.0,
+            "min": 1000000.0,
+            "max": 50000000.0,
             "payments": [
+              "Bank BRI",
               "Bank Mandiri",
               "Permata Me",
-              "Bank Transfer",
               "BCA",
               "SEA Bank"
             ],
-            "merchant": "VERIFIED-P2P",
-            "orders": 2873,
-            "completion": 0.994
+            "merchant": "3B-Express",
+            "orders": 2513,
+            "completion": 1.0
           }
         ]
       }
